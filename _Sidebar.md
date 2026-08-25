@@ -1,6 +1,6 @@
 ### 📖 Speedometer Wiki
 
-#### 🌐 Select Language / 语言选择
+#### 🌐 Languages
 * [[🇺🇸 English|Home]] | [[🇨🇳 简体中文|zh_cn-Home]] | [[🇭🇰 繁體中文|zh_tw-Home]]
 * [[🇷🇺 Русский|ru_ru-Home]] | [[🇪🇸 Español|es_es-Home]] | [[🇩🇪 Deutsch|de_de-Home]]
 * [[🇫🇷 Français|fr_fr-Home]] | [[🇧🇷 Português|pt_br-Home]] | [[🇯🇵 日本語|ja_jp-Home]]
@@ -9,7 +9,7 @@
 ---
 
 <details open>
-<summary><b>🇺🇸 English Navigation</b></summary>
+<summary><b>🇺🇸 English</b></summary>
 
 * [[🏠 Home|Home]]
 * [[MC 26.2 Guide|Minecraft-26.2-Guide]]
@@ -35,7 +35,7 @@
 </details>
 
 <details>
-<summary><b>🇨🇳 简体中文 导航</b></summary>
+<summary><b>🇨🇳 简体中文 (Simplified Chinese)</b></summary>
 
 * [[🏠 速度计 Wiki 门户|zh_cn-Home]]
 * [[Minecraft 26.2 指南|zh_cn-Minecraft-26.2-Guide]]
@@ -61,7 +61,7 @@
 </details>
 
 <details>
-<summary><b>🇭🇰 繁體中文 导航</b></summary>
+<summary><b>🇭🇰 繁體中文 (Traditional Chinese)</b></summary>
 
 * [[🏠 速度計 Wiki 首頁門戶|zh_tw-Home]]
 * [[Minecraft 26.2 指南|zh_tw-Minecraft-26.2-Guide]]
@@ -87,7 +87,7 @@
 </details>
 
 <details>
-<summary><b>🇷🇺 Русский 导航</b></summary>
+<summary><b>🇷🇺 Русский (Russian)</b></summary>
 
 * [[🏠 Портал Вики Спидометра|ru_ru-Home]]
 * [[Руководство по Minecraft 26.2|ru_ru-Minecraft-26.2-Guide]]
@@ -113,7 +113,7 @@
 </details>
 
 <details>
-<summary><b>🇪🇸 Español 导航</b></summary>
+<summary><b>🇪🇸 Español (Spanish)</b></summary>
 
 * [[🏠 Portal Wiki de Velocímetro|es_es-Home]]
 * [[Guía de Minecraft 26.2|es_es-Minecraft-26.2-Guide]]
@@ -139,7 +139,7 @@
 </details>
 
 <details>
-<summary><b>🇩🇪 Deutsch 导航</b></summary>
+<summary><b>🇩🇪 Deutsch (German)</b></summary>
 
 * [[🏠 Geschwindigkeitsmesser Wiki Portal|de_de-Home]]
 * [[Minecraft 26.2 Leitfaden|de_de-Minecraft-26.2-Guide]]
@@ -165,7 +165,7 @@
 </details>
 
 <details>
-<summary><b>🇫🇷 Français 导航</b></summary>
+<summary><b>🇫🇷 Français (French)</b></summary>
 
 * [[🏠 Portail Wiki du Compteur de vitesse|fr_fr-Home]]
 * [[Guide Minecraft 26.2|fr_fr-Minecraft-26.2-Guide]]
@@ -191,7 +191,7 @@
 </details>
 
 <details>
-<summary><b>🇧🇷 Português (Brasil) 导航</b></summary>
+<summary><b>🇧🇷 Português (Portuguese)</b></summary>
 
 * [[🏠 Portal Wiki do Velocímetro|pt_br-Home]]
 * [[Guia do Minecraft 26.2|pt_br-Minecraft-26.2-Guide]]
@@ -217,7 +217,7 @@
 </details>
 
 <details>
-<summary><b>🇯🇵 日本語 导航</b></summary>
+<summary><b>🇯🇵 日本語 (Japanese)</b></summary>
 
 * [[🏠 スピードメーター Wiki ポータル|ja_jp-Home]]
 * [[Minecraft 26.2 ガイド|ja_jp-Minecraft-26.2-Guide]]
@@ -243,7 +243,7 @@
 </details>
 
 <details>
-<summary><b>🇮🇩 Bahasa Indonesia 导航</b></summary>
+<summary><b>🇮🇩 Bahasa Indonesia (Indonesian)</b></summary>
 
 * [[🏠 Portal Wiki Spidometer|id_id-Home]]
 * [[Panduan Minecraft 26.2|id_id-Minecraft-26.2-Guide]]
@@ -269,7 +269,7 @@
 </details>
 
 <details>
-<summary><b>🇰🇷 한국어 导航</b></summary>
+<summary><b>🇰🇷 한국어 (Korean)</b></summary>
 
 * [[🏠 속도계 위키 포털|ko_kr-Home]]
 * [[Minecraft 26.2 가이드|ko_kr-Minecraft-26.2-Guide]]
