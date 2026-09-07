@@ -4,22 +4,22 @@
 
 ---
 
-## 📊 Advancement System Infobox
+## 📊 Инфобокс системы достижений
 
 | Property | Details |
 | :--- | :--- |
-| **Custom Advancements** | None (Intentionally Omitted by Design) |
-| **Advancement Framework** | Vanilla Minecraft Advancement System |
-| **Mod Category** | Pure Client-Side Diagnostic Utility |
-| **Data Pack Hooks** | None Required |
+| **Пользовательские достижения** | Отсутствуют (намеренно опущены) |
+| **Фреймворк достижений** | Ванильная система достижений Minecraft |
+| **Категория мода** | Чисто клиентская диагностическая утилита |
+| **Хуки датапаков** | Не требуются |
 
 ---
 
-## 💡 System Design & Vanilla Reliance
+## 💡 Архитектура системы и ванильная интеграция
 
-* Speedometer **does not add custom advancement JSONs** or achievement trees.
-* Relies entirely on vanilla achievements without altering gameplay progression.
-* Runs purely on the client side without affecting server world saves.
+* Speedometer **не добавляет пользовательские JSON достижений** или деревья достижений.
+* Полностью полагается на ванильные достижения, не меняя игровой прогресс.
+* Работает исключительно на стороне клиента, не затрагивая сохранения миров сервера.
 
 ---
 

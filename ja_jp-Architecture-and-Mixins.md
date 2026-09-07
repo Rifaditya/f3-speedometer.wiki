@@ -4,7 +4,7 @@
 
 ---
 
-## 📊 Package Architecture Diagram
+## 📊 パッケージアーキテクチャ図
 
 ```text
 net.vanillaoutsider.speedometer
@@ -20,20 +20,20 @@ net.vanillaoutsider.speedometer
 
 ---
 
-## 🧩 Mixin Target Breakdown Table
+## 🧩 Mixin 注入ターゲット一覧表
 
-| Mixin Class | Target Minecraft Class | Target Method / Point | Injection Type | Purpose |
+| Mixin クラス | 対象 Minecraft クラス | 対象メソッド / ポイント | 注入タイプ | 目的 |
 | :--- | :--- | :--- | :--- | :--- |
-| `DebugScreenEntriesMixin` | `net.minecraft.client.gui.components.debug.DebugScreenEntries` | `<clinit>` `@At("TAIL")` | `@Inject` | Registers `speedometer` entry ID and wraps native `player_speed` entry if present. |
-| `DebugScreenEntriesMixin` | `net.minecraft.client.gui.components.debug.DebugScreenEntries` | `register` | `@Invoker` | Invokes private vanilla `register(Identifier, DebugScreenEntry)` method. |
-| `DebugScreenEntryListMixin` | `net.minecraft.client.gui.components.debug.DebugScreenEntryList` | `rebuildCurrentList` `@At("HEAD")` | `@Inject` | Ensures `speedometer` status defaults to `DebugScreenEntryStatus.IN_OVERLAY`. |
+| `DebugScreenEntriesMixin` | `net.minecraft.client.gui.components.debug.DebugScreenEntries` | `<clinit>` `@At("TAIL")` | `@Inject` | `speedometer` エントリ ID を登録し、ネイティブの `player_speed` が存在する場合はラッパーで保護します。 |
+| `DebugScreenEntriesMixin` | `net.minecraft.client.gui.components.debug.DebugScreenEntries` | `register` | `@Invoker` | プライベートなバニラメソッド `register(Identifier, DebugScreenEntry)` を呼び出します。 |
+| `DebugScreenEntryListMixin` | `net.minecraft.client.gui.components.debug.DebugScreenEntryList` | `rebuildCurrentList` `@At("HEAD")` | `@Inject` | `speedometer` の状態がデフォルトで `DebugScreenEntryStatus.IN_OVERLAY` になるよう強制します。 |
 
 ---
 
-## 🔒 Thread Safety & Non-Blocking Guarantee
+## 🔒 スレッドセーフと非ブロッキング保証
 
-* All Mixin injections execute exclusively on Minecraft's Client Render Thread.
-* Non-blocking implementation with zero locks guarantees zero frame drops ($<0.001\text{ ms}$).
+* すべての Mixin 注入は Minecraft のクライアント描画スレッドでのみ実行されます。
+* ロックを使用しない非ブロッキング実装により、フレームドロップ皆無 ($<0.001\text{ ms}$) を保証します。
 
 ---
 

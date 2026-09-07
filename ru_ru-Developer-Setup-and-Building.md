@@ -4,19 +4,19 @@
 
 ---
 
-## 📊 Developer Prerequisites Infobox
+## 📊 Инфобокс предварительных требований для разработчиков
 
-| Tool | Version Requirement | Purpose |
+| Инструмент | Требование к версии | Назначение |
 | :--- | :--- | :--- |
-| **JDK** | **Java 25** (`org.gradle.java.home=E:/JDK25`) | Primary compilation Java Development Kit |
-| **Gradle** | **9.3+** | Project build engine |
-| **Fabric Loom** | **1.15+** | Minecraft mod development plugin |
-| **Fabric Loader** | **0.19.1** | Runtime loader |
-| **Minecraft Target** | **26.2** | Decompiled source mapping target |
+| **JDK** | **Java 25** (`org.gradle.java.home=E:/JDK25`) | Основной комплект разработки Java |
+| **Gradle** | **9.3+** | Система сборки проекта |
+| **Fabric Loom** | **1.15+** | Плагин разработки модов Minecraft |
+| **Fabric Loader** | **0.19.1** | Загрузчик среды выполнения |
+| **Цель Minecraft** | **26.2** | Цель маппинга декомпилированного исходного кода |
 
 ---
 
-## 🛠 Building from Source
+## 🛠 Сборка из исходного кода
 
 ```bash
 git clone https://github.com/Rifaditya/f3-speedometer.git
@@ -24,14 +24,14 @@ cd f3-speedometer
 ./gradlew build --no-daemon
 ```
 
-JAR output path:
+Путь к файлу JAR:
 ```text
 build/libs/speedometer-1.2.12+26.2.jar
 ```
 
 ---
 
-## 🧪 Automated Testing Protocol
+## 🧪 Протокол автоматизированного тестирования
 
 ```bash
 ./gradlew test --no-daemon

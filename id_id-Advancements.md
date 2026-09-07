@@ -4,22 +4,22 @@ Halaman ini mendokumentasikan status integrasi kemajuan (mod ini murni diagnosti
 
 ---
 
-## 📊 Advancement System Infobox
+## 📊 Kotak Info Sistem Kemajuan
 
 | Property | Details |
 | :--- | :--- |
-| **Custom Advancements** | None (Intentionally Omitted by Design) |
-| **Advancement Framework** | Vanilla Minecraft Advancement System |
-| **Mod Category** | Pure Client-Side Diagnostic Utility |
-| **Data Pack Hooks** | None Required |
+| **Kemajuan Kustom** | Tidak ada (Sengaja Ditiadakan) |
+| **Kerangka Kerja Kemajuan** | Sistem Kemajuan Minecraft Vanilla |
+| **Kategori Mod** | Utilitas Diagnostik Sisi Klien Murni |
+| **Hook Data Pack** | Tidak Diperlukan |
 
 ---
 
-## 💡 System Design & Vanilla Reliance
+## 💡 Desain Sistem & Keterikatan Vanilla
 
-* Speedometer **does not add custom advancement JSONs** or achievement trees.
-* Relies entirely on vanilla achievements without altering gameplay progression.
-* Runs purely on the client side without affecting server world saves.
+* Speedometer **tidak menambahkan JSON kemajuan kustom** atau pohon pencapaian.
+* Mengandalkan sepenuhnya pencapaian vanilla tanpa mengubah kemajuan gameplay.
+* Berjalan murni di sisi klien tanpa memengaruhi simpanan dunia server.
 
 ---
 

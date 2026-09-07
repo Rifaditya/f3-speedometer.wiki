@@ -6,20 +6,20 @@
 
 ---
 
-## 📊 Minecraft Compatibility Matrix
+## 📊 Minecraft 兼容性矩阵
 
-| Minecraft Version | Speedometer Version | Build Tag | Support Status | Primary JDK |
+| Minecraft 版本 | 速度计版本 | 构建标签 | 支持状态 | 主 JDK |
 | :--- | :--- | :--- | :--- | :--- |
 | **MC 26.3** | **1.2.12+26.3** | `speedometer-1.2.12+26.3.jar` | **Active / Latest** | **JDK 25** |
 | **MC 26.2** | **1.2.12+26.2** | `speedometer-1.2.12+26.2.jar` | **Active / Stable** | **JDK 25** |
-| **MC 26.2** | **1.2.2-26.2** | `speedometer-1.2.2-26.2.jar` | Legacy Release | JDK 25 |
-| **MC 26.2** | **1.2.1-26.2** | `speedometer-1.2.1-26.2.jar` | Legacy Release | JDK 25 |
-| **MC 26.2** | **1.1.0-26.2** | `f3-speedometer-1.1.0-26.2.jar` | Legacy Release | JDK 25 |
-| **MC 26.2** | **1.0.0-26.2** | `f3-speedometer-1.0.0-26.2.jar` | Initial Release | JDK 25 |
+| **MC 26.2** | **1.2.2-26.2** | `speedometer-1.2.2-26.2.jar` | 历史发布 | JDK 25 |
+| **MC 26.2** | **1.2.1-26.2** | `speedometer-1.2.1-26.2.jar` | 历史发布 | JDK 25 |
+| **MC 26.2** | **1.1.0-26.2** | `f3-speedometer-1.1.0-26.2.jar` | 历史发布 | JDK 25 |
+| **MC 26.2** | **1.0.0-26.2** | `f3-speedometer-1.0.0-26.2.jar` | 初始发布 | JDK 25 |
 
 ---
 
-## 🔒 Dependency Bounds Specification (`fabric.mod.json`)
+## 🔒 依赖范围约束规范 (`fabric.mod.json`)
 
 ```json
 "depends": {
@@ -30,12 +30,12 @@
 
 ---
 
-## 📜 Version Evolution & Migration Notes
+## 📜 版本演进与迁移备忘
 
-1. **v1.0.0 – Initial Release**: Native F3 debug overlay rendering player speed in blocks per second (b/s).
-2. **v1.1.0 – Vanilla Engine Alignment**: Migrated from custom physics delta calculations to Minecraft's native `Entity.getKnownSpeed()` API.
-3. **v1.2.1 – Smart Consolidation**: Introduced `DebugEntryPlayerSpeedWrapper` spy-wrapper pattern.
-4. **v1.2.12 – Universal Localization**: Complete translation support across 10 languages.
+1. **v1.0.0 – 初始发布**：以每秒方块数 (b/s) 渲染玩家速度的原生 F3 调试覆盖层。
+2. **v1.1.0 – 原版引擎对齐**：从自定义物理位移增量计算迁移至 Minecraft 原生 `Entity.getKnownSpeed()` API。
+3. **v1.2.1 – 智能合并**：引入 `DebugEntryPlayerSpeedWrapper` 间谍包装器模式。
+4. **v1.2.12 – 通用本地化**：跨 10 种语言的完整翻译支持。
 
 ---
 

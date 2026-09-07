@@ -6,20 +6,20 @@ Esta página documenta la matriz de compatibilidad de Minecraft, límites de dep
 
 ---
 
-## 📊 Minecraft Compatibility Matrix
+## 📊 Matriz de compatibilidad de Minecraft
 
-| Minecraft Version | Speedometer Version | Build Tag | Support Status | Primary JDK |
+| Versión de Minecraft | Versión de Speedometer | Etiqueta de compilación | Estado de soporte | JDK principal |
 | :--- | :--- | :--- | :--- | :--- |
 | **MC 26.3** | **1.2.12+26.3** | `speedometer-1.2.12+26.3.jar` | **Active / Latest** | **JDK 25** |
 | **MC 26.2** | **1.2.12+26.2** | `speedometer-1.2.12+26.2.jar` | **Active / Stable** | **JDK 25** |
-| **MC 26.2** | **1.2.2-26.2** | `speedometer-1.2.2-26.2.jar` | Legacy Release | JDK 25 |
-| **MC 26.2** | **1.2.1-26.2** | `speedometer-1.2.1-26.2.jar` | Legacy Release | JDK 25 |
-| **MC 26.2** | **1.1.0-26.2** | `f3-speedometer-1.1.0-26.2.jar` | Legacy Release | JDK 25 |
-| **MC 26.2** | **1.0.0-26.2** | `f3-speedometer-1.0.0-26.2.jar` | Initial Release | JDK 25 |
+| **MC 26.2** | **1.2.2-26.2** | `speedometer-1.2.2-26.2.jar` | Versión anterior | JDK 25 |
+| **MC 26.2** | **1.2.1-26.2** | `speedometer-1.2.1-26.2.jar` | Versión anterior | JDK 25 |
+| **MC 26.2** | **1.1.0-26.2** | `f3-speedometer-1.1.0-26.2.jar` | Versión anterior | JDK 25 |
+| **MC 26.2** | **1.0.0-26.2** | `f3-speedometer-1.0.0-26.2.jar` | Versión inicial | JDK 25 |
 
 ---
 
-## 🔒 Dependency Bounds Specification (`fabric.mod.json`)
+## 🔒 Especificación de límites de dependencia (`fabric.mod.json`)
 
 ```json
 "depends": {
@@ -30,12 +30,12 @@ Esta página documenta la matriz de compatibilidad de Minecraft, límites de dep
 
 ---
 
-## 📜 Version Evolution & Migration Notes
+## 📜 Evolución de versiones y notas de migración
 
-1. **v1.0.0 – Initial Release**: Native F3 debug overlay rendering player speed in blocks per second (b/s).
-2. **v1.1.0 – Vanilla Engine Alignment**: Migrated from custom physics delta calculations to Minecraft's native `Entity.getKnownSpeed()` API.
-3. **v1.2.1 – Smart Consolidation**: Introduced `DebugEntryPlayerSpeedWrapper` spy-wrapper pattern.
-4. **v1.2.12 – Universal Localization**: Complete translation support across 10 languages.
+1. **v1.0.0 – Versión inicial**: Superposición nativa en pantalla F3 mostrando la velocidad del jugador en bloques por segundo (b/s).
+2. **v1.1.0 – Alineación con motor vanilla**: Migración del cálculo físico delta personalizado a la API nativa `Entity.getKnownSpeed()`.
+3. **v1.2.1 – Consolidación inteligente**: Introducción del patrón contenedor `DebugEntryPlayerSpeedWrapper`.
+4. **v1.2.12 – Localización universal**: Soporte completo de traducción en 10 idiomas.
 
 ---
 

@@ -6,20 +6,20 @@
 
 ---
 
-## 📊 Minecraft Compatibility Matrix
+## 📊 Minecraft 호환성 매트릭스
 
-| Minecraft Version | Speedometer Version | Build Tag | Support Status | Primary JDK |
+| Minecraft 버전 | Speedometer 버전 | 빌드 태그 | 지원 상태 | 기본 JDK |
 | :--- | :--- | :--- | :--- | :--- |
 | **MC 26.3** | **1.2.12+26.3** | `speedometer-1.2.12+26.3.jar` | **Active / Latest** | **JDK 25** |
 | **MC 26.2** | **1.2.12+26.2** | `speedometer-1.2.12+26.2.jar` | **Active / Stable** | **JDK 25** |
-| **MC 26.2** | **1.2.2-26.2** | `speedometer-1.2.2-26.2.jar` | Legacy Release | JDK 25 |
-| **MC 26.2** | **1.2.1-26.2** | `speedometer-1.2.1-26.2.jar` | Legacy Release | JDK 25 |
-| **MC 26.2** | **1.1.0-26.2** | `f3-speedometer-1.1.0-26.2.jar` | Legacy Release | JDK 25 |
-| **MC 26.2** | **1.0.0-26.2** | `f3-speedometer-1.0.0-26.2.jar` | Initial Release | JDK 25 |
+| **MC 26.2** | **1.2.2-26.2** | `speedometer-1.2.2-26.2.jar` | 이전 릴리스 | JDK 25 |
+| **MC 26.2** | **1.2.1-26.2** | `speedometer-1.2.1-26.2.jar` | 이전 릴리스 | JDK 25 |
+| **MC 26.2** | **1.1.0-26.2** | `f3-speedometer-1.1.0-26.2.jar` | 이전 릴리스 | JDK 25 |
+| **MC 26.2** | **1.0.0-26.2** | `f3-speedometer-1.0.0-26.2.jar` | 최초 릴리스 | JDK 25 |
 
 ---
 
-## 🔒 Dependency Bounds Specification (`fabric.mod.json`)
+## 🔒 의존성 범위 사양 (`fabric.mod.json`)
 
 ```json
 "depends": {
@@ -30,12 +30,12 @@
 
 ---
 
-## 📜 Version Evolution & Migration Notes
+## 📜 버전 발전사 및 마이그레이션 노트
 
-1. **v1.0.0 – Initial Release**: Native F3 debug overlay rendering player speed in blocks per second (b/s).
-2. **v1.1.0 – Vanilla Engine Alignment**: Migrated from custom physics delta calculations to Minecraft's native `Entity.getKnownSpeed()` API.
-3. **v1.2.1 – Smart Consolidation**: Introduced `DebugEntryPlayerSpeedWrapper` spy-wrapper pattern.
-4. **v1.2.12 – Universal Localization**: Complete translation support across 10 languages.
+1. **v1.0.0 – 최초 릴리스**: 초당 블록 수(b/s) 단위로 플레이어 속도를 표시하는 네이티브 F3 디버그 오버레이.
+2. **v1.1.0 – 바닐라 엔진 연동**: 커스텀 물리 델타 계산에서 Minecraft의 네이티브 `Entity.getKnownSpeed()` API로 이전.
+3. **v1.2.1 – 스마트 줄 통합**: `DebugEntryPlayerSpeedWrapper` 래퍼 패턴 도입.
+4. **v1.2.12 – 유니버설 로컬라이제이션**: 10개 언어 전체 번역 지원.
 
 ---
 

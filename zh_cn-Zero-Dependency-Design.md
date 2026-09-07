@@ -4,23 +4,23 @@
 
 ---
 
-## 📊 Dependency Comparison Infobox
+## 📊 依赖关系对比信息框
 
-| Category | Standard Fabric Mod | Speedometer |
+| 对比类别 | 标准 Fabric 模组 | Speedometer |
 | :--- | :--- | :--- |
 | **Fabric Loader Requirement** | `0.15.0+` | `0.15.0+` |
-| **Fabric API Requirement** | Required (`fabric-api`) | **Not Required (0 Dependencies)** |
-| **GUI Framework Requirement** | Required (`cloth-config` / `yacl`) | **Not Required (Uses Vanilla F3+F6)** |
-| **JAR File Size** | $\sim 500\text{ KB} - 2\text{ MB}$ | **$\sim 78\text{ KB}$** |
+| **Fabric API 依赖需求** | 必须安装 (`fabric-api`) | **不需要 (零依赖)** |
+| **GUI 界面框架要求** | 必须安装 (`cloth-config` / `yacl`) | **不需要 (直接使用原版 F3+F6)** |
+| **JAR 文件大小** | $\sim 500\text{ KB} - 2\text{ MB}$ | **$\sim 78\text{ KB}$** |
 | **Initialization Overhead** | $\sim 50 - 200\text{ ms}$ | **$< 1\text{ ms}$** |
 
 ---
 
-## 💡 Rationale & Benefits
+## 💡 架构理念与核心收益
 
-1. **Maximum Portability & Compatibility**: Zero external library breakage risks.
-2. **Zero Overhead**: Loads in $< 1\text{ ms}$ at game launch.
-3. **Ultra-Lightweight Footprint**: Compiled JAR under $80\text{ KB}$.
+1. **极致便携性与兼容性**：零外部库损坏风险。
+2. **零开销**：游戏启动时加载耗时 $< 1\text{ ms}$。
+3. **超轻量体积**：编译后 JAR 小于 $80\text{ KB}$。
 
 ---
 

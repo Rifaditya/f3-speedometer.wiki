@@ -4,7 +4,7 @@ Esta página documenta como o **Velocímetro** se integra ao pipeline de renderi
 
 ---
 
-## 📊 F3 Debug Integration Infobox
+## 📊 Ficha de integração com F3
 
 | Property | Value |
 | :--- | :--- |
@@ -17,7 +17,7 @@ Esta página documenta como o **Velocímetro** se integra ao pipeline de renderi
 
 ---
 
-## 🏗 Architecture Diagram
+## 🏗 Diagrama de arquitetura
 
 ```
 +----------------------------------------------------------------+
@@ -31,22 +31,22 @@ Esta página documenta como o **Velocímetro** se integra ao pipeline de renderi
         +-----------------------+-----------------------+
         |                                               |
    register()                                      put()
-   Speedometer ID                                  Player Speed ID
+   ID do Speedometer                               ID de velocidade do jogador
         |                                               |
  DebugEntrySpeedometer                     DebugEntryPlayerSpeedWrapper
-   (Standalone Line)                         (Consolidated Line)
+   (Linha separada)                          (Linha consolidada)
 ```
 
 ---
 
-## ⚙️ Registration Workflow
+## ⚙️ Fluxo de registro
 
-1. **Static Class Loading Injection (`DebugScreenEntriesMixin`)**:
-   During tail initialization (`<clinit>`) of `DebugScreenEntries`, Speedometer invokes the private static `register` method to add `speedometer` to vanilla's entry registry (`ENTRIES_BY_ID`).
-2. **Default Status Initialization (`DebugScreenEntryListMixin`)**:
-   When `DebugScreenEntryList.rebuildCurrentList()` executes, Speedometer verifies if `speedometer` exists in `allStatuses`. If absent, it automatically registers `speedometer` with `DebugScreenEntryStatus.IN_OVERLAY`.
+1. **Injeção no carregamento de classe estática (`DebugScreenEntriesMixin`)**:
+   Durante a inicialização (`<clinit>`) de `DebugScreenEntries`, o Speedometer chama o método privado `register` para adicionar o `speedometer` ao registro vanilla (`ENTRIES_BY_ID`).
+2. **Inicialização do estado padrão (`DebugScreenEntryListMixin`)**:
+   Quando `DebugScreenEntryList.rebuildCurrentList()` é executado, o Speedometer verifica a presença do `speedometer` e o registra como `IN_OVERLAY` se ausente.
 3. **Spy Wrapper Replacement**:
-   If vanilla natively registers `player_speed` (e.g. in Minecraft 26.3+), `DebugScreenEntriesMixin` replaces vanilla's `DebugScreenEntry` object in `ENTRIES_BY_ID` with our `DebugEntryPlayerSpeedWrapper`.
+   Se o vanilla registrar nativamente `player_speed` (ex: Minecraft 26.3+), o `DebugScreenEntriesMixin` substitui o objeto nativo pelo nosso `DebugEntryPlayerSpeedWrapper`.
 
 ---
 

@@ -4,11 +4,11 @@ Diese Seite beschreibt die mathematischen Formeln, Vektormechaniken und Tick-zu-
 
 ---
 
-## 📊 数学 / Math Infobox
+## 📊 Mathematik-Infobox
 
-| Property | Formula / Value |
+| Eigenschaft | Formel / Wert |
 | :--- | :--- |
-| **Vanilla Tick Rate** | $20.0\text{ ticks} = 1.0\text{ second}$ |
+| **Vanilla-Tick-Rate** | $20.0\text{ Ticks} = 1.0\text{ Sekunde}$ |
 | **Native Speed Source** | `entity.getKnownSpeed()` ($\text{Vec3}$) |
 | **Total 3D Speed ($S$)** | $S = \sqrt{v_x^2 + v_y^2 + v_z^2} \times 20.0$ |
 | **Horizontal Speed ($H$)** | $H = \sqrt{v_x^2 + v_z^2} \times 20.0$ |
@@ -18,24 +18,24 @@ Diese Seite beschreibt die mathematischen Formeln, Vektormechaniken und Tick-zu-
 
 ---
 
-## 🧮 Mathematical Formulas
+## 🧮 Mathematische Formeln
 
-Minecraft calculates entity movement internally per tick. Let $\vec{v} = (v_x, v_y, v_z)$ represent the velocity vector returned by `entity.getKnownSpeed()` in units of $\text{blocks/tick}$.
+Minecraft berechnet Entitätsbewegungen intern pro Tick. Sei $\vec{v} = (v_x, v_y, v_z)$ der Geschwindigkeitsvektor von `entity.getKnownSpeed()` in $\text{blocks/tick}$.
 
-### 1. Total 3D Velocity Conversion
+### 1. Umrechnung der 3D-Gesamtgeschwindigkeit
 $$S_{\text{bps}} = \|\vec{v}\| \times 20.0 = \sqrt{v_x^2 + v_y^2 + v_z^2} \times 20.0$$
 
-### 2. Horizontal Velocity ($H$)
+### 2. Horizontale Geschwindigkeit ($H$)
 $$H_{\text{bps}} = \sqrt{v_x^2 + v_z^2} \times 20.0$$
 
-### 3. Vertical Velocity ($V$)
+### 3. Vertikale Geschwindigkeit ($V$)
 $$V_{\text{bps}} = |v_y| \times 20.0$$
 
 ---
 
-## 🔄 Tick-to-Second Conversion Matrix
+## 🔄 Tick-zu-Sekunde-Umrechnungsmatrix
 
-| Movement Action | Raw Velocity ($\text{blocks/tick}$) | Horizontal ($H$) | Vertical ($V$) | Speedometer Output (b/s) |
+| Bewegungsaktion | Rohgeschwindigkeit ($\text{blocks/tick}$) | Horizontal ($H$) | Vertikal ($V$) | Speedometer-Ausgabe (b/s) |
 | :--- | :--- | :--- | :--- | :--- |
 | **Gehen** | $0.215\text{ b/t}$ | $4.30\text{ b/s}$ | $0.00\text{ b/s}$ | `Speed: 4.30 b/s (H: 4.30, V: 0.00)` |
 | **Sprinten** | $0.280\text{ b/t}$ | $5.60\text{ b/s}$ | $0.00\text{ b/s}$ | `Speed: 5.60 b/s (H: 5.60, V: 0.00)` |

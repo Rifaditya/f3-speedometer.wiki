@@ -4,30 +4,30 @@ Esta página documenta a formatação dinâmica que elimina tremores na caixa de
 
 ---
 
-## 📊 Formatting Specification Infobox
+## 📊 Infobox de especificação de formatação
 
 | Property | Details |
 | :--- | :--- |
-| **Locale System** | `Locale.ROOT` (Guarantees `.` decimal separator worldwide) |
-| **Format Specifier** | `%.2f` (Dynamic floating point conversion) |
-| **Legacy Rigid Pattern (Banned)** | `%6.2f` (Fixed 6-char width with space padding) |
-| **Current Pattern** | `String.format(Locale.ROOT, "Speed: %.2f b/s (H: %.2f, V: %.2f)", targetSpeed, targetHoriz, targetVert)` |
+| **Sistema de localidade** | `Locale.ROOT` (garante o separador decimal `.` mundialmente) |
+| **Especificador de formato** | `%.2f` (conversão dinâmica de ponto flutuante) |
+| **Padrão rígido legado (banido)** | `%6.2f` (largura fixa de 6 caracteres com espaços) |
+| **Padrão atual** | `String.format(Locale.ROOT, "Speed: %.2f b/s (H: %.2f, V: %.2f)", targetSpeed, targetHoriz, targetVert)` |
 
 ---
 
-## 🛠 Solving String Jitter & Padding Issues
+## 🛠 Resolução de oscilações de texto e problemas de preenchimento
 
-### Legacy Fixed Width Bug (`%6.2f`)
+### Bug legado de largura fixa (`%6.2f`)
 ```text
-"Speed:   4.30 b/s (H:   4.30, V:   0.00)"  <-- Unnecessary space gaps
+"Speed:   4.30 b/s (H:   4.30, V:   0.00)"  <-- Espaços desnecessários
 ```
 
-### Modern Dynamic Specifier (`%.2f`)
+### Especificador dinâmico moderno (`%.2f`)
 ```text
 "Speed: 4.30 b/s (H: 4.30, V: 0.00)"
 "Speed: 70.00 b/s (H: 70.00, V: 0.00)"
 ```
-This ensures smooth text box resizing, zero horizontal jitter, and consistent decimal separation regardless of system language settings.
+Isso garante redimensionamento suave da caixa de texto, zero oscilação e separação decimal consistente independente do idioma do sistema.
 
 ---
 

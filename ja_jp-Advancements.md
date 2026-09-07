@@ -4,22 +4,22 @@
 
 ---
 
-## 📊 Advancement System Infobox
+## 📊 進捗システム情報ボックス
 
 | Property | Details |
 | :--- | :--- |
-| **Custom Advancements** | None (Intentionally Omitted by Design) |
-| **Advancement Framework** | Vanilla Minecraft Advancement System |
-| **Mod Category** | Pure Client-Side Diagnostic Utility |
-| **Data Pack Hooks** | None Required |
+| **カスタム進捗** | なし (設計上意図的に省略) |
+| **進捗フレームワーク** | バニラ Minecraft 進捗システム |
+| **Mod カテゴリ** | 完全クライアントサイド診断ユーティリティ |
+| **データパックフック** | 不要 |
 
 ---
 
-## 💡 System Design & Vanilla Reliance
+## 💡 システム設計とバニラ準拠
 
-* Speedometer **does not add custom advancement JSONs** or achievement trees.
-* Relies entirely on vanilla achievements without altering gameplay progression.
-* Runs purely on the client side without affecting server world saves.
+* Speedometer は**カスタム進捗 JSON や進捗ツリーを追加しません**。
+* バニラの進捗のみに依存し、通常のゲーム進行を一切変更しません。
+* クライアント側でのみ動作し、サーバーのワールドセーブには一切影響しません。
 
 ---
 

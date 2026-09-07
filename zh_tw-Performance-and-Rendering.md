@@ -4,22 +4,22 @@
 
 ---
 
-## 📊 Performance Benchmark Infobox
+## 📊 效能基準測試資訊框
 
-| Metric | Measured Value | Impact Assessment |
+| 效能指標 | 實測數值 | 效能評估 |
 | :--- | :--- | :--- |
-| **Execution Time per Frame** | $< 0.001\text{ ms}$ ($< 1\text{ }\mu\text{s}$) | Negligible / Zero Impact |
-| **Memory Allocation per Tick** | 1 transient String ($< 64\text{ bytes}$) | Handled by JVM Eden Space |
-| **FPS Impact** | $0.00\text{ FPS}$ drop | Immeasurable |
-| **Garbage Collector Overhead** | Zero measurable GC pause impact | Negligible |
+| **每幀執行耗時** | $< 0.001\text{ ms}$ ($< 1\text{ }\mu\text{s}$) | 幾乎為零 / 對幀率完全無感 |
+| **每 Tick 記憶體分配** | 1 個臨時字串 ($< 64\text{ bytes}$) | JVM Eden 新生代直接回收 |
+| **FPS 幀率影響** | $0.00\text{ FPS}$ 掉幀 | 無法測出衰減 |
+| **GC 垃圾回收負擔** | 實測無任何停頓暫停影響 | 幾乎為零 |
 
 ---
 
-## 🔬 Rendering Pipeline Optimization
+## 🔬 渲染管線最佳化機制
 
-1. **Direct Vector Lookup**: Direct field accessor `entity.getKnownSpeed()`.
-2. **Early Return**: Yields immediately when disabled (`OFF`).
-3. **Optimized Math Operations**: Fast scalar multiplication ($20.0$) and single square root ($\sqrt{v_x^2 + v_z^2}$).
+1. **直接向量查找**：直接欄位存取器 `entity.getKnownSpeed()`。
+2. **提早返回**：停用 (`OFF`) 時立即讓出執行權。
+3. **最佳化數學運算**：快速純量乘法 ($20.0$) 與單次平方根運算 ($\sqrt{v_x^2 + v_z^2}$)。
 
 ---
 

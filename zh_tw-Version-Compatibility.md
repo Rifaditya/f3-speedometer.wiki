@@ -6,20 +6,20 @@
 
 ---
 
-## 📊 Minecraft Compatibility Matrix
+## 📊 Minecraft 相容性矩陣
 
-| Minecraft Version | Speedometer Version | Build Tag | Support Status | Primary JDK |
+| Minecraft 版本 | 速度計版本 | 組建標籤 | 支援狀態 | 主 JDK |
 | :--- | :--- | :--- | :--- | :--- |
 | **MC 26.3** | **1.2.12+26.3** | `speedometer-1.2.12+26.3.jar` | **Active / Latest** | **JDK 25** |
 | **MC 26.2** | **1.2.12+26.2** | `speedometer-1.2.12+26.2.jar` | **Active / Stable** | **JDK 25** |
-| **MC 26.2** | **1.2.2-26.2** | `speedometer-1.2.2-26.2.jar` | Legacy Release | JDK 25 |
-| **MC 26.2** | **1.2.1-26.2** | `speedometer-1.2.1-26.2.jar` | Legacy Release | JDK 25 |
-| **MC 26.2** | **1.1.0-26.2** | `f3-speedometer-1.1.0-26.2.jar` | Legacy Release | JDK 25 |
-| **MC 26.2** | **1.0.0-26.2** | `f3-speedometer-1.0.0-26.2.jar` | Initial Release | JDK 25 |
+| **MC 26.2** | **1.2.2-26.2** | `speedometer-1.2.2-26.2.jar` | 舊版釋出 | JDK 25 |
+| **MC 26.2** | **1.2.1-26.2** | `speedometer-1.2.1-26.2.jar` | 舊版釋出 | JDK 25 |
+| **MC 26.2** | **1.1.0-26.2** | `f3-speedometer-1.1.0-26.2.jar` | 舊版釋出 | JDK 25 |
+| **MC 26.2** | **1.0.0-26.2** | `f3-speedometer-1.0.0-26.2.jar` | 初始釋出 | JDK 25 |
 
 ---
 
-## 🔒 Dependency Bounds Specification (`fabric.mod.json`)
+## 🔒 依賴範圍約束規範 (`fabric.mod.json`)
 
 ```json
 "depends": {
@@ -30,12 +30,12 @@
 
 ---
 
-## 📜 Version Evolution & Migration Notes
+## 📜 版本演進與遷移備忘
 
-1. **v1.0.0 – Initial Release**: Native F3 debug overlay rendering player speed in blocks per second (b/s).
-2. **v1.1.0 – Vanilla Engine Alignment**: Migrated from custom physics delta calculations to Minecraft's native `Entity.getKnownSpeed()` API.
-3. **v1.2.1 – Smart Consolidation**: Introduced `DebugEntryPlayerSpeedWrapper` spy-wrapper pattern.
-4. **v1.2.12 – Universal Localization**: Complete translation support across 10 languages.
+1. **v1.0.0 – 初始釋出**：以每秒方塊數 (b/s) 渲染玩家速度的原生 F3 除錯覆蓋層。
+2. **v1.1.0 – 原版引擎對齊**：從自訂物理位移增量計算遷移至 Minecraft 原生 `Entity.getKnownSpeed()` API。
+3. **v1.2.1 – 智慧合併**：引入 `DebugEntryPlayerSpeedWrapper` 間諜包裝器模式。
+4. **v1.2.12 – 通用在地化**：跨 10 種語言的完整翻譯支援。
 
 ---
 

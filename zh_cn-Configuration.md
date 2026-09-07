@@ -6,28 +6,28 @@
 
 ## 📊 Configuration Infobox
 
-| Configuration System | Method |
+| 配置系统 | 交互途径 |
 | :--- | :--- |
-| **Config Framework** | Native Vanilla F3 Options Screen (`DebugScreenEntryList`) |
+| **配置框架** | 原版原生 F3 调试选项界面 (`DebugScreenEntryList`) |
 | **Access Keybinding** | **`F3 + F6`** |
 | **ConfigFile Location** | Native `options.txt` |
-| **External Dependencies** | **None** (No ModMenu, Cloth Config, or YACL required) |
+| **外部依赖** | **无** (无需 ModMenu、Cloth Config 或 YACL) |
 
 ---
 
-## ⚙️ How to Access & Adjust Options
+## ⚙️ 如何访问与调整选项
 
 ```text
-Press F3 + F6 in-game -> Navigate to F3 Options -> Locate "speedometer" -> Toggle Status
+游戏内按 F3 + F6 -> 进入 F3 选项 -> 找到 "speedometer" -> 切换显示状态
 ```
 
-1. Press **`F3 + F6`** on your keyboard to open the vanilla **F3 Debug Options Screen**.
-2. Scroll to locate `speedometer`.
-3. Click to cycle display modes:
+1. 按下键盘上的 **`F3 + F6`** 打开原版 **F3 调试选项屏幕**。
+2. 滚动找到 `speedometer`。
+3. 点击循环切换显示模式：
    - **`在覆盖层中 (In Overlay)`**: Rendered whenever F3 debug overlay is active.
    - **`始终显示 (Always)`**: Continuously rendered on screen regardless of general F3 state.
    - **`关闭 (OFF)`**: Completely hidden.
-4. Click **`Done`** to save.
+4. 点击 **`Done`**（完成）保存设置。
 
 ---
 

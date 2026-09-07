@@ -4,7 +4,7 @@ La versión principal de **Velocímetro** está dirigida a **Minecraft 26.2**, c
 
 ---
 
-## 📋 Version Metadata Infobox
+## 📋 Cuadro de metadatos de versión
 
 | Parameter | Specification |
 | :--- | :--- |
@@ -18,20 +18,20 @@ La versión principal de **Velocímetro** está dirigida a **Minecraft 26.2**, c
 
 ---
 
-## ⚡ Core Features in Minecraft 26.2
+## ⚡ Características principales en Minecraft 26.2
 
-1. **Native F3 Debug Screen Registration**: Registered as `speedometer` in `DebugScreenEntries`.
-2. **Dynamic Keybinding Administration (`F3 + F6`)**: Toggle between `Always`, `In Overlay`, and `OFF`.
-3. **Smart Line Consolidation**: Automatically unifies with vanilla `player_speed`.
+1. **Registro nativo en depuración F3**: Registrado como `speedometer` en `DebugScreenEntries`.
+2. **Control de atajos de teclado (`F3 + F6`)**: Alterna entre `Always`, `In Overlay` y `OFF`.
+3. **Consolidación inteligente de líneas**: Se fusiona automáticamente con `player_speed`.
 
 ---
 
-## ⚙️ Installation Instructions
+## ⚙️ Instrucciones de instalación
 
-1. Ensure **Fabric Loader** (`0.15.0+`) is installed for Minecraft 26.2.
+1. Asegúrate de tener instalado **Fabric Loader** (`0.15.0+`) para Minecraft 26.2.
 2. Download `speedometer-1.2.12+26.2.jar`.
-3. Place the `.jar` file into your `.minecraft/mods/` directory.
-4. Launch the game and press **`F3`** (or **`F3 + F6`**).
+3. Coloca el archivo `.jar` en tu directorio `.minecraft/mods/`.
+4. Inicia el juego y presiona **`F3`** (o **`F3 + F6`**).
 
 ---
 

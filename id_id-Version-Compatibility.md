@@ -6,20 +6,20 @@ Halaman ini mendokumentasikan matriks kompatibilitas Minecraft dan riwayat evolu
 
 ---
 
-## 📊 Minecraft Compatibility Matrix
+## 📊 Matriks Kompatibilitas Minecraft
 
-| Minecraft Version | Speedometer Version | Build Tag | Support Status | Primary JDK |
+| Versi Minecraft | Versi Speedometer | Tag Build | Status Dukungan | JDK Utama |
 | :--- | :--- | :--- | :--- | :--- |
 | **MC 26.3** | **1.2.12+26.3** | `speedometer-1.2.12+26.3.jar` | **Active / Latest** | **JDK 25** |
 | **MC 26.2** | **1.2.12+26.2** | `speedometer-1.2.12+26.2.jar` | **Active / Stable** | **JDK 25** |
-| **MC 26.2** | **1.2.2-26.2** | `speedometer-1.2.2-26.2.jar` | Legacy Release | JDK 25 |
-| **MC 26.2** | **1.2.1-26.2** | `speedometer-1.2.1-26.2.jar` | Legacy Release | JDK 25 |
-| **MC 26.2** | **1.1.0-26.2** | `f3-speedometer-1.1.0-26.2.jar` | Legacy Release | JDK 25 |
-| **MC 26.2** | **1.0.0-26.2** | `f3-speedometer-1.0.0-26.2.jar` | Initial Release | JDK 25 |
+| **MC 26.2** | **1.2.2-26.2** | `speedometer-1.2.2-26.2.jar` | Rilis Sebelumnya | JDK 25 |
+| **MC 26.2** | **1.2.1-26.2** | `speedometer-1.2.1-26.2.jar` | Rilis Sebelumnya | JDK 25 |
+| **MC 26.2** | **1.1.0-26.2** | `f3-speedometer-1.1.0-26.2.jar` | Rilis Sebelumnya | JDK 25 |
+| **MC 26.2** | **1.0.0-26.2** | `f3-speedometer-1.0.0-26.2.jar` | Rilis Perdana | JDK 25 |
 
 ---
 
-## 🔒 Dependency Bounds Specification (`fabric.mod.json`)
+## 🔒 Spesifikasi Batasan Ketergantungan (`fabric.mod.json`)
 
 ```json
 "depends": {
@@ -30,12 +30,12 @@ Halaman ini mendokumentasikan matriks kompatibilitas Minecraft dan riwayat evolu
 
 ---
 
-## 📜 Version Evolution & Migration Notes
+## 📜 Evolusi Versi & Catatan Migrasi
 
-1. **v1.0.0 – Initial Release**: Native F3 debug overlay rendering player speed in blocks per second (b/s).
-2. **v1.1.0 – Vanilla Engine Alignment**: Migrated from custom physics delta calculations to Minecraft's native `Entity.getKnownSpeed()` API.
-3. **v1.2.1 – Smart Consolidation**: Introduced `DebugEntryPlayerSpeedWrapper` spy-wrapper pattern.
-4. **v1.2.12 – Universal Localization**: Complete translation support across 10 languages.
+1. **v1.0.0 – Rilis Perdana**: Tampilan overlay debug F3 bawaan yang menampilkan kecepatan pemain dalam blok per detik (b/s).
+2. **v1.1.0 – Penyelarasan Engine Vanilla**: Beralih dari perhitungan delta fisika kustom ke API bawaan `Entity.getKnownSpeed()`.
+3. **v1.2.1 – Penggabungan Cerdas**: Memperkenalkan pola pembungkus `DebugEntryPlayerSpeedWrapper`.
+4. **v1.2.12 – Lokalisasi Universal**: Dukungan terjemahan lengkap di 10 bahasa.
 
 ---
 

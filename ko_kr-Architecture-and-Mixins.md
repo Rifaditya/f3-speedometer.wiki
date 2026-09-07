@@ -4,7 +4,7 @@
 
 ---
 
-## 📊 Package Architecture Diagram
+## 📊 패키지 아키텍처 다이어그램
 
 ```text
 net.vanillaoutsider.speedometer
@@ -20,20 +20,20 @@ net.vanillaoutsider.speedometer
 
 ---
 
-## 🧩 Mixin Target Breakdown Table
+## 🧩 Mixin 주입 대상 상세 분석표
 
-| Mixin Class | Target Minecraft Class | Target Method / Point | Injection Type | Purpose |
+| Mixin 클래스 | 대상 Minecraft 클래스 | 대상 메서드 / 지점 | 주입 유형 | 목적 |
 | :--- | :--- | :--- | :--- | :--- |
-| `DebugScreenEntriesMixin` | `net.minecraft.client.gui.components.debug.DebugScreenEntries` | `<clinit>` `@At("TAIL")` | `@Inject` | Registers `speedometer` entry ID and wraps native `player_speed` entry if present. |
-| `DebugScreenEntriesMixin` | `net.minecraft.client.gui.components.debug.DebugScreenEntries` | `register` | `@Invoker` | Invokes private vanilla `register(Identifier, DebugScreenEntry)` method. |
-| `DebugScreenEntryListMixin` | `net.minecraft.client.gui.components.debug.DebugScreenEntryList` | `rebuildCurrentList` `@At("HEAD")` | `@Inject` | Ensures `speedometer` status defaults to `DebugScreenEntryStatus.IN_OVERLAY`. |
+| `DebugScreenEntriesMixin` | `net.minecraft.client.gui.components.debug.DebugScreenEntries` | `<clinit>` `@At("TAIL")` | `@Inject` | `speedometer` 항목 ID를 등록하고 네이티브 `player_speed` 항목이 존재할 경우 래핑합니다. |
+| `DebugScreenEntriesMixin` | `net.minecraft.client.gui.components.debug.DebugScreenEntries` | `register` | `@Invoker` | 바닐라 비공개 `register(Identifier, DebugScreenEntry)` 메서드를 호출합니다. |
+| `DebugScreenEntryListMixin` | `net.minecraft.client.gui.components.debug.DebugScreenEntryList` | `rebuildCurrentList` `@At("HEAD")` | `@Inject` | `speedometer` 상태가 기본적으로 `DebugScreenEntryStatus.IN_OVERLAY`로 설정되도록 보장합니다. |
 
 ---
 
-## 🔒 Thread Safety & Non-Blocking Guarantee
+## 🔒 스레드 안전성 및 비차단 보장
 
-* All Mixin injections execute exclusively on Minecraft's Client Render Thread.
-* Non-blocking implementation with zero locks guarantees zero frame drops ($<0.001\text{ ms}$).
+* 모든 Mixin 주입은 Minecraft 클라이언트 렌더 스레드에서만 독점적으로 실행됩니다.
+* 락(Lock) 없는 완벽한 비차단 구현으로 프레임 드롭 제로($<0.001\text{ ms}$)를 보장합니다.
 
 ---
 

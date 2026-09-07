@@ -6,28 +6,28 @@ Halaman ini mendokumentasikan cara mengonfigurasi **Spidometer** menggunakan ops
 
 ## 📊 Configuration Infobox
 
-| Configuration System | Method |
+| Sistem Konfigurasi | Metode |
 | :--- | :--- |
-| **Config Framework** | Native Vanilla F3 Options Screen (`DebugScreenEntryList`) |
+| **Kerangka Konfigurasi** | Layar Opsi F3 Asli Vanilla (`DebugScreenEntryList`) |
 | **Access Keybinding** | **`F3 + F6`** |
 | **ConfigFile Location** | Native `options.txt` |
-| **External Dependencies** | **None** (No ModMenu, Cloth Config, or YACL required) |
+| **Ketergantungan Eksternal** | **Tidak ada** (Tidak butuh ModMenu, Cloth Config, atau YACL) |
 
 ---
 
-## ⚙️ How to Access & Adjust Options
+## ⚙️ Cara Mengakses & Mengatur Opsi
 
 ```text
-Press F3 + F6 in-game -> Navigate to F3 Options -> Locate "speedometer" -> Toggle Status
+Tekan F3 + F6 di dalam game -> Opsi F3 -> Cari "speedometer" -> Alihkan status tampilan
 ```
 
-1. Press **`F3 + F6`** on your keyboard to open the vanilla **F3 Debug Options Screen**.
-2. Scroll to locate `speedometer`.
-3. Click to cycle display modes:
+1. Tekan **`F3 + F6`** pada keyboard Anda untuk membuka Layar Opsi Debug F3 vanilla.
+2. Gulir untuk menemukan `speedometer`.
+3. Klik untuk beralih mode tampilan secara bergiliran:
    - **`Di Overlay (In Overlay)`**: Rendered whenever F3 debug overlay is active.
    - **`Selalu (Always)`**: Continuously rendered on screen regardless of general F3 state.
    - **`Mati (OFF)`**: Completely hidden.
-4. Click **`Done`** to save.
+4. Klik **`Selesai`** untuk menyimpan.
 
 ---
 

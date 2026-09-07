@@ -4,30 +4,30 @@
 
 ---
 
-## 📊 Formatting Specification Infobox
+## 📊 文字列フォーマット仕様インフォボックス
 
 | Property | Details |
 | :--- | :--- |
-| **Locale System** | `Locale.ROOT` (Guarantees `.` decimal separator worldwide) |
-| **Format Specifier** | `%.2f` (Dynamic floating point conversion) |
-| **Legacy Rigid Pattern (Banned)** | `%6.2f` (Fixed 6-char width with space padding) |
-| **Current Pattern** | `String.format(Locale.ROOT, "Speed: %.2f b/s (H: %.2f, V: %.2f)", targetSpeed, targetHoriz, targetVert)` |
+| **ロケールシステム** | `Locale.ROOT` (世界共通で小数点 `.` を保証) |
+| **フォーマット指定子** | `%.2f` (動的浮動小数点変換) |
+| **従来の固定パターン (廃止)** | `%6.2f` (空白余白付き 6 文字固定幅) |
+| **現在のパターン** | `String.format(Locale.ROOT, "Speed: %.2f b/s (H: %.2f, V: %.2f)", targetSpeed, targetHoriz, targetVert)` |
 
 ---
 
-## 🛠 Solving String Jitter & Padding Issues
+## 🛠 文字列のジッターと不要なスペース余白の解消
 
-### Legacy Fixed Width Bug (`%6.2f`)
+### 従来の固定幅によるバグ (`%6.2f`)
 ```text
-"Speed:   4.30 b/s (H:   4.30, V:   0.00)"  <-- Unnecessary space gaps
+"Speed:   4.30 b/s (H:   4.30, V:   0.00)"  <-- 不要なスペースの間隔
 ```
 
-### Modern Dynamic Specifier (`%.2f`)
+### 最新の動的指定子 (`%.2f`)
 ```text
 "Speed: 4.30 b/s (H: 4.30, V: 0.00)"
 "Speed: 70.00 b/s (H: 70.00, V: 0.00)"
 ```
-This ensures smooth text box resizing, zero horizontal jitter, and consistent decimal separation regardless of system language settings.
+これにより、テキストボックスの滑らかなリサイズ、水平方向のジッターの排除、システム言語に依存しない小数点表記の一貫性が保証されます。
 
 ---
 

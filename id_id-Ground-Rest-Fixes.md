@@ -4,30 +4,30 @@ Halaman ini mendokumentasikan perbaikan pembacaan kecepatan semu (`1.57 m/s`) sa
 
 ---
 
-## 📊 Ground Rest Fix Infobox
+## 📊 Infobox Perbaikan Diam di Tanah
 
-| Aspect | Legacy Implementation (v1.0.0) | Modern Implementation (v1.1.0+) |
+| Aspek | Implementasi Warisan (v1.0.0) | Implementasi Modern (v1.1.0+) |
 | :--- | :--- | :--- |
-| **Physics Method** | Custom position delta ($\Delta p = p_t - p_{t-1}$) | Vanilla `Entity.getKnownSpeed()` API |
-| **Resting Speed Issue** | Showed $1.57\text{ m/s}$ due to gravity resets | Shows $0.00\text{ b/s}$ cleanly when stationary |
-| **Ground Detection** | Ad-hoc block collision checks | Native Minecraft velocity vector management |
-| **Accuracy** | Prone to tick rounding errors | 100% precision aligned with vanilla physics |
+| **Metode Fisika** | Delta posisi kustom ($\Delta p = p_t - p_{t-1}$) | API Vanilla `Entity.getKnownSpeed()` |
+| **Masalah Kecepatan Diam** | Menampilkan $1.57\text{ m/s}$ karena reset gravitasi | Menampilkan $0.00\text{ b/s}$ bersih saat diam |
+| **Deteksi Tanah** | Pemeriksaan tabrakan blok ad-hoc | Manajemen vektor kecepatan native Minecraft |
+| **Akurasi** | Rentan terhadap kesalahan pembulatan | 100% presisi selaras dengan fisika vanilla |
 
 ---
 
-## 🛠 Problem & Solution Analysis
+## 🛠 Analisis Masalah & Solusi
 
-### The Legacy Resting Artifact
-In early releases (v1.0.0), calculating velocity by subtracting coordinates between consecutive frames caused a bug: when standing on solid ground, Minecraft continuously resets downward velocity ($v_y \approx -0.0784$). This was recorded as movement ($1.57\text{ m/s}$).
+### Artefak Diam Warisan
+Pada rilis awal (v1.0.0), menghitung kecepatan dengan mengurangkan koordinat antar frame menyebabkan bug: saat diam di tanah padat, Minecraft terus mereset kecepatan ke bawah ($v_y \approx -0.0784$). Ini tercatat sebagai pergerakan ($1.57\text{ m/s}$).
 
-### The Fix: Native `getKnownSpeed()` Integration
-Starting in v1.1.0, Speedometer eliminated custom position delta calculations in favor of Minecraft's native `Entity.getKnownSpeed()` API:
+### Solusi: Integrasi Native `getKnownSpeed()`
+Mulai v1.1.0, Speedometer menghapus kalkulasi delta posisi kustom dan beralih ke API bawaan Minecraft `Entity.getKnownSpeed()`:
 
 ```java
 Vec3 knownSpeed = entity.getKnownSpeed();
 ```
 
-Stationary players cleanly report $(0.00, 0.00, 0.00)$, yielding $0.00\text{ b/s}$.
+Pemain yang diam dengan bersih melaporkan $(0.00, 0.00, 0.00)$, menghasilkan $0.00\text{ b/s}$ dengan sempurna.
 
 ---
 

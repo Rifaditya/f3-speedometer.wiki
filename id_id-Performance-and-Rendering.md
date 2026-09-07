@@ -4,22 +4,22 @@ Dokumen ini menyajikan data profil performa, alokasi memori, dan analisis beban 
 
 ---
 
-## 📊 Performance Benchmark Infobox
+## 📊 Infobox Tolok Ukur Kinerja
 
-| Metric | Measured Value | Impact Assessment |
+| Metrik | Nilai Terukur | Penilaian Dampak |
 | :--- | :--- | :--- |
-| **Execution Time per Frame** | $< 0.001\text{ ms}$ ($< 1\text{ }\mu\text{s}$) | Negligible / Zero Impact |
-| **Memory Allocation per Tick** | 1 transient String ($< 64\text{ bytes}$) | Handled by JVM Eden Space |
-| **FPS Impact** | $0.00\text{ FPS}$ drop | Immeasurable |
-| **Garbage Collector Overhead** | Zero measurable GC pause impact | Negligible |
+| **Waktu Eksekusi per Bingkai** | $< 0.001\text{ ms}$ ($< 1\text{ }\mu\text{s}$) | Sangat kecil / Nol Dampak |
+| **Alokasi Memori per Tick** | 1 String sementara ($< 64\text{ byte}$) | Ditangani oleh Eden Space JVM |
+| **Dampak FPS** | Penurunan $0.00\text{ FPS}$ | Tidak terukur |
+| **Beban Garbage Collector** | Nol dampak jeda GC yang terukur | Sangat kecil |
 
 ---
 
-## 🔬 Rendering Pipeline Optimization
+## 🔬 Optimalisasi Saluran Rendering
 
-1. **Direct Vector Lookup**: Direct field accessor `entity.getKnownSpeed()`.
-2. **Early Return**: Yields immediately when disabled (`OFF`).
-3. **Optimized Math Operations**: Fast scalar multiplication ($20.0$) and single square root ($\sqrt{v_x^2 + v_z^2}$).
+1. **Pencarian Vektor Langsung**: Pengakses bidang langsung `entity.getKnownSpeed()`.
+2. **Penghentian Dini**: Langsung berhenti saat dinonaktifkan (`OFF`).
+3. **Operasi Matematika Teroptimasi**: Perkalian skalar cepat ($20.0$) dan akar kuadrat tunggal ($\sqrt{v_x^2 + v_z^2}$).
 
 ---
 

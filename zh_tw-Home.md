@@ -18,7 +18,7 @@
 | **Target Minecraft Version** | **26.2** (`>=26.2-`) |
 | **Environment** | **Client-Side Only** (`client`) |
 | **Dependencies** | **Fabric Loader** (`>=0.15.0`) |
-| **License** | **GNU General Public License v3.0 (GPLv3)** |
+| **開源授權條款** | **GNU 通用公共授權條款 v3.0 (GPLv3)** |
 | **Author / Developer** | **Dasik (Rifaditya)** |
 
 ---

@@ -4,22 +4,22 @@
 
 ---
 
-## 📊 Command System Infobox
+## 📊 コマンドシステムインフォボックス
 
 | Property | Details |
 | :--- | :--- |
-| **Brigadier Commands** | None (Intentionally Omitted by Design) |
-| **Configuration Interface** | Keybinding (`F3 + F6` Debug Menu) |
-| **Permission Level Required** | None (Available to all players) |
-| **Server Command Dependencies** | Zero |
+| **Brigadier コマンド** | なし (設計上意図的に省略) |
+| **設定インターフェース** | キーバインド (`F3 + F6` デバッグメニュー) |
+| **必要な権限レベル** | なし (すべてのプレイヤーが利用可能) |
+| **サーバーコマンド依存関係** | ゼロ |
 
 ---
 
-## 💡 System Design & Keybinding Administration
+## 💡 システム設計とキーバインド管理
 
-* Speedometer does not implement chat commands (`/speedometer`).
-* All overlay toggles are handled via the native **`F3 + F6` Debug Options Screen**.
-* Eliminates chat command clutter and multiplayer permission conflicts.
+* Speedometer はチャットコマンド（`/speedometer`）を実装していません。
+* すべてのオーバーレイ切り替えはネイティブの **`F3 + F6` デバッグオプション画面** から行えます。
+* チャットコマンドの乱立やマルチプレイ時の権限競合を完全に排除します。
 
 ---
 

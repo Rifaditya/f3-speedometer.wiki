@@ -4,7 +4,7 @@
 
 ---
 
-## 📋 Version Metadata Infobox
+## 📋 バージョンメタデータインフォボックス
 
 | Parameter | Specification |
 | :--- | :--- |
@@ -18,20 +18,20 @@
 
 ---
 
-## ⚡ Core Features in Minecraft 26.2
+## ⚡ Minecraft 26.2 におけるコア機能
 
-1. **Native F3 Debug Screen Registration**: Registered as `speedometer` in `DebugScreenEntries`.
-2. **Dynamic Keybinding Administration (`F3 + F6`)**: Toggle between `Always`, `In Overlay`, and `OFF`.
-3. **Smart Line Consolidation**: Automatically unifies with vanilla `player_speed`.
+1. **ネイティブ F3 デバッグ画面登録**：`DebugScreenEntries` に `speedometer` として登録。
+2. **動的キーバインド管理 (`F3 + F6`)**：`Always`（常時表示）、`In Overlay`（オーバーレイ内表示）、`OFF`（無効）を切り替え。
+3. **スマート行統合**：バニラの `player_speed` と自動で 1 行に統合。
 
 ---
 
-## ⚙️ Installation Instructions
+## ⚙️ インストール手順
 
-1. Ensure **Fabric Loader** (`0.15.0+`) is installed for Minecraft 26.2.
+1. Minecraft 26.2 用の **Fabric Loader** (`0.15.0+`) がインストールされていることを確認します。
 2. Download `speedometer-1.2.12+26.2.jar`.
-3. Place the `.jar` file into your `.minecraft/mods/` directory.
-4. Launch the game and press **`F3`** (or **`F3 + F6`**).
+3. 作成された `.jar` ファイルを `.minecraft/mods/` ディレクトリに配置します。
+4. ゲームを起動し、**`F3`** (または **`F3 + F6`**) を押します。
 
 ---
 

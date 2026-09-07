@@ -4,22 +4,22 @@ Esta página documenta el estado de integración con el sistema de progresos (el
 
 ---
 
-## 📊 Advancement System Infobox
+## 📊 Cuadro informativo del sistema de logros
 
 | Property | Details |
 | :--- | :--- |
-| **Custom Advancements** | None (Intentionally Omitted by Design) |
-| **Advancement Framework** | Vanilla Minecraft Advancement System |
-| **Mod Category** | Pure Client-Side Diagnostic Utility |
-| **Data Pack Hooks** | None Required |
+| **Logros personalizados** | Ninguno (omitido intencionalmente) |
+| **Marco de logros** | Sistema de logros de Minecraft vainilla |
+| **Categoría del mod** | Utilidad de diagnóstico puramente del lado del cliente |
+| **Ganchos de Data Pack** | Ninguno requerido |
 
 ---
 
-## 💡 System Design & Vanilla Reliance
+## 💡 Diseño del sistema y compatibilidad vanilla
 
-* Speedometer **does not add custom advancement JSONs** or achievement trees.
-* Relies entirely on vanilla achievements without altering gameplay progression.
-* Runs purely on the client side without affecting server world saves.
+* Speedometer **no añade JSONs de logros personalizados** ni árboles de logros.
+* Se basa enteramente en los logros vainilla sin alterar la progresión del juego.
+* Se ejecuta puramente en el cliente sin afectar los guardados del mundo del servidor.
 
 ---
 

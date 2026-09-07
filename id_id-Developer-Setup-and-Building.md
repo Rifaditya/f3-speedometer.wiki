@@ -4,19 +4,19 @@ Panduan ini menyediakan prasyarat lingkungan, pengaturan repositori, kompilasi, 
 
 ---
 
-## 📊 Developer Prerequisites Infobox
+## 📊 Infobox Prasyarat Pengembang
 
-| Tool | Version Requirement | Purpose |
+| Alat | Persyaratan Versi | Tujuan |
 | :--- | :--- | :--- |
-| **JDK** | **Java 25** (`org.gradle.java.home=E:/JDK25`) | Primary compilation Java Development Kit |
-| **Gradle** | **9.3+** | Project build engine |
-| **Fabric Loom** | **1.15+** | Minecraft mod development plugin |
-| **Fabric Loader** | **0.19.1** | Runtime loader |
-| **Minecraft Target** | **26.2** | Decompiled source mapping target |
+| **JDK** | **Java 25** (`org.gradle.java.home=E:/JDK25`) | Kit Pengembangan Java kompilasi utama |
+| **Gradle** | **9.3+** | Mesin build proyek |
+| **Fabric Loom** | **1.15+** | Plugin pengembangan mod Minecraft |
+| **Fabric Loader** | **0.19.1** | Loader runtime |
+| **Target Minecraft** | **26.2** | Target pemetaan sumber yang didekompilasi |
 
 ---
 
-## 🛠 Building from Source
+## 🛠 Membangun dari Sumber
 
 ```bash
 git clone https://github.com/Rifaditya/f3-speedometer.git
@@ -24,14 +24,14 @@ cd f3-speedometer
 ./gradlew build --no-daemon
 ```
 
-JAR output path:
+Jalur keluaran JAR:
 ```text
 build/libs/speedometer-1.2.12+26.2.jar
 ```
 
 ---
 
-## 🧪 Automated Testing Protocol
+## 🧪 Protokol Pengujian Otomatis
 
 ```bash
 ./gradlew test --no-daemon

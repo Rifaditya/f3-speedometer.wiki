@@ -4,19 +4,19 @@
 
 ---
 
-## 📊 Entity Tracking Infobox
+## 📊 エンティティ追跡情報ボックス
 
-| Camera Context | Evaluated Target | Speed Source |
+| カメラコンテキスト | 評価対象 | 速度データソース |
 | :--- | :--- | :--- |
-| **Normal First/Third Person** | Player Entity (`client.player`) | `entity.getKnownSpeed()` |
-| **Spectator Mode (Free Fly)** | Spectator Camera Entity | `entity.getKnownSpeed()` |
-| **Spectator Mode (Mounted/Possessing Mob)** | Target Mob / Player | `entity.getKnownSpeed()` |
-| **Mounted on Boat / Horse / Minecart** | Vehicle Entity | `entity.getKnownSpeed()` |
-| **Null Entity Safety** | Fallback zero string | `Speed: 0.00 b/s (H: 0.00, V: 0.00)` |
+| **通常 1人称/3人称視点** | プレイヤー (`client.player`) | `entity.getKnownSpeed()` |
+| **スペクテイター（自由飛行）** | スペクテイターカメラ | `entity.getKnownSpeed()` |
+| **スペクテイター（対象に憑依）** | 対象モブ / プレイヤー | `entity.getKnownSpeed()` |
+| **ボート/馬/トロッコに騎乗中** | 乗り物エンティティ | `entity.getKnownSpeed()` |
+| **Null 安全対策** | ゼロ値フォールバック | `Speed: 0.00 b/s (H: 0.00, V: 0.00)` |
 
 ---
 
-## 🔄 Entity Resolution Logic
+## 🔄 エンティティ解決ロジック
 
 ```java
 Entity entity = client.getCameraEntity();
@@ -30,9 +30,9 @@ if (entity == null) {
 }
 ```
 
-1. **`client.getCameraEntity()`**: Primary lookup that checks the current active rendering viewpoint.
-2. **`entity == null` Fallback**: If the camera entity returns null, the code falls back to `client.player`.
-3. **Null-Safety Guard**: If both camera entity and player are null, Speedometer safely outputs zero speed without causing crashes.
+1. **`client.getCameraEntity()`**：現在のアクティブな描画視点を確認するプライマリ参照。
+2. **`entity == null` フォールバック**：カメラエンティティが null の場合、`client.player` に安全にフォールバック。
+3. **Null 安全ガード**：カメラとプレイヤーの両方が null の場合、クラッシュを防止し安全にゼロ速度を出力。
 
 ---
 

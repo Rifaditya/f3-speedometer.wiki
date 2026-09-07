@@ -4,22 +4,22 @@ Halaman ini mendokumentasikan perintah (semua konfigurasi diatur melalui menu `F
 
 ---
 
-## 📊 Command System Infobox
+## 📊 Infobox Sistem Perintah
 
 | Property | Details |
 | :--- | :--- |
-| **Brigadier Commands** | None (Intentionally Omitted by Design) |
-| **Configuration Interface** | Keybinding (`F3 + F6` Debug Menu) |
-| **Permission Level Required** | None (Available to all players) |
-| **Server Command Dependencies** | Zero |
+| **Perintah Brigadier** | Tidak ada (Sengaja Ditiadakan) |
+| **Antarmuka Konfigurasi** | Tombol pintas (Menu Debug `F3 + F6`) |
+| **Tingkat Izin yang Diperlukan** | Tidak ada (Tersedia untuk semua pemain) |
+| **Ketergantungan Perintah Server** | Nol |
 
 ---
 
-## 💡 System Design & Keybinding Administration
+## 💡 Desain Sistem & Administrasi Tombol Pintas
 
-* Speedometer does not implement chat commands (`/speedometer`).
-* All overlay toggles are handled via the native **`F3 + F6` Debug Options Screen**.
-* Eliminates chat command clutter and multiplayer permission conflicts.
+* Speedometer tidak mengimplementasikan perintah obrolan (`/speedometer`).
+* Semua toggle overlay ditangani melalui layar asli **`F3 + F6` Opsi Debug**.
+* Menghilangkan kekacauan perintah obrolan dan konflik izin multipemain.
 
 ---
 

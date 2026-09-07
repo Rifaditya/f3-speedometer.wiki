@@ -4,22 +4,22 @@
 
 ---
 
-## 📊 Advancement System Infobox
+## 📊 進度系統資訊框
 
 | Property | Details |
 | :--- | :--- |
-| **Custom Advancements** | None (Intentionally Omitted by Design) |
-| **Advancement Framework** | Vanilla Minecraft Advancement System |
-| **Mod Category** | Pure Client-Side Diagnostic Utility |
-| **Data Pack Hooks** | None Required |
+| **自訂進度** | 無 (架構設計有意省略) |
+| **進度架構** | 原版 Minecraft 進度系統 |
+| **模組類別** | 純客戶端診斷實用工具 |
+| **資料包鉤子** | 無需任何資料包掛鉤 |
 
 ---
 
-## 💡 System Design & Vanilla Reliance
+## 💡 系統設計與原版依賴
 
-* Speedometer **does not add custom advancement JSONs** or achievement trees.
-* Relies entirely on vanilla achievements without altering gameplay progression.
-* Runs purely on the client side without affecting server world saves.
+* 速度計**不會添加自訂進度 JSON 檔案**或破壞原有成就樹。
+* 完全沿用原版成就系統，絕不干擾正常遊戲進度。
+* 純客戶端運行，絕不觸碰或影響伺服端世界存檔。
 
 ---
 

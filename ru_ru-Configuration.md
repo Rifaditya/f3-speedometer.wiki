@@ -6,28 +6,28 @@
 
 ## 📊 Configuration Infobox
 
-| Configuration System | Method |
+| Система конфигурации | Метод |
 | :--- | :--- |
-| **Config Framework** | Native Vanilla F3 Options Screen (`DebugScreenEntryList`) |
+| **Фреймворк настроек** | Нативный экран опций F3 (`DebugScreenEntryList`) |
 | **Access Keybinding** | **`F3 + F6`** |
 | **ConfigFile Location** | Native `options.txt` |
-| **External Dependencies** | **None** (No ModMenu, Cloth Config, or YACL required) |
+| **Внешние зависимости** | **Нет** (не требуется ModMenu, Cloth Config или YACL) |
 
 ---
 
-## ⚙️ How to Access & Adjust Options
+## ⚙️ Доступ и настройка параметров
 
 ```text
-Press F3 + F6 in-game -> Navigate to F3 Options -> Locate "speedometer" -> Toggle Status
+Нажмите F3 + F6 в игре -> Откройте настройки F3 -> Найдите "speedometer" -> Измените статус
 ```
 
-1. Press **`F3 + F6`** on your keyboard to open the vanilla **F3 Debug Options Screen**.
-2. Scroll to locate `speedometer`.
-3. Click to cycle display modes:
+1. Нажмите **`F3 + F6`** на клавиатуре, чтобы открыть меню настроек экрана отладки F3.
+2. Прокрутите список и найдите пункт `speedometer`.
+3. Нажмите для циклического переключения режимов отображения:
    - **`В оверлее (In Overlay)`**: Rendered whenever F3 debug overlay is active.
    - **`Всегда (Always)`**: Continuously rendered on screen regardless of general F3 state.
    - **`Выкл (OFF)`**: Completely hidden.
-4. Click **`Done`** to save.
+4. Нажмите **`Готово`** для сохранения настроек.
 
 ---
 

@@ -4,19 +4,19 @@ Cette page documente la résolution de l'entité cible lors des changements de p
 
 ---
 
-## 📊 Entity Tracking Infobox
+## 📊 Fiche de suivi des entités
 
-| Camera Context | Evaluated Target | Speed Source |
+| Contexte de caméra | Cible évaluée | Source de vitesse |
 | :--- | :--- | :--- |
-| **Normal First/Third Person** | Player Entity (`client.player`) | `entity.getKnownSpeed()` |
-| **Spectator Mode (Free Fly)** | Spectator Camera Entity | `entity.getKnownSpeed()` |
-| **Spectator Mode (Mounted/Possessing Mob)** | Target Mob / Player | `entity.getKnownSpeed()` |
-| **Mounted on Boat / Horse / Minecart** | Vehicle Entity | `entity.getKnownSpeed()` |
-| **Null Entity Safety** | Fallback zero string | `Speed: 0.00 b/s (H: 0.00, V: 0.00)` |
+| **Vue classique 1re/3e pers.** | Joueur (`client.player`) | `entity.getKnownSpeed()` |
+| **Spectateur (vol libre)** | Caméra spectateur | `entity.getKnownSpeed()` |
+| **Spectateur (possession de mob)** | Mob / joueur cible | `entity.getKnownSpeed()` |
+| **À bord d'un véhicule** | Véhicule | `entity.getKnownSpeed()` |
+| **Sécurité entité nulle** | Chaîne zéro par défaut | `Speed: 0.00 b/s (H: 0.00, V: 0.00)` |
 
 ---
 
-## 🔄 Entity Resolution Logic
+## 🔄 Logique de résolution d'entité
 
 ```java
 Entity entity = client.getCameraEntity();
@@ -30,9 +30,9 @@ if (entity == null) {
 }
 ```
 
-1. **`client.getCameraEntity()`**: Primary lookup that checks the current active rendering viewpoint.
-2. **`entity == null` Fallback**: If the camera entity returns null, the code falls back to `client.player`.
-3. **Null-Safety Guard**: If both camera entity and player are null, Speedometer safely outputs zero speed without causing crashes.
+1. **`client.getCameraEntity()`** : Vérification principale du point de vue de rendu actif.
+2. **Solution de secours `entity == null`** : Si la caméra renvoie null, recours automatique à `client.player`.
+3. **Sécurité contre les pointeurs nuls** : Si la caméra et le joueur sont null, Speedometer affiche 0 en toute sécurité sans planter.
 
 ---
 

@@ -4,7 +4,7 @@
 
 ---
 
-## 📊 Package Architecture Diagram
+## 📊 代码包架构图解
 
 ```text
 net.vanillaoutsider.speedometer
@@ -20,20 +20,20 @@ net.vanillaoutsider.speedometer
 
 ---
 
-## 🧩 Mixin Target Breakdown Table
+## 🧩 Mixin 注入目标对照清单
 
-| Mixin Class | Target Minecraft Class | Target Method / Point | Injection Type | Purpose |
+| Mixin 类 | 目标 Minecraft 原版类 | 目标方法 / 注入点 | 注入类型 | 目的说明 |
 | :--- | :--- | :--- | :--- | :--- |
-| `DebugScreenEntriesMixin` | `net.minecraft.client.gui.components.debug.DebugScreenEntries` | `<clinit>` `@At("TAIL")` | `@Inject` | Registers `speedometer` entry ID and wraps native `player_speed` entry if present. |
-| `DebugScreenEntriesMixin` | `net.minecraft.client.gui.components.debug.DebugScreenEntries` | `register` | `@Invoker` | Invokes private vanilla `register(Identifier, DebugScreenEntry)` method. |
-| `DebugScreenEntryListMixin` | `net.minecraft.client.gui.components.debug.DebugScreenEntryList` | `rebuildCurrentList` `@At("HEAD")` | `@Inject` | Ensures `speedometer` status defaults to `DebugScreenEntryStatus.IN_OVERLAY`. |
+| `DebugScreenEntriesMixin` | `net.minecraft.client.gui.components.debug.DebugScreenEntries` | `<clinit>` `@At("TAIL")` | `@Inject` | 注册 `speedometer` 调试条目 ID，并在原生 `player_speed` 条目存在时进行包装拦截。 |
+| `DebugScreenEntriesMixin` | `net.minecraft.client.gui.components.debug.DebugScreenEntries` | `register` | `@Invoker` | 调用原版私有 `register(Identifier, DebugScreenEntry)` 注册方法。 |
+| `DebugScreenEntryListMixin` | `net.minecraft.client.gui.components.debug.DebugScreenEntryList` | `rebuildCurrentList` `@At("HEAD")` | `@Inject` | 确保 `speedometer` 的显示状态默认初始化为 `DebugScreenEntryStatus.IN_OVERLAY`。 |
 
 ---
 
-## 🔒 Thread Safety & Non-Blocking Guarantee
+## 🔒 线程安全与非阻塞保障
 
-* All Mixin injections execute exclusively on Minecraft's Client Render Thread.
-* Non-blocking implementation with zero locks guarantees zero frame drops ($<0.001\text{ ms}$).
+* 所有 Mixin 注入代码均严格独占运行在 Minecraft 客户端渲染线程中。
+* 零加锁的完全非阻塞式实现保证零掉帧 ($<0.001\text{ ms}$)。
 
 ---
 

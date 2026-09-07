@@ -4,22 +4,22 @@ Cette page documente l'intégration des progrès (le mod est purement client et 
 
 ---
 
-## 📊 Advancement System Infobox
+## 📊 Fiche du système de progrès
 
 | Property | Details |
 | :--- | :--- |
-| **Custom Advancements** | None (Intentionally Omitted by Design) |
-| **Advancement Framework** | Vanilla Minecraft Advancement System |
-| **Mod Category** | Pure Client-Side Diagnostic Utility |
-| **Data Pack Hooks** | None Required |
+| **Progrès personnalisés** | Aucun (intentionnellement omis) |
+| **Système de progrès** | Système de progrès Minecraft vanilla |
+| **Catégorie de mod** | Utilitaire de diagnostic purement côté client |
+| **Hooks de datapack** | Aucun requis |
 
 ---
 
-## 💡 System Design & Vanilla Reliance
+## 💡 Conception système et conformité vanilla
 
-* Speedometer **does not add custom advancement JSONs** or achievement trees.
-* Relies entirely on vanilla achievements without altering gameplay progression.
-* Runs purely on the client side without affecting server world saves.
+* Speedometer **n'ajoute aucun JSON de succès personnalisé** ni d'arbre de progrès.
+* Repose entièrement sur les succès vanilla sans modifier la progression.
+* S'exécute purement côté client sans affecter les sauvegardes du serveur.
 
 ---
 

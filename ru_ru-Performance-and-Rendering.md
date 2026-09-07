@@ -4,22 +4,22 @@
 
 ---
 
-## 📊 Performance Benchmark Infobox
+## 📊 Инфобокс бенчмарка производительности
 
-| Metric | Measured Value | Impact Assessment |
+| Показатель | Измеренное значение | Оценка влияния |
 | :--- | :--- | :--- |
-| **Execution Time per Frame** | $< 0.001\text{ ms}$ ($< 1\text{ }\mu\text{s}$) | Negligible / Zero Impact |
-| **Memory Allocation per Tick** | 1 transient String ($< 64\text{ bytes}$) | Handled by JVM Eden Space |
-| **FPS Impact** | $0.00\text{ FPS}$ drop | Immeasurable |
-| **Garbage Collector Overhead** | Zero measurable GC pause impact | Negligible |
+| **Время выполнения на кадр** | $< 0.001\text{ мс}$ ($< 1\text{ }\mu\text{с}$) | Пренебрежимо мало / Ноль влияния |
+| **Выделение памяти за тик** | 1 временная строка ($< 64\text{ байт}$) | Обрабатывается областью Eden в JVM |
+| **Влияние на FPS** | $0.00\text{ FPS}$ падение | Неизмеримо |
+| **Нагрузка на сборщик мусора** | Ноль измеримых пауз GC | Пренебрежимо мало |
 
 ---
 
-## 🔬 Rendering Pipeline Optimization
+## 🔬 Оптимизация конвейера рендеринга
 
-1. **Direct Vector Lookup**: Direct field accessor `entity.getKnownSpeed()`.
-2. **Early Return**: Yields immediately when disabled (`OFF`).
-3. **Optimized Math Operations**: Fast scalar multiplication ($20.0$) and single square root ($\sqrt{v_x^2 + v_z^2}$).
+1. **Прямое получение вектора**: Прямой аксессор поля `entity.getKnownSpeed()`.
+2. **Быстрый выход**: Немедленный возврат управления при отключении (`OFF`).
+3. **Оптимизированная математика**: Быстрое скалярное умножение ($20.0$) и одиночное извлечение корня ($\sqrt{v_x^2 + v_z^2}$).
 
 ---
 

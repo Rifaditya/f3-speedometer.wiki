@@ -4,28 +4,28 @@ Halaman ini merinci format teks HUD yang dirender oleh **Spidometer** di berbaga
 
 ---
 
-## 📊 HUD Output Infobox
+## 📊 Kotak Info Tampilan HUD
 
-| Display Mode | Rendered Line Format |
+| Mode Tampilan | Format Garis yang Dirender |
 | :--- | :--- |
-| **Smart Consolidated** | `Speed: 0.215 blocks/tick, 4.30 b/s (H: 4.30, V: 0.00)` |
-| **Standalone Speedometer** | `Speed: 4.30 b/s (H: 4.30, V: 0.00)` |
+| **Tergabung Cerdas** | `Speed: 0.215 blocks/tick, 4.30 b/s (H: 4.30, V: 0.00)` |
+| **Speedometer Terpisah** | `Speed: 4.30 b/s (H: 4.30, V: 0.00)` |
 | **Pure Vanilla** | `Speed: 0.215 blocks/tick` |
-| **Stationary / Rest** | `Speed: 0.00 b/s (H: 0.00, V: 0.00)` |
+| **Diam / Istirahat** | `Speed: 0.00 b/s (H: 0.00, V: 0.00)` |
 
 ---
 
-## 🔍 Line Element Breakdown
+## 🔍 Uraian Elemen Garis HUD
 
 ```text
 Speed: 4.30 b/s (H: 4.30, V: 0.00)
 |---1---| |-2--|      |-3--|   |-4--|
 ```
 
-1. **Total Speed (`Speed: 4.30 b/s`)**: Total 3D movement velocity ($X, Y, Z$) in blocks per second.
-2. **Unit Label (`b/s`)**: Blocks per second ($20.0\text{ ticks} = 1.0\text{ second}$).
-3. **Horizontal Component (`H: 4.30`)**: Ground velocity across the $X/Z$ plane.
-4. **Vertical Component (`V: 0.00`)**: Elevation velocity along the $Y$ axis.
+1. **Kecepatan Total (`Speed: 4.30 b/s`)**: Kecepatan gerak 3D penuh ($X, Y, Z$) dalam blok per detik.
+2. **Label Satuan (`b/s`)**: Blok per detik ($20.0\text{ tick} = 1.0\text{ detik}$).
+3. **Komponen Horisontal (`H: 4.30`)**: Kecepatan di atas tanah melintasi bidang $X/Z$.
+4. **Komponen Vertikal (`V: 0.00`)**: Kecepatan elevasi vertikal sepanjang sumbu $Y$.
 
 ---
 

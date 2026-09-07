@@ -4,23 +4,23 @@ Dokumen ini merinci alasan teknis di balik arsitektur **100% tanpa dependensi ek
 
 ---
 
-## 📊 Dependency Comparison Infobox
+## 📊 Infobox Perbandingan Ketergantungan
 
-| Category | Standard Fabric Mod | Speedometer |
+| Kategori | Mod Fabric Standar | Speedometer |
 | :--- | :--- | :--- |
 | **Fabric Loader Requirement** | `0.15.0+` | `0.15.0+` |
-| **Fabric API Requirement** | Required (`fabric-api`) | **Not Required (0 Dependencies)** |
-| **GUI Framework Requirement** | Required (`cloth-config` / `yacl`) | **Not Required (Uses Vanilla F3+F6)** |
-| **JAR File Size** | $\sim 500\text{ KB} - 2\text{ MB}$ | **$\sim 78\text{ KB}$** |
+| **Persyaratan Fabric API** | Diperlukan (`fabric-api`) | **Tidak Diperlukan (0 Dependensi)** |
+| **Persyaratan Kerangka GUI** | Diperlukan (`cloth-config` / `yacl`) | **Tidak Diperlukan (Menggunakan Vanilla F3+F6)** |
+| **Ukuran File JAR** | $\sim 500\text{ KB} - 2\text{ MB}$ | **$\sim 78\text{ KB}$** |
 | **Initialization Overhead** | $\sim 50 - 200\text{ ms}$ | **$< 1\text{ ms}$** |
 
 ---
 
-## 💡 Rationale & Benefits
+## 💡 Alasan & Manfaat
 
-1. **Maximum Portability & Compatibility**: Zero external library breakage risks.
-2. **Zero Overhead**: Loads in $< 1\text{ ms}$ at game launch.
-3. **Ultra-Lightweight Footprint**: Compiled JAR under $80\text{ KB}$.
+1. **Portabilitas & Kompatibilitas Maksimal**: Bebas dari risiko kerusakan pustaka eksternal.
+2. **Beban Nol**: Dimuat dalam $< 1\text{ ms}$ saat game dimulai.
+3. **Ukuran Sangat Ringan**: File JAR hasil kompilasi berukuran di bawah $80\text{ KB}$.
 
 ---
 

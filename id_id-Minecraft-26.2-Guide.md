@@ -4,7 +4,7 @@ Rilis utama **Spidometer** ditujukan untuk **Minecraft 26.2**, dikompilasi denga
 
 ---
 
-## 📋 Version Metadata Infobox
+## 📋 Infobox Metadata Versi
 
 | Parameter | Specification |
 | :--- | :--- |
@@ -18,20 +18,20 @@ Rilis utama **Spidometer** ditujukan untuk **Minecraft 26.2**, dikompilasi denga
 
 ---
 
-## ⚡ Core Features in Minecraft 26.2
+## ⚡ Fitur Utama di Minecraft 26.2
 
-1. **Native F3 Debug Screen Registration**: Registered as `speedometer` in `DebugScreenEntries`.
-2. **Dynamic Keybinding Administration (`F3 + F6`)**: Toggle between `Always`, `In Overlay`, and `OFF`.
-3. **Smart Line Consolidation**: Automatically unifies with vanilla `player_speed`.
+1. **Pendaftaran Layar Debug F3 Bawaan**: Terdaftar sebagai `speedometer` di `DebugScreenEntries`.
+2. **Pengelolaan Pintasan Tombol Dinamis (`F3 + F6`)**: Beralih antara `Always`, `In Overlay`, dan `OFF`.
+3. **Penggabungan Baris Cerdas**: Otomatis bergabung menjadi satu baris dengan `player_speed` vanilla.
 
 ---
 
-## ⚙️ Installation Instructions
+## ⚙️ Petunjuk Pemasangan
 
-1. Ensure **Fabric Loader** (`0.15.0+`) is installed for Minecraft 26.2.
+1. Pastikan **Fabric Loader** (`0.15.0+`) terpasang untuk Minecraft 26.2.
 2. Download `speedometer-1.2.12+26.2.jar`.
-3. Place the `.jar` file into your `.minecraft/mods/` directory.
-4. Launch the game and press **`F3`** (or **`F3 + F6`**).
+3. Tempatkan file `.jar` ke dalam direktori `.minecraft/mods/` Anda.
+4. Luncurkan game dan tekan **`F3`** (atau **`F3 + F6`**).
 
 ---
 

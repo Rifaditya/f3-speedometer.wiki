@@ -4,22 +4,22 @@
 
 ---
 
-## 📊 Performance Benchmark Infobox
+## 📊 パフォーマンスベンチマークインフォボックス
 
-| Metric | Measured Value | Impact Assessment |
+| 測定項目 | 実測値 | 負荷評価 |
 | :--- | :--- | :--- |
-| **Execution Time per Frame** | $< 0.001\text{ ms}$ ($< 1\text{ }\mu\text{s}$) | Negligible / Zero Impact |
-| **Memory Allocation per Tick** | 1 transient String ($< 64\text{ bytes}$) | Handled by JVM Eden Space |
-| **FPS Impact** | $0.00\text{ FPS}$ drop | Immeasurable |
-| **Garbage Collector Overhead** | Zero measurable GC pause impact | Negligible |
+| **フレーム毎の実行時間** | $< 0.001\text{ ms}$ ($< 1\text{ }\mu\text{s}$) | 無視できるレベル / 影響皆無 |
+| **Tick あたりのメモリ割り当て** | 一時文字列 1 件 ($< 64\text{ bytes}$) | JVM Eden 領域で即座に処理 |
+| **FPS への影響** | $0.00\text{ FPS}$ 低下 | 測定不能 |
+| **GC (ガベージコレクション) 負荷** | 測定可能な GC 停止時間なし | 無視できるレベル |
 
 ---
 
-## 🔬 Rendering Pipeline Optimization
+## 🔬 レンダリングパイプラインの最適化
 
-1. **Direct Vector Lookup**: Direct field accessor `entity.getKnownSpeed()`.
-2. **Early Return**: Yields immediately when disabled (`OFF`).
-3. **Optimized Math Operations**: Fast scalar multiplication ($20.0$) and single square root ($\sqrt{v_x^2 + v_z^2}$).
+1. **直接ベクトル参照**：`entity.getKnownSpeed()` による直接フィールドアクセス。
+2. **早期リターン**：無効時 (`OFF`) は即座に処理を中断。
+3. **最適化された数学演算**：高速スカラー乗算 ($20.0$) と単一平方根計算 ($\sqrt{v_x^2 + v_z^2}$)。
 
 ---
 

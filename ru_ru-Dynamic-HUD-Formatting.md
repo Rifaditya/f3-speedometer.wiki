@@ -4,30 +4,30 @@
 
 ---
 
-## 📊 Formatting Specification Infobox
+## 📊 Инфобокс спецификации форматирования
 
 | Property | Details |
 | :--- | :--- |
-| **Locale System** | `Locale.ROOT` (Guarantees `.` decimal separator worldwide) |
-| **Format Specifier** | `%.2f` (Dynamic floating point conversion) |
-| **Legacy Rigid Pattern (Banned)** | `%6.2f` (Fixed 6-char width with space padding) |
-| **Current Pattern** | `String.format(Locale.ROOT, "Speed: %.2f b/s (H: %.2f, V: %.2f)", targetSpeed, targetHoriz, targetVert)` |
+| **Система локали** | `Locale.ROOT` (гарантирует разделитель `.` по всему миру) |
+| **Спецификатор формата** | `%.2f` (динамическое преобразование чисел с плавающей точкой) |
+| **Устаревший жесткий шаблон (запрещен)** | `%6.2f` (фиксированная ширина 6 символов с пробелами) |
+| **Текущий шаблон** | `String.format(Locale.ROOT, "Speed: %.2f b/s (H: %.2f, V: %.2f)", targetSpeed, targetHoriz, targetVert)` |
 
 ---
 
-## 🛠 Solving String Jitter & Padding Issues
+## 🛠 Устранение дрожания строк и проблем с отступами
 
-### Legacy Fixed Width Bug (`%6.2f`)
+### Устаревший баг фиксированной ширины (`%6.2f`)
 ```text
-"Speed:   4.30 b/s (H:   4.30, V:   0.00)"  <-- Unnecessary space gaps
+"Speed:   4.30 b/s (H:   4.30, V:   0.00)"  <-- Лишние пробелы
 ```
 
-### Modern Dynamic Specifier (`%.2f`)
+### Современный динамический спецификатор (`%.2f`)
 ```text
 "Speed: 4.30 b/s (H: 4.30, V: 0.00)"
 "Speed: 70.00 b/s (H: 70.00, V: 0.00)"
 ```
-This ensures smooth text box resizing, zero horizontal jitter, and consistent decimal separation regardless of system language settings.
+Это гарантирует плавное изменение размера текстового поля, отсутствие дрожания и единый десятичный разделитель независимо от языка системы.
 
 ---
 

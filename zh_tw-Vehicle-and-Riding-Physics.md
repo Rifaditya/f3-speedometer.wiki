@@ -4,20 +4,20 @@
 
 ---
 
-## 📊 Vehicle Physics Infobox
+## 📊 載具物理特性資訊框
 
-| Vehicle / State | Velocity Source | Typical Speed Range (b/s) | Peak Speed (b/s) |
+| 載具 / 狀態 | 速度資料來源 | 典型速度區間 (b/s) | 極限速度峰值 (b/s) |
 | :--- | :--- | :--- | :--- |
-| **Vanilla Boat (Water)** | Boat Entity | $8.00 - 9.00\text{ b/s}$ | $9.00\text{ b/s}$ |
-| **Boat on Blue Ice** | Boat Entity | $40.00 - 70.00\text{ b/s}$ | $72.70\text{ b/s}$ |
-| **Minecart (Powered Rail)** | Minecart Entity | $8.00\text{ b/s}$ | $8.00\text{ b/s}$ |
-| **Horse (Max Stats)** | Horse Entity | $14.50 - 14.75\text{ b/s}$ | $14.75\text{ b/s}$ |
-| **Pig (Carrot on a Stick)** | Pig Entity | $4.20 - 5.00\text{ b/s}$ | $6.80\text{ b/s}$ |
-| **Elytra Glide / Dive** | Player Entity | $15.00 - 45.00\text{ b/s}$ | $67.50\text{ b/s}$ |
+| **原版船（水面）** | 船實體 | $8.00 - 9.00\text{ b/s}$ | $9.00\text{ b/s}$ |
+| **藍冰上的船** | 船實體 | $40.00 - 70.00\text{ b/s}$ | $72.70\text{ b/s}$ |
+| **礦車（充能鐵軌）** | 礦車實體 | $8.00\text{ b/s}$ | $8.00\text{ b/s}$ |
+| **馬（滿屬性）** | 馬實體 | $14.50 - 14.75\text{ b/s}$ | $14.75\text{ b/s}$ |
+| **豬（胡蘿蔔釣竿）** | 豬實體 | $4.20 - 5.00\text{ b/s}$ | $6.80\text{ b/s}$ |
+| **鞘翅滑翔/俯衝** | 玩家實體 | $15.00 - 45.00\text{ b/s}$ | $67.50\text{ b/s}$ |
 
 ---
 
-## 🏎 Camera Entity Velocity Resolution
+## 🏎 視角追蹤實體速度解析
 
 ```java
 Entity entity = client.getCameraEntity();
@@ -27,8 +27,8 @@ if (entity == null) {
 Vec3 knownSpeed = entity.getKnownSpeed();
 ```
 
-* **Riding Mounts**: `client.getCameraEntity()` automatically resolves to the ridden vehicle entity, extracting the exact server/client synced velocity vector of the mount.
-* **Spectator Mode**: When spectating another player or entity, Speedometer displays the target entity's real-time movement velocity.
+* **騎乘坐騎**：`client.getCameraEntity()` 自動解析為騎乘的載具實體，提取坐騎完全與伺服端/客戶端同步的速度向量。
+* **旁觀模式**：當旁觀其他玩家或實體時，Speedometer 顯示目標實體的即時運動速度。
 
 ---
 

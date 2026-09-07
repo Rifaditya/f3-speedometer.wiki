@@ -4,28 +4,28 @@
 
 ---
 
-## 📊 HUD Output Infobox
+## 📊 HUD 출력 정보 상자
 
-| Display Mode | Rendered Line Format |
+| 표시 모드 | 렌더링 행 형식 |
 | :--- | :--- |
-| **Smart Consolidated** | `Speed: 0.215 blocks/tick, 4.30 b/s (H: 4.30, V: 0.00)` |
-| **Standalone Speedometer** | `Speed: 4.30 b/s (H: 4.30, V: 0.00)` |
+| **스마트 통합 표시** | `Speed: 0.215 blocks/tick, 4.30 b/s (H: 4.30, V: 0.00)` |
+| **단독 Speedometer** | `Speed: 4.30 b/s (H: 4.30, V: 0.00)` |
 | **Pure Vanilla** | `Speed: 0.215 blocks/tick` |
-| **Stationary / Rest** | `Speed: 0.00 b/s (H: 0.00, V: 0.00)` |
+| **정지 / 휴식** | `Speed: 0.00 b/s (H: 0.00, V: 0.00)` |
 
 ---
 
-## 🔍 Line Element Breakdown
+## 🔍 행 요소 상세 분석
 
 ```text
 Speed: 4.30 b/s (H: 4.30, V: 0.00)
 |---1---| |-2--|      |-3--|   |-4--|
 ```
 
-1. **Total Speed (`Speed: 4.30 b/s`)**: Total 3D movement velocity ($X, Y, Z$) in blocks per second.
-2. **Unit Label (`b/s`)**: Blocks per second ($20.0\text{ ticks} = 1.0\text{ second}$).
-3. **Horizontal Component (`H: 4.30`)**: Ground velocity across the $X/Z$ plane.
-4. **Vertical Component (`V: 0.00`)**: Elevation velocity along the $Y$ axis.
+1. **총 속도 (`Speed: 4.30 b/s`)**: 초당 블록 수(b/s) 단위의 전체 3D 이동 속도 ($X, Y, Z$).
+2. **단위 레이블 (`b/s`)**: 초당 블록 수 ($20.0\text{ 틱} = 1.0\text{ 초}$).
+3. **수평 성분 (`H: 4.30`)**: $X/Z$ 평면상의 지상 이동 속도.
+4. **수직 성분 (`V: 0.00`)** : $Y$ 축을 따른 수직 고도 속도.
 
 ---
 

@@ -4,22 +4,22 @@ Esta página documenta el estado de comandos (toda la configuración se realiza 
 
 ---
 
-## 📊 Command System Infobox
+## 📊 Cuadro del sistema de comandos
 
 | Property | Details |
 | :--- | :--- |
-| **Brigadier Commands** | None (Intentionally Omitted by Design) |
-| **Configuration Interface** | Keybinding (`F3 + F6` Debug Menu) |
-| **Permission Level Required** | None (Available to all players) |
-| **Server Command Dependencies** | Zero |
+| **Comandos Brigadier** | Ninguno (omitido intencionalmente) |
+| **Interfaz de configuración** | Atajo de teclado (menú de depuración `F3 + F6`) |
+| **Nivel de permiso requerido** | Ninguno (disponible para todos los jugadores) |
+| **Dependencias de comandos del servidor** | Cero |
 
 ---
 
-## 💡 System Design & Keybinding Administration
+## 💡 Diseño del sistema y administración por atajos
 
-* Speedometer does not implement chat commands (`/speedometer`).
-* All overlay toggles are handled via the native **`F3 + F6` Debug Options Screen**.
-* Eliminates chat command clutter and multiplayer permission conflicts.
+* Speedometer no implementa comandos de chat (`/speedometer`).
+* Todas las opciones de visualización se gestionan mediante la pantalla nativa **`F3 + F6` Opciones de depuración**.
+* Elimina la saturación de comandos de chat y los conflictos de permisos en multijugador.
 
 ---
 

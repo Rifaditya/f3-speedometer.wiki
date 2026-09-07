@@ -4,19 +4,19 @@ Halaman ini mendokumentasikan resolusi entitas target saat berganti perspektif k
 
 ---
 
-## 📊 Entity Tracking Infobox
+## 📊 Kotak Info Pelacakan Entitas
 
-| Camera Context | Evaluated Target | Speed Source |
+| Konteks Kamera | Target yang Dinilai | Sumber Kecepatan |
 | :--- | :--- | :--- |
-| **Normal First/Third Person** | Player Entity (`client.player`) | `entity.getKnownSpeed()` |
-| **Spectator Mode (Free Fly)** | Spectator Camera Entity | `entity.getKnownSpeed()` |
-| **Spectator Mode (Mounted/Possessing Mob)** | Target Mob / Player | `entity.getKnownSpeed()` |
-| **Mounted on Boat / Horse / Minecart** | Vehicle Entity | `entity.getKnownSpeed()` |
-| **Null Entity Safety** | Fallback zero string | `Speed: 0.00 b/s (H: 0.00, V: 0.00)` |
+| **Orang Pertama/Ketiga Biasa** | Entitas Pemain (`client.player`) | `entity.getKnownSpeed()` |
+| **Mode Penonton (Terbang Bebas)** | Entitas Kamera Penonton | `entity.getKnownSpeed()` |
+| **Mode Penonton (Merasuki Mob)** | Mob / Pemain Target | `entity.getKnownSpeed()` |
+| **Menaiki Perahu / Kuda / Kereta** | Entitas Kendaraan | `entity.getKnownSpeed()` |
+| **Keamanan Entitas Null** | Teks cadangan nol | `Speed: 0.00 b/s (H: 0.00, V: 0.00)` |
 
 ---
 
-## 🔄 Entity Resolution Logic
+## 🔄 Logika Resolusi Entitas
 
 ```java
 Entity entity = client.getCameraEntity();
@@ -30,9 +30,9 @@ if (entity == null) {
 }
 ```
 
-1. **`client.getCameraEntity()`**: Primary lookup that checks the current active rendering viewpoint.
-2. **`entity == null` Fallback**: If the camera entity returns null, the code falls back to `client.player`.
-3. **Null-Safety Guard**: If both camera entity and player are null, Speedometer safely outputs zero speed without causing crashes.
+1. **`client.getCameraEntity()`**: Pemeriksaan utama untuk sudut pandang render yang sedang aktif.
+2. **Pencadangan `entity == null`**: Jika entitas kamera bernilai null, kode beralih ke `client.player`.
+3. **Perlindungan Keamanan Null**: Jika kamera dan pemain bernilai null, Speedometer menampilkan kecepatan nol secara aman tanpa menyebabkan crash.
 
 ---
 

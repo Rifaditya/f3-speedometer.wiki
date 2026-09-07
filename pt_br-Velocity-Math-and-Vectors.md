@@ -4,11 +4,11 @@ Esta página detalha as fórmulas matemáticas, a mecânica vetorial e as conver
 
 ---
 
-## 📊 数学 / Math Infobox
+## 📊 Infobox de fórmulas matemáticas
 
-| Property | Formula / Value |
+| Propriedade | Fórmula / Valor |
 | :--- | :--- |
-| **Vanilla Tick Rate** | $20.0\text{ ticks} = 1.0\text{ second}$ |
+| **Taxa de ticks vanilla** | $20.0\text{ ticks} = 1.0\text{ segundo}$ |
 | **Native Speed Source** | `entity.getKnownSpeed()` ($\text{Vec3}$) |
 | **Total 3D Speed ($S$)** | $S = \sqrt{v_x^2 + v_y^2 + v_z^2} \times 20.0$ |
 | **Horizontal Speed ($H$)** | $H = \sqrt{v_x^2 + v_z^2} \times 20.0$ |
@@ -18,24 +18,24 @@ Esta página detalha as fórmulas matemáticas, a mecânica vetorial e as conver
 
 ---
 
-## 🧮 Mathematical Formulas
+## 🧮 Fórmulas matemáticas
 
-Minecraft calculates entity movement internally per tick. Let $\vec{v} = (v_x, v_y, v_z)$ represent the velocity vector returned by `entity.getKnownSpeed()` in units of $\text{blocks/tick}$.
+O Minecraft calcula o movimento das entidades internamente por tick. Seja $\vec{v} = (v_x, v_y, v_z)$ o vetor de velocidade de `entity.getKnownSpeed()` em $\text{blocks/tick}$.
 
-### 1. Total 3D Velocity Conversion
+### 1. Conversão de velocidade 3D total
 $$S_{\text{bps}} = \|\vec{v}\| \times 20.0 = \sqrt{v_x^2 + v_y^2 + v_z^2} \times 20.0$$
 
-### 2. Horizontal Velocity ($H$)
+### 2. Velocidade horizontal ($H$)
 $$H_{\text{bps}} = \sqrt{v_x^2 + v_z^2} \times 20.0$$
 
-### 3. Vertical Velocity ($V$)
+### 3. Velocidade vertical ($V$)
 $$V_{\text{bps}} = |v_y| \times 20.0$$
 
 ---
 
-## 🔄 Tick-to-Second Conversion Matrix
+## 🔄 Matriz de conversão de tick para segundo
 
-| Movement Action | Raw Velocity ($\text{blocks/tick}$) | Horizontal ($H$) | Vertical ($V$) | Speedometer Output (b/s) |
+| Ação de movimento | Velocidade bruta ($\text{blocks/tick}$) | Horizontal ($H$) | Vertical ($V$) | Saída do Speedometer (b/s) |
 | :--- | :--- | :--- | :--- | :--- |
 | **Andando** | $0.215\text{ b/t}$ | $4.30\text{ b/s}$ | $0.00\text{ b/s}$ | `Speed: 4.30 b/s (H: 4.30, V: 0.00)` |
 | **Correndo** | $0.280\text{ b/t}$ | $5.60\text{ b/s}$ | $0.00\text{ b/s}$ | `Speed: 5.60 b/s (H: 5.60, V: 0.00)` |

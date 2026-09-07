@@ -4,19 +4,19 @@
 
 ---
 
-## 📊 Entity Tracking Infobox
+## 📊 Инфобокс отслеживания сущностей
 
-| Camera Context | Evaluated Target | Speed Source |
+| Контекст камеры | Оцениваемая цель | Источник скорости |
 | :--- | :--- | :--- |
-| **Normal First/Third Person** | Player Entity (`client.player`) | `entity.getKnownSpeed()` |
-| **Spectator Mode (Free Fly)** | Spectator Camera Entity | `entity.getKnownSpeed()` |
-| **Spectator Mode (Mounted/Possessing Mob)** | Target Mob / Player | `entity.getKnownSpeed()` |
-| **Mounted on Boat / Horse / Minecart** | Vehicle Entity | `entity.getKnownSpeed()` |
-| **Null Entity Safety** | Fallback zero string | `Speed: 0.00 b/s (H: 0.00, V: 0.00)` |
+| **Вид от 1-го/3-го лица** | Игрок (`client.player`) | `entity.getKnownSpeed()` |
+| **Наблюдатель (свободный полет)** | Камера наблюдателя | `entity.getKnownSpeed()` |
+| **Наблюдатель (вселение в моба)** | Целевой моб / игрок | `entity.getKnownSpeed()` |
+| **Верхом на транспорте** | Транспортная сущность | `entity.getKnownSpeed()` |
+| **Безопасность null** | Нулевая строка | `Speed: 0.00 b/s (H: 0.00, V: 0.00)` |
 
 ---
 
-## 🔄 Entity Resolution Logic
+## 🔄 Логика разрешения сущностей
 
 ```java
 Entity entity = client.getCameraEntity();
@@ -30,9 +30,9 @@ if (entity == null) {
 }
 ```
 
-1. **`client.getCameraEntity()`**: Primary lookup that checks the current active rendering viewpoint.
-2. **`entity == null` Fallback**: If the camera entity returns null, the code falls back to `client.player`.
-3. **Null-Safety Guard**: If both camera entity and player are null, Speedometer safely outputs zero speed without causing crashes.
+1. **`client.getCameraEntity()`**: Основная проверка активной точки обзора рендеринга.
+2. **Резервный `entity == null`**: Если камера возвращает null, используется `client.player`.
+3. **Защита от null**: Если камера и игрок отсутствуют, безопасно выводится нулевая скорость без сбоев.
 
 ---
 

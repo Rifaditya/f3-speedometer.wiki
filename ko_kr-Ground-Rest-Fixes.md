@@ -4,30 +4,30 @@
 
 ---
 
-## 📊 Ground Rest Fix Infobox
+## 📊 지면 정지 속도 수정 정보 상자
 
-| Aspect | Legacy Implementation (v1.0.0) | Modern Implementation (v1.1.0+) |
+| 비교 항목 | 레거시 구현 (v1.0.0) | 최신 구현 (v1.1.0+) |
 | :--- | :--- | :--- |
-| **Physics Method** | Custom position delta ($\Delta p = p_t - p_{t-1}$) | Vanilla `Entity.getKnownSpeed()` API |
-| **Resting Speed Issue** | Showed $1.57\text{ m/s}$ due to gravity resets | Shows $0.00\text{ b/s}$ cleanly when stationary |
-| **Ground Detection** | Ad-hoc block collision checks | Native Minecraft velocity vector management |
-| **Accuracy** | Prone to tick rounding errors | 100% precision aligned with vanilla physics |
+| **물리 계산 방식** | 커스텀 위치 차분 ($\Delta p = p_t - p_{t-1}$) | 바닐라 `Entity.getKnownSpeed()` API |
+| **정지 상태 속도 문제** | 중력 리셋으로 인해 $1.57\text{ m/s}$ 오표시 | 정지 상태에서 완벽하게 $0.00\text{ b/s}$ 표시 |
+| **지면 감지** | 임시 블록 충돌 검사 | Minecraft 네이티브 속도 벡터 관리 |
+| **정확도** | 틱 반올림 오류 발생 가능 | 바닐라 물리와 100% 일치하는 정밀성 |
 
 ---
 
-## 🛠 Problem & Solution Analysis
+## 🛠 문제 원인 및 해결책 분석
 
-### The Legacy Resting Artifact
-In early releases (v1.0.0), calculating velocity by subtracting coordinates between consecutive frames caused a bug: when standing on solid ground, Minecraft continuously resets downward velocity ($v_y \approx -0.0784$). This was recorded as movement ($1.57\text{ m/s}$).
+### 레거시 정지 아티팩트
+초기 버전(v1.0.0)에서는 연속 프레임 간 좌표 감산 방식으로 속도를 계산하여 지면에 서 있을 때도 Minecraft가 지속적으로 하향 속도($v_y \approx -0.0784$)를 재설정하여 움직임($1.57\text{ m/s}$)으로 잘못 표시되는 문제가 있었습니다.
 
-### The Fix: Native `getKnownSpeed()` Integration
-Starting in v1.1.0, Speedometer eliminated custom position delta calculations in favor of Minecraft's native `Entity.getKnownSpeed()` API:
+### 해결책: 네이티브 `getKnownSpeed()` 통합
+v1.1.0부터 Speedometer는 커스텀 좌표 차분 계산을 폐기하고 Minecraft의 네이티브 `Entity.getKnownSpeed()` API를 사용합니다:
 
 ```java
 Vec3 knownSpeed = entity.getKnownSpeed();
 ```
 
-Stationary players cleanly report $(0.00, 0.00, 0.00)$, yielding $0.00\text{ b/s}$.
+정지 상태의 플레이어는 정확히 $(0.00, 0.00, 0.00)$를 반환하여 완벽한 $0.00\text{ b/s}$를 출력합니다.
 
 ---
 

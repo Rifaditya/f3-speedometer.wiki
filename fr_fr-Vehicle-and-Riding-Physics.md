@@ -4,20 +4,20 @@ Cette page détaille comment le **Compteur de vitesse** mesure la vitesse sur le
 
 ---
 
-## 📊 Vehicle Physics Infobox
+## 📊 Infobox de physique des véhicules
 
-| Vehicle / State | Velocity Source | Typical Speed Range (b/s) | Peak Speed (b/s) |
+| Véhicule / État | Source de vitesse | Plage typique (b/s) | Vitesse de pointe (b/s) |
 | :--- | :--- | :--- | :--- |
-| **Vanilla Boat (Water)** | Boat Entity | $8.00 - 9.00\text{ b/s}$ | $9.00\text{ b/s}$ |
-| **Boat on Blue Ice** | Boat Entity | $40.00 - 70.00\text{ b/s}$ | $72.70\text{ b/s}$ |
-| **Minecart (Powered Rail)** | Minecart Entity | $8.00\text{ b/s}$ | $8.00\text{ b/s}$ |
-| **Horse (Max Stats)** | Horse Entity | $14.50 - 14.75\text{ b/s}$ | $14.75\text{ b/s}$ |
-| **Pig (Carrot on a Stick)** | Pig Entity | $4.20 - 5.00\text{ b/s}$ | $6.80\text{ b/s}$ |
-| **Elytra Glide / Dive** | Player Entity | $15.00 - 45.00\text{ b/s}$ | $67.50\text{ b/s}$ |
+| **Bateau vanilla (eau)** | Bateau | $8.00 - 9.00\text{ b/s}$ | $9.00\text{ b/s}$ |
+| **Bateau sur glace bleue** | Bateau | $40.00 - 70.00\text{ b/s}$ | $72.70\text{ b/s}$ |
+| **Wagonnet (rails propulseurs)** | Wagonnet | $8.00\text{ b/s}$ | $8.00\text{ b/s}$ |
+| **Cheval (stats max)** | Cheval | $14.50 - 14.75\text{ b/s}$ | $14.75\text{ b/s}$ |
+| **Cochon (carotte sur un bâton)** | Cochon | $4.20 - 5.00\text{ b/s}$ | $6.80\text{ b/s}$ |
+| **Vol en élytres** | Joueur | $15.00 - 45.00\text{ b/s}$ | $67.50\text{ b/s}$ |
 
 ---
 
-## 🏎 Camera Entity Velocity Resolution
+## 🏎 Résolution de vitesse de l'entité caméra
 
 ```java
 Entity entity = client.getCameraEntity();
@@ -27,8 +27,8 @@ if (entity == null) {
 Vec3 knownSpeed = entity.getKnownSpeed();
 ```
 
-* **Riding Mounts**: `client.getCameraEntity()` automatically resolves to the ridden vehicle entity, extracting the exact server/client synced velocity vector of the mount.
-* **Spectator Mode**: When spectating another player or entity, Speedometer displays the target entity's real-time movement velocity.
+* **Montures chevauchées** : `client.getCameraEntity()` résout automatiquement l'entité du véhicule monté et extrait le vecteur de vitesse synchronisé.
+* **Mode spectateur** : En observant un autre joueur ou une entité, Speedometer affiche la vitesse en temps réel de la cible.
 
 ---
 

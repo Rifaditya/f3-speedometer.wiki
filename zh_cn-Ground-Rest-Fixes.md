@@ -4,30 +4,30 @@
 
 ---
 
-## 📊 Ground Rest Fix Infobox
+## 📊 地面静止速度修复信息框
 
-| Aspect | Legacy Implementation (v1.0.0) | Modern Implementation (v1.1.0+) |
+| 对比维度 | 早期实现 (v1.0.0) | 现代实现 (v1.1.0+) |
 | :--- | :--- | :--- |
-| **Physics Method** | Custom position delta ($\Delta p = p_t - p_{t-1}$) | Vanilla `Entity.getKnownSpeed()` API |
-| **Resting Speed Issue** | Showed $1.57\text{ m/s}$ due to gravity resets | Shows $0.00\text{ b/s}$ cleanly when stationary |
-| **Ground Detection** | Ad-hoc block collision checks | Native Minecraft velocity vector management |
-| **Accuracy** | Prone to tick rounding errors | 100% precision aligned with vanilla physics |
+| **物理计算方法** | 自定义坐标差分 ($\Delta p = p_t - p_{t-1}$) | 原版 `Entity.getKnownSpeed()` API |
+| **静止测速问题** | 因重力重置误显示为 $1.57\text{ m/s}$ | 静止时完美稳定显示 $0.00\text{ b/s}$ |
+| **地面判定** | 简易方块碰撞检测 | 原生 Minecraft 速度向量管理 |
+| **精度** | 易产生 Tick 舍入与抖动误差 | 100% 与原版物理引擎完全精准对齐 |
 
 ---
 
-## 🛠 Problem & Solution Analysis
+## 🛠 问题根因与解决方案分析
 
-### The Legacy Resting Artifact
-In early releases (v1.0.0), calculating velocity by subtracting coordinates between consecutive frames caused a bug: when standing on solid ground, Minecraft continuously resets downward velocity ($v_y \approx -0.0784$). This was recorded as movement ($1.57\text{ m/s}$).
+### 传统静止伪影问题
+在早期版本 (v1.0.0) 中，通过连续帧之间坐标相减计算速度曾引发缺陷：当玩家静止在地面上方块时，Minecraft 持续重置向下重力速度 ($v_y \approx -0.0784$)，导致被误判为正在移动 ($1.57\text{ m/s}$)。
 
-### The Fix: Native `getKnownSpeed()` Integration
-Starting in v1.1.0, Speedometer eliminated custom position delta calculations in favor of Minecraft's native `Entity.getKnownSpeed()` API:
+### 解决方案：接入原生 `getKnownSpeed()` API
+自 v1.1.0 起，速度计彻底废除了自定义位置差分估算，改用 Minecraft 原生 `Entity.getKnownSpeed()` API：
 
 ```java
 Vec3 knownSpeed = entity.getKnownSpeed();
 ```
 
-Stationary players cleanly report $(0.00, 0.00, 0.00)$, yielding $0.00\text{ b/s}$.
+静止不动的玩家将清晰准确地返回 $(0.00, 0.00, 0.00)$，显示为完全稳定的 $0.00\text{ b/s}$。
 
 ---
 

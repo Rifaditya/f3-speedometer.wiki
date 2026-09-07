@@ -4,22 +4,22 @@ Halaman ini mendokumentasikan aturan game (GameRules) – beroperasi 100% di sis
 
 ---
 
-## 📊 GameRule System Infobox
+## 📊 Infobox Sistem GameRule
 
 | Property | Details |
 | :--- | :--- |
-| **Namespaced GameRules** | None (Intentionally Omitted by Design) |
-| **Server State Modification** | Zero (Pure Client-Side Mod) |
-| **Multiplayer Compatibility** | Vanilla Servers, Fabric, Forge, Paper, Spigot |
-| **Configuration Interface** | In-Game `F3 + F6` Debug Options Screen |
+| **GameRules Bernamespace** | Tidak ada (Sengaja Ditiadakan) |
+| **Modifikasi Status Server** | Nol (Mod Sisi Klien Murni) |
+| **Kompatibilitas Multipemain** | Server Vanilla, Fabric, Forge, Paper, Spigot |
+| **Antarmuka Konfigurasi** | Layar Opsi Debug `F3 + F6` Dalam Game |
 
 ---
 
-## 💡 System Design & Client-Side Scope
+## 💡 Desain Sistem & Cakupan Sisi Klien
 
-* Speedometer **does not register namespaced GameRules** or modify server-side registries.
-* Operates on **any Minecraft server** without requiring server-side mod installation or OP permissions.
-* Configuration is handled client-side via `F3 + F6`.
+* Speedometer **tidak mendaftarkan GameRules bernamespace** atau mengubah registri sisi server.
+* Beroperasi di **server Minecraft mana pun** tanpa memerlukan instalasi mod sisi server atau izin OP.
+* Konfigurasi ditangani di sisi klien melalui `F3 + F6`.
 
 ---
 

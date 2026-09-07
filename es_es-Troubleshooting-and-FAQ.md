@@ -4,36 +4,36 @@ Esta página responde a preguntas frecuentes y proporciona procedimientos de sol
 
 ---
 
-## 📊 FAQ Infobox
+## 📊 Cuadro de preguntas frecuentes (FAQ)
 
-| Question | Short Answer |
+| Pregunta | Respuesta corta |
 | :--- | :--- |
-| **Is Speedometer required on the server?** | **No.** 100% client-side. |
-| **Does it work on vanilla servers?** | **Yes.** Compatible with Vanilla, Spigot, Paper, Fabric, and Forge. |
-| **Why is speed shown as 0.00 b/s when standing still?** | Resolved in v1.1.0+ using native `Entity.getKnownSpeed()`. |
-| **How do I toggle the display mode?** | Press **`F3 + F6`** in game. |
+| **¿Se requiere Speedometer en el servidor?** | **No.** 100% lado del cliente. |
+| **¿Funciona en servidores vainilla?** | **Sí.** Compatible con Vanilla, Spigot, Paper, Fabric y Forge. |
+| **¿Por qué la velocidad muestra 0.00 b/s al estar quieto?** | Resuelto en v1.1.0+ usando `Entity.getKnownSpeed()` nativo. |
+| **¿Cómo cambio el modo de visualización?** | Presiona **`F3 + F6`** dentro del juego. |
 
 ---
 
-## ❓ Frequently Asked Questions
+## ❓ Preguntas frecuentes detalladas
 
-### Q1: Why do I see both `blocks/tick` and `b/s` on the same line?
-This is **Smart Consolidation Mode**. When both vanilla's `player_speed` and Speedometer's `speedometer` are enabled in `F3 + F6`, they are unified into one clean line.
+### P1: ¿Por qué veo tanto `blocks/tick` como `b/s` en la misma línea?
+Este es el **Modo de consolidación inteligente**. Cuando se activan en `F3 + F6` tanto `player_speed` vainilla como `speedometer`, se unifican en una sola línea limpia.
 
-### Q2: How can I show ONLY blocks per second (`b/s`)?
-1. Press **`F3 + F6`** to open Debug Options.
-2. Set `player_speed` to **`OFF`**.
-3. Set `speedometer` to **`In Overlay`**.
+### P2: ¿Cómo puedo mostrar ÚNICAMENTE bloques por segundo (`b/s`)?
+1. Presiona **`F3 + F6`** para abrir las opciones de depuración.
+2. Establece `player_speed` en **`OFF`**.
+3. Establece `speedometer` en **`In Overlay`**.
 
 ---
 
-## 🔧 Diagnostic Checklist
+## 🔧 Lista de verificación diagnóstica
 
-If Speedometer does not appear in your F3 overlay:
-- [ ] Confirm `speedometer-1.2.12+26.2.jar` is in your `.minecraft/mods/` folder.
-- [ ] Verify Fabric Loader is updated to version `0.15.0+`.
-- [ ] Press `F3 + F6` and verify `speedometer` is NOT set to `OFF`.
-- [ ] Ensure `F3` debug screen is active.
+Si Speedometer no aparece en tu superposición F3:
+- [ ] Confirma que `speedometer-1.2.12+26.2.jar` está en tu carpeta `.minecraft/mods/`.
+- [ ] Verifica que Fabric Loader esté actualizado a la versión `0.15.0+`.
+- [ ] Presiona `F3 + F6` y verifica que `speedometer` NO esté en `OFF`.
+- [ ] Asegúrate de que la pantalla de depuración `F3` esté activa.
 
 ---
 

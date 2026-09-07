@@ -4,9 +4,9 @@
 
 ---
 
-## 📊 Layout Matrix Infobox
+## 📊 레이아웃 매트릭스 정보 상자
 
-| `player_speed` Status | `speedometer` Status | Rendered F3 Line Output | Mode Name |
+| `player_speed` 상태 | `speedometer` 상태 | F3 렌더링 출력 행 | 모드 이름 |
 | :--- | :--- | :--- | :--- |
 | **Enabled** (`오버레이 내 (In Overlay)`) | **Enabled** (`오버레이 내 (In Overlay)`) | `Speed: 0.215 blocks/tick, 4.30 b/s (H: 4.30, V: 0.00)` | **스마트 통합 모드** |
 | **OFF** (`끄기 (OFF)`) | **Enabled** (`오버레이 내 (In Overlay)`) | `Speed: 4.30 b/s (H: 4.30, V: 0.00)` | **단독 속도계 모드** |
@@ -15,30 +15,30 @@
 
 ---
 
-## ⚙️ How to Toggle Options (`F3 + F6`)
+## ⚙️ 옵션 전환 방법 (`F3 + F6`)
 
-1. Press **`F3 + F6`** while in game to open the vanilla **F3 Debug Options Screen**.
-2. Scroll to locate `speedometer` and `player_speed`.
-3. Click to cycle the display status for each entry:
+1. 게임 내에서 **`F3 + F6`**을 눌러 바닐라 **F3 디버그 옵션 화면**을 엽니다.
+2. 스크롤하여 `speedometer` 및 `player_speed`를 찾습니다.
+3. 클릭하여 각 항목의 표시 상태를 차례대로 전환합니다:
    - `항상 표시 (Always)`: Always rendered regardless of general overlay toggles.
    - `오버레이 내 (In Overlay)`: Rendered whenever F3 debug overlay is active.
    - `끄기 (OFF)`: Completely hidden from the F3 screen.
-4. Press `Done` or `Esc` to return to gameplay. Speedometer immediately re-evaluates the layout configuration without needing a game restart.
+4. `완료` 또는 `Esc`를 눌러 게임으로 복귀합니다. 재시작 없이 즉시 레이아웃 설정이 적용됩니다.
 
 ---
 
-## 🔍 Smart Consolidation Mechanism
+## 🔍 스마트 단일 행 병합 메커니즘
 
-When both `player_speed` and `speedometer` are enabled, displaying two separate lines creates visual clutter:
+`player_speed`와 `speedometer`가 모두 활성화되어 있을 때 두 줄로 나뉘어 표시되면 시각적으로 혼잡해집니다:
 ```text
--- Cluttered Unconsolidated Output --
+-- 분리된 복잡한 출력 --
 Speed: 0.215 blocks/tick
 Speed: 4.30 b/s (H: 4.30, V: 0.00)
 ```
 
-To solve this, `DebugEntryPlayerSpeedWrapper` intercepts the string line emitted by vanilla's `player_speed` entry and consolidates it:
+이를 해결하기 위해 `DebugEntryPlayerSpeedWrapper`는 바닐라 `player_speed`가 출력하는 문자열을 가로채 단일 행으로 통합합니다:
 ```text
--- Smart Consolidated Output --
+-- 스마트 통합 출력 --
 Speed: 0.215 blocks/tick, 4.30 b/s (H: 4.30, V: 0.00)
 ```
 

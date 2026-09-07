@@ -4,9 +4,9 @@ Halaman ini menjelaskan bagaimana **Spidometer** menangani tata letak overlay da
 
 ---
 
-## 📊 Layout Matrix Infobox
+## 📊 Infobox Matriks Tata Letak
 
-| `player_speed` Status | `speedometer` Status | Rendered F3 Line Output | Mode Name |
+| Status `player_speed` | Status `speedometer` | Output Garis F3 yang Dirender | Nama Mode |
 | :--- | :--- | :--- | :--- |
 | **Enabled** (`Di Overlay (In Overlay)`) | **Enabled** (`Di Overlay (In Overlay)`) | `Speed: 0.215 blocks/tick, 4.30 b/s (H: 4.30, V: 0.00)` | **Mode Konsolidasi Pintar** |
 | **OFF** (`Mati (OFF)`) | **Enabled** (`Di Overlay (In Overlay)`) | `Speed: 4.30 b/s (H: 4.30, V: 0.00)` | **Mode Spidometer Mandiri** |
@@ -15,30 +15,30 @@ Halaman ini menjelaskan bagaimana **Spidometer** menangani tata letak overlay da
 
 ---
 
-## ⚙️ How to Toggle Options (`F3 + F6`)
+## ⚙️ Cara Mengalihkan Opsi (`F3 + F6`)
 
-1. Press **`F3 + F6`** while in game to open the vanilla **F3 Debug Options Screen**.
-2. Scroll to locate `speedometer` and `player_speed`.
-3. Click to cycle the display status for each entry:
+1. Tekan **`F3 + F6`** saat di dalam game untuk membuka Layar Opsi Debug F3 vanilla.
+2. Gulir untuk menemukan `speedometer` dan `player_speed`.
+3. Klik untuk beralih status tampilan untuk setiap entri:
    - `Selalu (Always)`: Always rendered regardless of general overlay toggles.
    - `Di Overlay (In Overlay)`: Rendered whenever F3 debug overlay is active.
    - `Mati (OFF)`: Completely hidden from the F3 screen.
-4. Press `Done` or `Esc` to return to gameplay. Speedometer immediately re-evaluates the layout configuration without needing a game restart.
+4. Tekan `Selesai` atau `Esc` untuk kembali bermain. Speedometer langsung memperbarui konfigurasi tanpa perlu restart.
 
 ---
 
-## 🔍 Smart Consolidation Mechanism
+## 🔍 Mekanisme Konsolidasi Pintar
 
-When both `player_speed` and `speedometer` are enabled, displaying two separate lines creates visual clutter:
+Saat `player_speed` dan `speedometer` diaktifkan bersamaan, menampilkan dua baris terpisah menimbulkan kekacauan visual:
 ```text
--- Cluttered Unconsolidated Output --
+-- Tampilan Terpisah Berantakan --
 Speed: 0.215 blocks/tick
 Speed: 4.30 b/s (H: 4.30, V: 0.00)
 ```
 
-To solve this, `DebugEntryPlayerSpeedWrapper` intercepts the string line emitted by vanilla's `player_speed` entry and consolidates it:
+Untuk mengatasinya, `DebugEntryPlayerSpeedWrapper` mencegat baris string dari `player_speed` vanilla dan menggabungkannya:
 ```text
--- Smart Consolidated Output --
+-- Tampilan Tergabung Cerdas --
 Speed: 0.215 blocks/tick, 4.30 b/s (H: 4.30, V: 0.00)
 ```
 

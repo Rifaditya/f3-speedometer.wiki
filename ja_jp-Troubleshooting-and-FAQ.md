@@ -4,36 +4,36 @@
 
 ---
 
-## 📊 FAQ Infobox
+## 📊 FAQ インフォボックス
 
-| Question | Short Answer |
+| 質問 | 簡潔な回答 |
 | :--- | :--- |
-| **Is Speedometer required on the server?** | **No.** 100% client-side. |
-| **Does it work on vanilla servers?** | **Yes.** Compatible with Vanilla, Spigot, Paper, Fabric, and Forge. |
-| **Why is speed shown as 0.00 b/s when standing still?** | Resolved in v1.1.0+ using native `Entity.getKnownSpeed()`. |
-| **How do I toggle the display mode?** | Press **`F3 + F6`** in game. |
+| **サーバーに Speedometer の導入は必要ですか？** | **いいえ。** 100% クライアントサイドで完結します。 |
+| **バニラサーバーでも動作しますか？** | **はい。** Vanilla、Spigot、Paper、Fabric、Forge のすべてと互換性があります。 |
+| **静止時に正確に 0.00 b/s と表示されるのはなぜですか？** | v1.1.0+ でネイティブ `Entity.getKnownSpeed()` を導入し解決しました。 |
+| **表示モードはどのように切り替えますか？** | ゲーム内で **`F3 + F6`** を押してください。 |
 
 ---
 
-## ❓ Frequently Asked Questions
+## ❓ よくある質問と詳細な回答
 
-### Q1: Why do I see both `blocks/tick` and `b/s` on the same line?
-This is **Smart Consolidation Mode**. When both vanilla's `player_speed` and Speedometer's `speedometer` are enabled in `F3 + F6`, they are unified into one clean line.
+### Q1: 同一行に `blocks/tick` と `b/s` の両方が表示されるのはなぜですか？
+これが **スマート統合モード** です。`F3 + F6` でバニラの `player_speed` と Speedometer の `speedometer` の両方が有効な場合、1行にすっきりと統合されます。
 
-### Q2: How can I show ONLY blocks per second (`b/s`)?
-1. Press **`F3 + F6`** to open Debug Options.
-2. Set `player_speed` to **`OFF`**.
-3. Set `speedometer` to **`In Overlay`**.
+### Q2: 秒あたりブロック数 (`b/s`) のみを表示するにはどうすればよいですか？
+1. **`F3 + F6`** を押してデバッグオプション画面を開きます。
+2. `player_speed` を **`OFF`** に設定します。
+3. `speedometer` を **`In Overlay`** に設定します。
 
 ---
 
-## 🔧 Diagnostic Checklist
+## 🔧 トラブル診断チェックリスト
 
-If Speedometer does not appear in your F3 overlay:
-- [ ] Confirm `speedometer-1.2.12+26.2.jar` is in your `.minecraft/mods/` folder.
-- [ ] Verify Fabric Loader is updated to version `0.15.0+`.
-- [ ] Press `F3 + F6` and verify `speedometer` is NOT set to `OFF`.
-- [ ] Ensure `F3` debug screen is active.
+F3 オーバーレイに Speedometer が表示されない場合：
+- [ ] `.minecraft/mods/` フォルダに `speedometer-1.2.12+26.2.jar` があることを確認する。
+- [ ] Fabric Loader がバージョン `0.15.0+` 以上に更新されていることを確認する。
+- [ ] `F3 + F6` を押し、`speedometer` が `OFF` になっていないことを確認する。
+- [ ] `F3` デバッグ画面が表示されていることを確認する。
 
 ---
 

@@ -4,7 +4,7 @@ Der Haupt-Release-Build des **Geschwindigkeitsmessers** zielt auf **Minecraft 26
 
 ---
 
-## 📋 Version Metadata Infobox
+## 📋 Versions-Metadaten-Infobox
 
 | Parameter | Specification |
 | :--- | :--- |
@@ -18,20 +18,20 @@ Der Haupt-Release-Build des **Geschwindigkeitsmessers** zielt auf **Minecraft 26
 
 ---
 
-## ⚡ Core Features in Minecraft 26.2
+## ⚡ Kernfunktionen in Minecraft 26.2
 
-1. **Native F3 Debug Screen Registration**: Registered as `speedometer` in `DebugScreenEntries`.
-2. **Dynamic Keybinding Administration (`F3 + F6`)**: Toggle between `Always`, `In Overlay`, and `OFF`.
-3. **Smart Line Consolidation**: Automatically unifies with vanilla `player_speed`.
+1. **Native F3-Debug-Bildschirmregistrierung**: Registriert als `speedometer` in `DebugScreenEntries`.
+2. **Dynamische Tastenbelegungsverwaltung (`F3 + F6`)**: Umschalten zwischen `Always`, `In Overlay` und `OFF`.
+3. **Intelligente Zeilenzusammenführung**: Fügt sich automatisch mit der Vanilla-Zeile `player_speed` zusammen.
 
 ---
 
-## ⚙️ Installation Instructions
+## ⚙️ Installationsanleitung
 
-1. Ensure **Fabric Loader** (`0.15.0+`) is installed for Minecraft 26.2.
+1. Stellen Sie sicher, dass **Fabric Loader** (`0.15.0+`) für Minecraft 26.2 installiert ist.
 2. Download `speedometer-1.2.12+26.2.jar`.
-3. Place the `.jar` file into your `.minecraft/mods/` directory.
-4. Launch the game and press **`F3`** (or **`F3 + F6`**).
+3. Platzieren Sie die `.jar`-Datei in Ihrem Ordner `.minecraft/mods/`.
+4. Starten Sie das Spiel und drücken Sie **`F3`** (oder **`F3 + F6`**).
 
 ---
 

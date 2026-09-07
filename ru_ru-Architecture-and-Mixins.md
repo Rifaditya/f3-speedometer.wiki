@@ -4,7 +4,7 @@
 
 ---
 
-## 📊 Package Architecture Diagram
+## 📊 Архитектурная диаграмма пакетов
 
 ```text
 net.vanillaoutsider.speedometer
@@ -20,20 +20,20 @@ net.vanillaoutsider.speedometer
 
 ---
 
-## 🧩 Mixin Target Breakdown Table
+## 🧩 Таблица разбора целей Mixin
 
-| Mixin Class | Target Minecraft Class | Target Method / Point | Injection Type | Purpose |
+| Класс Mixin | Целевой класс Minecraft | Целевой метод / точка | Тип инъекции | Назначение |
 | :--- | :--- | :--- | :--- | :--- |
-| `DebugScreenEntriesMixin` | `net.minecraft.client.gui.components.debug.DebugScreenEntries` | `<clinit>` `@At("TAIL")` | `@Inject` | Registers `speedometer` entry ID and wraps native `player_speed` entry if present. |
-| `DebugScreenEntriesMixin` | `net.minecraft.client.gui.components.debug.DebugScreenEntries` | `register` | `@Invoker` | Invokes private vanilla `register(Identifier, DebugScreenEntry)` method. |
-| `DebugScreenEntryListMixin` | `net.minecraft.client.gui.components.debug.DebugScreenEntryList` | `rebuildCurrentList` `@At("HEAD")` | `@Inject` | Ensures `speedometer` status defaults to `DebugScreenEntryStatus.IN_OVERLAY`. |
+| `DebugScreenEntriesMixin` | `net.minecraft.client.gui.components.debug.DebugScreenEntries` | `<clinit>` `@At("TAIL")` | `@Inject` | Регистрирует идентификатор записи `speedometer` и оборачивает нативную запись `player_speed`, если она есть. |
+| `DebugScreenEntriesMixin` | `net.minecraft.client.gui.components.debug.DebugScreenEntries` | `register` | `@Invoker` | Вызывает приватный ванильный метод `register(Identifier, DebugScreenEntry)`. |
+| `DebugScreenEntryListMixin` | `net.minecraft.client.gui.components.debug.DebugScreenEntryList` | `rebuildCurrentList` `@At("HEAD")` | `@Inject` | Гарантирует, что статус `speedometer` по умолчанию равен `DebugScreenEntryStatus.IN_OVERLAY`. |
 
 ---
 
-## 🔒 Thread Safety & Non-Blocking Guarantee
+## 🔒 Потокобезопасность и гарантия неблокирующей работы
 
-* All Mixin injections execute exclusively on Minecraft's Client Render Thread.
-* Non-blocking implementation with zero locks guarantees zero frame drops ($<0.001\text{ ms}$).
+* Все инъекции Mixin выполняются исключительно в потоке рендеринга клиента Minecraft.
+* Неблокирующая реализация без блокировок гарантирует отсутствие просадок кадров ($<0.001\text{ мс}$).
 
 ---
 

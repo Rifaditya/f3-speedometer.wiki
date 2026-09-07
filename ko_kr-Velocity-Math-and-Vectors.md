@@ -4,11 +4,11 @@
 
 ---
 
-## 📊 数学 / Math Infobox
+## 📊 수학 벡터 공식 정보 상자
 
-| Property | Formula / Value |
+| 속성 | 공식 / 값 |
 | :--- | :--- |
-| **Vanilla Tick Rate** | $20.0\text{ ticks} = 1.0\text{ second}$ |
+| **바닐라 틱 주기** | $20.0\text{ 틱} = 1.0\text{ 초}$ |
 | **Native Speed Source** | `entity.getKnownSpeed()` ($\text{Vec3}$) |
 | **Total 3D Speed ($S$)** | $S = \sqrt{v_x^2 + v_y^2 + v_z^2} \times 20.0$ |
 | **Horizontal Speed ($H$)** | $H = \sqrt{v_x^2 + v_z^2} \times 20.0$ |
@@ -18,24 +18,24 @@
 
 ---
 
-## 🧮 Mathematical Formulas
+## 🧮 수학적 벡터 변환 공식
 
-Minecraft calculates entity movement internally per tick. Let $\vec{v} = (v_x, v_y, v_z)$ represent the velocity vector returned by `entity.getKnownSpeed()` in units of $\text{blocks/tick}$.
+Minecraft는 틱마다 내부적으로 엔티티 이동을 계산합니다. $\vec{v} = (v_x, v_y, v_z)$는 `entity.getKnownSpeed()`가 반환하는 $\text{blocks/tick}$ 단위의 속도 벡터입니다.
 
-### 1. Total 3D Velocity Conversion
+### 1. 3D 전체 속도 변환
 $$S_{\text{bps}} = \|\vec{v}\| \times 20.0 = \sqrt{v_x^2 + v_y^2 + v_z^2} \times 20.0$$
 
-### 2. Horizontal Velocity ($H$)
+### 2. 수평 속도 성분 ($H$)
 $$H_{\text{bps}} = \sqrt{v_x^2 + v_z^2} \times 20.0$$
 
-### 3. Vertical Velocity ($V$)
+### 3. 수직 속도 성분 ($V$)
 $$V_{\text{bps}} = |v_y| \times 20.0$$
 
 ---
 
-## 🔄 Tick-to-Second Conversion Matrix
+## 🔄 틱-초 환산 매트릭스
 
-| Movement Action | Raw Velocity ($\text{blocks/tick}$) | Horizontal ($H$) | Vertical ($V$) | Speedometer Output (b/s) |
+| 이동 동작 | 원시 속도 ($\text{blocks/tick}$) | 수평 성분 ($H$) | 수직 성분 ($V$) | Speedometer 출력 (b/s) |
 | :--- | :--- | :--- | :--- | :--- |
 | **걷기** | $0.215\text{ b/t}$ | $4.30\text{ b/s}$ | $0.00\text{ b/s}$ | `Speed: 4.30 b/s (H: 4.30, V: 0.00)` |
 | **달리기** | $0.280\text{ b/t}$ | $5.60\text{ b/s}$ | $0.00\text{ b/s}$ | `Speed: 5.60 b/s (H: 5.60, V: 0.00)` |

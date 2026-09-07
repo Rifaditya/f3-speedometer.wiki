@@ -4,11 +4,11 @@ Cette page détaille les formules mathématiques, la mécanique vectorielle et l
 
 ---
 
-## 📊 数学 / Math Infobox
+## 📊 Infobox des formules mathématiques
 
-| Property | Formula / Value |
+| Propriété | Formule / Valeur |
 | :--- | :--- |
-| **Vanilla Tick Rate** | $20.0\text{ ticks} = 1.0\text{ second}$ |
+| **Cadence de ticks vanilla** | $20.0\text{ ticks} = 1.0\text{ seconde}$ |
 | **Native Speed Source** | `entity.getKnownSpeed()` ($\text{Vec3}$) |
 | **Total 3D Speed ($S$)** | $S = \sqrt{v_x^2 + v_y^2 + v_z^2} \times 20.0$ |
 | **Horizontal Speed ($H$)** | $H = \sqrt{v_x^2 + v_z^2} \times 20.0$ |
@@ -18,24 +18,24 @@ Cette page détaille les formules mathématiques, la mécanique vectorielle et l
 
 ---
 
-## 🧮 Mathematical Formulas
+## 🧮 Formules mathématiques
 
-Minecraft calculates entity movement internally per tick. Let $\vec{v} = (v_x, v_y, v_z)$ represent the velocity vector returned by `entity.getKnownSpeed()` in units of $\text{blocks/tick}$.
+Minecraft calcule le mouvement des entités par tick. Soit $\vec{v} = (v_x, v_y, v_z)$ le vecteur vitesse de `entity.getKnownSpeed()` en $\text{blocks/tick}$.
 
-### 1. Total 3D Velocity Conversion
+### 1. Conversion de vitesse 3D totale
 $$S_{\text{bps}} = \|\vec{v}\| \times 20.0 = \sqrt{v_x^2 + v_y^2 + v_z^2} \times 20.0$$
 
-### 2. Horizontal Velocity ($H$)
+### 2. Vitesse horizontale ($H$)
 $$H_{\text{bps}} = \sqrt{v_x^2 + v_z^2} \times 20.0$$
 
-### 3. Vertical Velocity ($V$)
+### 3. Vitesse verticale ($V$)
 $$V_{\text{bps}} = |v_y| \times 20.0$$
 
 ---
 
-## 🔄 Tick-to-Second Conversion Matrix
+## 🔄 Matrice de conversion tick-seconde
 
-| Movement Action | Raw Velocity ($\text{blocks/tick}$) | Horizontal ($H$) | Vertical ($V$) | Speedometer Output (b/s) |
+| Action de mouvement | Vitesse brute ($\text{blocks/tick}$) | Horizontale ($H$) | Verticale ($V$) | Sortie de Speedometer (b/s) |
 | :--- | :--- | :--- | :--- | :--- |
 | **Marche** | $0.215\text{ b/t}$ | $4.30\text{ b/s}$ | $0.00\text{ b/s}$ | `Speed: 4.30 b/s (H: 4.30, V: 0.00)` |
 | **Course** | $0.280\text{ b/t}$ | $5.60\text{ b/s}$ | $0.00\text{ b/s}$ | `Speed: 5.60 b/s (H: 5.60, V: 0.00)` |

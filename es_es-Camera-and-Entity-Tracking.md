@@ -4,19 +4,19 @@ Esta página documenta cómo **Velocímetro** resuelve la entidad objetivo para 
 
 ---
 
-## 📊 Entity Tracking Infobox
+## 📊 Cuadro informativo de rastreo de entidades
 
-| Camera Context | Evaluated Target | Speed Source |
+| Contexto de cámara | Objetivo evaluado | Fuente de velocidad |
 | :--- | :--- | :--- |
-| **Normal First/Third Person** | Player Entity (`client.player`) | `entity.getKnownSpeed()` |
-| **Spectator Mode (Free Fly)** | Spectator Camera Entity | `entity.getKnownSpeed()` |
-| **Spectator Mode (Mounted/Possessing Mob)** | Target Mob / Player | `entity.getKnownSpeed()` |
-| **Mounted on Boat / Horse / Minecart** | Vehicle Entity | `entity.getKnownSpeed()` |
-| **Null Entity Safety** | Fallback zero string | `Speed: 0.00 b/s (H: 0.00, V: 0.00)` |
+| **Vista normal 1ª/3ª persona** | Jugador (`client.player`) | `entity.getKnownSpeed()` |
+| **Espectador (vuelo libre)** | Cámara de espectador | `entity.getKnownSpeed()` |
+| **Espectador (poseyendo criatura)** | Criatura / jugador objetivo | `entity.getKnownSpeed()` |
+| **Montado en vehículo** | Vehículo | `entity.getKnownSpeed()` |
+| **Seguridad ante nulos** | Cadena de reserva cero | `Speed: 0.00 b/s (H: 0.00, V: 0.00)` |
 
 ---
 
-## 🔄 Entity Resolution Logic
+## 🔄 Lógica de resolución de entidades
 
 ```java
 Entity entity = client.getCameraEntity();
@@ -30,9 +30,9 @@ if (entity == null) {
 }
 ```
 
-1. **`client.getCameraEntity()`**: Primary lookup that checks the current active rendering viewpoint.
-2. **`entity == null` Fallback**: If the camera entity returns null, the code falls back to `client.player`.
-3. **Null-Safety Guard**: If both camera entity and player are null, Speedometer safely outputs zero speed without causing crashes.
+1. **`client.getCameraEntity()`**: Consulta principal que verifica el punto de vista activo actual.
+2. **Respaldo `entity == null`**: Si la entidad de la cámara devuelve null, recurre a `client.player`.
+3. **Protección contra nulos**: Si la cámara y el jugador son null, muestra velocidad 0 con total seguridad.
 
 ---
 

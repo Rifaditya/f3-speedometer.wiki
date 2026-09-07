@@ -4,36 +4,36 @@
 
 ---
 
-## 📊 FAQ Infobox
+## 📊 FAQ 常见问题速查信息框
 
-| Question | Short Answer |
+| 常见问题 | 简短解答 |
 | :--- | :--- |
-| **Is Speedometer required on the server?** | **No.** 100% client-side. |
-| **Does it work on vanilla servers?** | **Yes.** Compatible with Vanilla, Spigot, Paper, Fabric, and Forge. |
-| **Why is speed shown as 0.00 b/s when standing still?** | Resolved in v1.1.0+ using native `Entity.getKnownSpeed()`. |
-| **How do I toggle the display mode?** | Press **`F3 + F6`** in game. |
+| **服务端需要安装速度计吗？** | **不需要。** 100% 纯客户端运行。 |
+| **它在原版服务器上有效吗？** | **有效。** 兼容 Vanilla、Spigot、Paper、Fabric 及 Forge 等任意服务器。 |
+| **为什么静止时速度准确显示为 0.00 b/s？** | v1.1.0+ 起接入原生 `Entity.getKnownSpeed()` 完美解决静止重力抖动。 |
+| **如何切换速度计显示模式？** | 在游戏中按下 **`F3 + F6`** 打开菜单调整。 |
 
 ---
 
-## ❓ Frequently Asked Questions
+## ❓ 常见问题深度解答
 
-### Q1: Why do I see both `blocks/tick` and `b/s` on the same line?
-This is **Smart Consolidation Mode**. When both vanilla's `player_speed` and Speedometer's `speedometer` are enabled in `F3 + F6`, they are unified into one clean line.
+### Q1: 为什么在同一行同时显示 `blocks/tick` 与 `b/s`？
+这就是 **智能单行合并模式**。当在 `F3 + F6` 菜单中同时启用原版 `player_speed` 与速度计的 `speedometer` 时，它们将自动整合成精简的单行显示。
 
-### Q2: How can I show ONLY blocks per second (`b/s`)?
-1. Press **`F3 + F6`** to open Debug Options.
-2. Set `player_speed` to **`OFF`**.
-3. Set `speedometer` to **`In Overlay`**.
+### Q2: 如何仅显示每秒方块数 (`b/s`)？
+1. 按下 **`F3 + F6`** 打开调试选项菜单。
+2. 将 `player_speed` 切换为 **`OFF`** (关闭)。
+3. 将 `speedometer` 设置为 **`In Overlay`** (在图层中)。
 
 ---
 
-## 🔧 Diagnostic Checklist
+## 🔧 故障诊断自查清单
 
-If Speedometer does not appear in your F3 overlay:
-- [ ] Confirm `speedometer-1.2.12+26.2.jar` is in your `.minecraft/mods/` folder.
-- [ ] Verify Fabric Loader is updated to version `0.15.0+`.
-- [ ] Press `F3 + F6` and verify `speedometer` is NOT set to `OFF`.
-- [ ] Ensure `F3` debug screen is active.
+若速度计未在 F3 界面中正常出现：
+- [ ] 确认 `.minecraft/mods/` 文件夹中已放入 `speedometer-1.2.12+26.2.jar`。
+- [ ] 检查确认 Fabric Loader 已升级至 `0.15.0+` 或更高版本。
+- [ ] 按下 `F3 + F6` 并确认 `speedometer` 未被误设为 `OFF`。
+- [ ] 确保已开启 `F3` 调试界面。
 
 ---
 

@@ -4,36 +4,36 @@
 
 ---
 
-## 📊 FAQ Infobox
+## 📊 자주 묻는 질문(FAQ) 정보 상자
 
-| Question | Short Answer |
+| 질문 | 핵심 답변 |
 | :--- | :--- |
-| **Is Speedometer required on the server?** | **No.** 100% client-side. |
-| **Does it work on vanilla servers?** | **Yes.** Compatible with Vanilla, Spigot, Paper, Fabric, and Forge. |
-| **Why is speed shown as 0.00 b/s when standing still?** | Resolved in v1.1.0+ using native `Entity.getKnownSpeed()`. |
-| **How do I toggle the display mode?** | Press **`F3 + F6`** in game. |
+| **서버에 Speedometer가 필요한가요?** | **아니요.** 100% 클라이언트 전용입니다. |
+| **바닐라 서버에서도 작동하나요?** | **네.** Vanilla, Spigot, Paper, Fabric, Forge 등과 완벽 호환됩니다. |
+| **가만히 서 있을 때 0.00 b/s로 정확히 표시되는 이유는 무엇인가요?** | v1.1.0+부터 네이티브 `Entity.getKnownSpeed()`를 적용하여 해결했습니다. |
+| **표시 모드는 어떻게 변경하나요?** | 게임 내에서 **`F3 + F6`** 키를 누르세요. |
 
 ---
 
-## ❓ Frequently Asked Questions
+## ❓ 자주 묻는 질문 상세 답변
 
-### Q1: Why do I see both `blocks/tick` and `b/s` on the same line?
-This is **Smart Consolidation Mode**. When both vanilla's `player_speed` and Speedometer's `speedometer` are enabled in `F3 + F6`, they are unified into one clean line.
+### Q1: 동일한 행에 `blocks/tick`과 `b/s`가 함께 표시되는 이유는 무엇인가요?
+이것이 **스마트 통합 모드**입니다. `F3 + F6`에서 바닐라 `player_speed`와 `speedometer`가 모두 활성화되면 하나의 깔끔한 한 줄로 통합됩니다.
 
-### Q2: How can I show ONLY blocks per second (`b/s`)?
-1. Press **`F3 + F6`** to open Debug Options.
-2. Set `player_speed` to **`OFF`**.
-3. Set `speedometer` to **`In Overlay`**.
+### Q2: 초당 블록 수(`b/s`)만 단독으로 표시하려면 어떻게 해야 하나요?
+1. **`F3 + F6`**을 눌러 디버그 옵션 화면을 엽니다.
+2. `player_speed`를 **`OFF`**로 설정합니다.
+3. `speedometer`를 **`In Overlay`**로 설정합니다.
 
 ---
 
-## 🔧 Diagnostic Checklist
+## 🔧 진단 체크리스트
 
-If Speedometer does not appear in your F3 overlay:
-- [ ] Confirm `speedometer-1.2.12+26.2.jar` is in your `.minecraft/mods/` folder.
-- [ ] Verify Fabric Loader is updated to version `0.15.0+`.
-- [ ] Press `F3 + F6` and verify `speedometer` is NOT set to `OFF`.
-- [ ] Ensure `F3` debug screen is active.
+F3 오버레이에 Speedometer가 나타나지 않을 경우:
+- [ ] `.minecraft/mods/` 폴더에 `speedometer-1.2.12+26.2.jar`가 있는지 확인하세요.
+- [ ] Fabric Loader가 `0.15.0+` 이상으로 업데이트되었는지 확인하세요.
+- [ ] `F3 + F6`을 눌러 `speedometer`가 `OFF`로 설정되어 있지 않은지 확인하세요.
+- [ ] `F3` 디버그 화면이 활성화되어 있는지 확인하세요.
 
 ---
 

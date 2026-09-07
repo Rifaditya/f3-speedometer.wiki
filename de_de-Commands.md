@@ -4,22 +4,22 @@ Diese Seite dokumentiert den Befehlsstatus (vollständig über das `F3 + F6` Men
 
 ---
 
-## 📊 Command System Infobox
+## 📊 Befehlssystem-Infobox
 
 | Property | Details |
 | :--- | :--- |
-| **Brigadier Commands** | None (Intentionally Omitted by Design) |
-| **Configuration Interface** | Keybinding (`F3 + F6` Debug Menu) |
-| **Permission Level Required** | None (Available to all players) |
-| **Server Command Dependencies** | Zero |
+| **Brigadier-Befehle** | Keine (absichtlich weggelassen) |
+| **Konfigurationsoberfläche** | Tastenbelegung (`F3 + F6` Debug-Menü) |
+| **Erforderliche Berechtigungsstufe** | Keine (für alle Spieler verfügbar) |
+| **Serverbefehls-Abhängigkeiten** | Null |
 
 ---
 
-## 💡 System Design & Keybinding Administration
+## 💡 Systemdesign & Tastenbelegungs-Verwaltung
 
-* Speedometer does not implement chat commands (`/speedometer`).
-* All overlay toggles are handled via the native **`F3 + F6` Debug Options Screen**.
-* Eliminates chat command clutter and multiplayer permission conflicts.
+* Speedometer implementiert keine Chat-Befehle (`/speedometer`).
+* Alle Overlay-Umschaltungen erfolgen über das native Menü **`F3 + F6` Debug-Optionen**.
+* Beseitigt überflüssige Chat-Befehle und Konflikte mit Mehrspielerberechtigungen.
 
 ---
 

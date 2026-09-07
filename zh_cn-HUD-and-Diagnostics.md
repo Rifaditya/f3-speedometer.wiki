@@ -4,28 +4,28 @@
 
 ---
 
-## 📊 HUD Output Infobox
+## 📊 HUD 输出信息框
 
-| Display Mode | Rendered Line Format |
+| 显示模式 | 渲染输出格式 |
 | :--- | :--- |
-| **Smart Consolidated** | `Speed: 0.215 blocks/tick, 4.30 b/s (H: 4.30, V: 0.00)` |
-| **Standalone Speedometer** | `Speed: 4.30 b/s (H: 4.30, V: 0.00)` |
+| **智能合并模式** | `Speed: 0.215 blocks/tick, 4.30 b/s (H: 4.30, V: 0.00)` |
+| **独立 Speedometer** | `Speed: 4.30 b/s (H: 4.30, V: 0.00)` |
 | **Pure Vanilla** | `Speed: 0.215 blocks/tick` |
-| **Stationary / Rest** | `Speed: 0.00 b/s (H: 0.00, V: 0.00)` |
+| **静止 / 休息** | `Speed: 0.00 b/s (H: 0.00, V: 0.00)` |
 
 ---
 
-## 🔍 Line Element Breakdown
+## 🔍 HUD 元素行结构分解
 
 ```text
 Speed: 4.30 b/s (H: 4.30, V: 0.00)
 |---1---| |-2--|      |-3--|   |-4--|
 ```
 
-1. **Total Speed (`Speed: 4.30 b/s`)**: Total 3D movement velocity ($X, Y, Z$) in blocks per second.
-2. **Unit Label (`b/s`)**: Blocks per second ($20.0\text{ ticks} = 1.0\text{ second}$).
-3. **Horizontal Component (`H: 4.30`)**: Ground velocity across the $X/Z$ plane.
-4. **Vertical Component (`V: 0.00`)**: Elevation velocity along the $Y$ axis.
+1. **总速度 (`Speed: 4.30 b/s`)**：每秒方块数 (b/s) 的完整 3D 运动速度 ($X, Y, Z$)。
+2. **单位标签 (`b/s`)**：每秒方块数 ($20.0\text{ ticks} = 1.0\text{ 秒}$)。
+3. **水平分量 (`H: 4.30`)**：跨越 $X/Z$ 平面的地面速度。
+4. **垂直分量 (`V: 0.00`)**：沿 $Y$ 轴的垂直高度速度。
 
 ---
 

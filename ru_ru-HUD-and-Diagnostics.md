@@ -4,28 +4,28 @@
 
 ---
 
-## 📊 HUD Output Infobox
+## 📊 Инфобокс вывода интерфейса (HUD)
 
-| Display Mode | Rendered Line Format |
+| Режим отображения | Формат отображаемой строки |
 | :--- | :--- |
-| **Smart Consolidated** | `Speed: 0.215 blocks/tick, 4.30 b/s (H: 4.30, V: 0.00)` |
-| **Standalone Speedometer** | `Speed: 4.30 b/s (H: 4.30, V: 0.00)` |
+| **Умное объединение** | `Speed: 0.215 blocks/tick, 4.30 b/s (H: 4.30, V: 0.00)` |
+| **Отдельный спидометр** | `Speed: 4.30 b/s (H: 4.30, V: 0.00)` |
 | **Pure Vanilla** | `Speed: 0.215 blocks/tick` |
-| **Stationary / Rest** | `Speed: 0.00 b/s (H: 0.00, V: 0.00)` |
+| **Неподвижность / покой** | `Speed: 0.00 b/s (H: 0.00, V: 0.00)` |
 
 ---
 
-## 🔍 Line Element Breakdown
+## 🔍 Разбор элементов строки HUD
 
 ```text
 Speed: 4.30 b/s (H: 4.30, V: 0.00)
 |---1---| |-2--|      |-3--|   |-4--|
 ```
 
-1. **Total Speed (`Speed: 4.30 b/s`)**: Total 3D movement velocity ($X, Y, Z$) in blocks per second.
-2. **Unit Label (`b/s`)**: Blocks per second ($20.0\text{ ticks} = 1.0\text{ second}$).
-3. **Horizontal Component (`H: 4.30`)**: Ground velocity across the $X/Z$ plane.
-4. **Vertical Component (`V: 0.00`)**: Elevation velocity along the $Y$ axis.
+1. **Общая скорость (`Speed: 4.30 b/s`)**: Полная трехмерная скорость движения ($X, Y, Z$) в блоках в секунду.
+2. **Единица измерения (`b/s`)**: Блоков в секунду ($20.0\text{ тактов} = 1.0\text{ секунда}$).
+3. **Горизонтальная составляющая (`H: 4.30`)**: Скорость перемещения по плоскости $X/Z$.
+4. **Вертикальная составляющая (`V: 0.00`)**: Скорость подъема или спуска по оси $Y$.
 
 ---
 

@@ -4,7 +4,7 @@ Referensi teknis ini merinci hierarki paket, tata letak kode sumber, dan titik i
 
 ---
 
-## 📊 Package Architecture Diagram
+## 📊 Diagram Arsitektur Paket
 
 ```text
 net.vanillaoutsider.speedometer
@@ -20,20 +20,20 @@ net.vanillaoutsider.speedometer
 
 ---
 
-## 🧩 Mixin Target Breakdown Table
+## 🧩 Tabel Rincian Target Mixin
 
-| Mixin Class | Target Minecraft Class | Target Method / Point | Injection Type | Purpose |
+| Kelas Mixin | Kelas Target Minecraft | Metode / Titik Target | Tipe Injeksi | Tujuan |
 | :--- | :--- | :--- | :--- | :--- |
-| `DebugScreenEntriesMixin` | `net.minecraft.client.gui.components.debug.DebugScreenEntries` | `<clinit>` `@At("TAIL")` | `@Inject` | Registers `speedometer` entry ID and wraps native `player_speed` entry if present. |
-| `DebugScreenEntriesMixin` | `net.minecraft.client.gui.components.debug.DebugScreenEntries` | `register` | `@Invoker` | Invokes private vanilla `register(Identifier, DebugScreenEntry)` method. |
-| `DebugScreenEntryListMixin` | `net.minecraft.client.gui.components.debug.DebugScreenEntryList` | `rebuildCurrentList` `@At("HEAD")` | `@Inject` | Ensures `speedometer` status defaults to `DebugScreenEntryStatus.IN_OVERLAY`. |
+| `DebugScreenEntriesMixin` | `net.minecraft.client.gui.components.debug.DebugScreenEntries` | `<clinit>` `@At("TAIL")` | `@Inject` | Mendaftarkan ID entri `speedometer` dan membungkus entri asli `player_speed` jika ada. |
+| `DebugScreenEntriesMixin` | `net.minecraft.client.gui.components.debug.DebugScreenEntries` | `register` | `@Invoker` | Memanggil metode privat vanilla `register(Identifier, DebugScreenEntry)`. |
+| `DebugScreenEntryListMixin` | `net.minecraft.client.gui.components.debug.DebugScreenEntryList` | `rebuildCurrentList` `@At("HEAD")` | `@Inject` | Memastikan status `speedometer` secara default menjadi `DebugScreenEntryStatus.IN_OVERLAY`. |
 
 ---
 
-## 🔒 Thread Safety & Non-Blocking Guarantee
+## 🔒 Keamanan Thread & Garansi Non-Blocking
 
-* All Mixin injections execute exclusively on Minecraft's Client Render Thread.
-* Non-blocking implementation with zero locks guarantees zero frame drops ($<0.001\text{ ms}$).
+* Semua injeksi Mixin dieksekusi secara eksklusif pada Thread Render Klien Minecraft.
+* Implementasi non-blocking tanpa kunci menjamin nol penurunan frame ($<0.001\text{ ms}$).
 
 ---
 

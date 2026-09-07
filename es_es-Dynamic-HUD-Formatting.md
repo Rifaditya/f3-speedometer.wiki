@@ -4,30 +4,30 @@ Esta página documenta el motor de formateo dinámico de cadenas usado en **Velo
 
 ---
 
-## 📊 Formatting Specification Infobox
+## 📊 Cuadro de especificaciones de formato
 
 | Property | Details |
 | :--- | :--- |
-| **Locale System** | `Locale.ROOT` (Guarantees `.` decimal separator worldwide) |
-| **Format Specifier** | `%.2f` (Dynamic floating point conversion) |
-| **Legacy Rigid Pattern (Banned)** | `%6.2f` (Fixed 6-char width with space padding) |
-| **Current Pattern** | `String.format(Locale.ROOT, "Speed: %.2f b/s (H: %.2f, V: %.2f)", targetSpeed, targetHoriz, targetVert)` |
+| **Sistema de localización** | `Locale.ROOT` (garantiza el separador `.` en todo el mundo) |
+| **Especificador de formato** | `%.2f` (conversión dinámica de punto flotante) |
+| **Patrón rígido heredado (prohibido)** | `%6.2f` (ancho fijo de 6 caracteres con espacios) |
+| **Patrón actual** | `String.format(Locale.ROOT, "Speed: %.2f b/s (H: %.2f, V: %.2f)", targetSpeed, targetHoriz, targetVert)` |
 
 ---
 
-## 🛠 Solving String Jitter & Padding Issues
+## 🛠 Solución de vibraciones de texto y problemas de espaciado
 
-### Legacy Fixed Width Bug (`%6.2f`)
+### Error de ancho fijo heredado (`%6.2f`)
 ```text
-"Speed:   4.30 b/s (H:   4.30, V:   0.00)"  <-- Unnecessary space gaps
+"Speed:   4.30 b/s (H:   4.30, V:   0.00)"  <-- Espacios innecesarios
 ```
 
-### Modern Dynamic Specifier (`%.2f`)
+### Especificador dinámico moderno (`%.2f`)
 ```text
 "Speed: 4.30 b/s (H: 4.30, V: 0.00)"
 "Speed: 70.00 b/s (H: 70.00, V: 0.00)"
 ```
-This ensures smooth text box resizing, zero horizontal jitter, and consistent decimal separation regardless of system language settings.
+Esto garantiza un redimensionamiento suave del cuadro de texto, cero vibración y coherencia en el separador decimal.
 
 ---
 

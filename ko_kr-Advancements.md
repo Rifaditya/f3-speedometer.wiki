@@ -4,22 +4,22 @@
 
 ---
 
-## 📊 Advancement System Infobox
+## 📊 발전 과제 시스템 정보 상자
 
 | Property | Details |
 | :--- | :--- |
-| **Custom Advancements** | None (Intentionally Omitted by Design) |
-| **Advancement Framework** | Vanilla Minecraft Advancement System |
-| **Mod Category** | Pure Client-Side Diagnostic Utility |
-| **Data Pack Hooks** | None Required |
+| **커스텀 발전 과제** | 없음 (설계상 의도적 제외) |
+| **발전 과제 프레임워크** | 바닐라 Minecraft 발전 과제 시스템 |
+| **모드 범주** | 순수 클라이언트 전용 진단 유틸리티 |
+| **데이터 팩 훅** | 필요 없음 |
 
 ---
 
-## 💡 System Design & Vanilla Reliance
+## 💡 시스템 설계 및 바닐라 연동
 
-* Speedometer **does not add custom advancement JSONs** or achievement trees.
-* Relies entirely on vanilla achievements without altering gameplay progression.
-* Runs purely on the client side without affecting server world saves.
+* Speedometer는 **커스텀 발전 과제 JSON이나 업적 트리를 추가하지 않습니다**.
+* 게임 진행을 변경하지 않고 완전히 바닐라 발전 과제에만 의존합니다.
+* 서버 월드 세이브에 영향을 주지 않고 순수하게 클라이언트 측에서만 실행됩니다.
 
 ---
 

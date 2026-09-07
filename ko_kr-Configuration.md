@@ -6,28 +6,28 @@
 
 ## 📊 Configuration Infobox
 
-| Configuration System | Method |
+| 설정 시스템 | 변경 방식 |
 | :--- | :--- |
-| **Config Framework** | Native Vanilla F3 Options Screen (`DebugScreenEntryList`) |
+| **설정 프레임워크** | 네이티브 바닐라 F3 옵션 화면 (`DebugScreenEntryList`) |
 | **Access Keybinding** | **`F3 + F6`** |
 | **ConfigFile Location** | Native `options.txt` |
-| **External Dependencies** | **None** (No ModMenu, Cloth Config, or YACL required) |
+| **외부 의존성** | **없음** (ModMenu, Cloth Config, YACL 불필요) |
 
 ---
 
-## ⚙️ How to Access & Adjust Options
+## ⚙️ 옵션 접근 및 조정 방법
 
 ```text
-Press F3 + F6 in-game -> Navigate to F3 Options -> Locate "speedometer" -> Toggle Status
+게임 내 F3 + F6 입력 -> F3 옵션 이동 -> "speedometer" 찾기 -> 표시 상태 전환
 ```
 
-1. Press **`F3 + F6`** on your keyboard to open the vanilla **F3 Debug Options Screen**.
-2. Scroll to locate `speedometer`.
-3. Click to cycle display modes:
+1. 키보드에서 **`F3 + F6`**을 눌러 바닐라 **F3 디버그 옵션 화면**을 엽니다.
+2. 스크롤하여 `speedometer`를 찾습니다.
+3. 클릭하여 표시 모드를 차례대로 전환합니다:
    - **`오버레이 내 (In Overlay)`**: Rendered whenever F3 debug overlay is active.
    - **`항상 표시 (Always)`**: Continuously rendered on screen regardless of general F3 state.
    - **`끄기 (OFF)`**: Completely hidden.
-4. Click **`Done`** to save.
+4. **`완료`**를 클릭하여 저장합니다.
 
 ---
 

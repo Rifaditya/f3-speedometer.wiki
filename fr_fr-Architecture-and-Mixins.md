@@ -4,7 +4,7 @@ Cette référence technique détaille la hiérarchie des packages, l'organisatio
 
 ---
 
-## 📊 Package Architecture Diagram
+## 📊 Diagramme d'architecture des packages
 
 ```text
 net.vanillaoutsider.speedometer
@@ -20,20 +20,20 @@ net.vanillaoutsider.speedometer
 
 ---
 
-## 🧩 Mixin Target Breakdown Table
+## 🧩 Tableau détaillé des cibles Mixin
 
-| Mixin Class | Target Minecraft Class | Target Method / Point | Injection Type | Purpose |
+| Classe Mixin | Classe Minecraft cible | Méthode / Point cible | Type d'injection | Objectif |
 | :--- | :--- | :--- | :--- | :--- |
-| `DebugScreenEntriesMixin` | `net.minecraft.client.gui.components.debug.DebugScreenEntries` | `<clinit>` `@At("TAIL")` | `@Inject` | Registers `speedometer` entry ID and wraps native `player_speed` entry if present. |
-| `DebugScreenEntriesMixin` | `net.minecraft.client.gui.components.debug.DebugScreenEntries` | `register` | `@Invoker` | Invokes private vanilla `register(Identifier, DebugScreenEntry)` method. |
-| `DebugScreenEntryListMixin` | `net.minecraft.client.gui.components.debug.DebugScreenEntryList` | `rebuildCurrentList` `@At("HEAD")` | `@Inject` | Ensures `speedometer` status defaults to `DebugScreenEntryStatus.IN_OVERLAY`. |
+| `DebugScreenEntriesMixin` | `net.minecraft.client.gui.components.debug.DebugScreenEntries` | `<clinit>` `@At("TAIL")` | `@Inject` | Enregistre l'ID d'entrée `speedometer` et enveloppe l'entrée native `player_speed` si présente. |
+| `DebugScreenEntriesMixin` | `net.minecraft.client.gui.components.debug.DebugScreenEntries` | `register` | `@Invoker` | Appelle la méthode privée vanilla `register(Identifier, DebugScreenEntry)`. |
+| `DebugScreenEntryListMixin` | `net.minecraft.client.gui.components.debug.DebugScreenEntryList` | `rebuildCurrentList` `@At("HEAD")` | `@Inject` | Garantit que le statut de `speedometer` est par défaut `DebugScreenEntryStatus.IN_OVERLAY`. |
 
 ---
 
-## 🔒 Thread Safety & Non-Blocking Guarantee
+## 🔒 Sécurité des threads et garantie non bloquante
 
-* All Mixin injections execute exclusively on Minecraft's Client Render Thread.
-* Non-blocking implementation with zero locks guarantees zero frame drops ($<0.001\text{ ms}$).
+* Toutes les injections Mixin s'exécutent exclusivement sur le thread de rendu client de Minecraft.
+* L'implémentation non bloquante sans verrou garantit zéro baisse de framerate ($<0.001\text{ ms}$).
 
 ---
 

@@ -4,9 +4,9 @@ Esta página explica cómo **Velocímetro** gestiona los diseños de overlay y l
 
 ---
 
-## 📊 Layout Matrix Infobox
+## 📊 Cuadro de matriz de diseño
 
-| `player_speed` Status | `speedometer` Status | Rendered F3 Line Output | Mode Name |
+| Estado `player_speed` | Estado `speedometer` | Salida de línea F3 | Nombre del modo |
 | :--- | :--- | :--- | :--- |
 | **Enabled** (`En Overlay (In Overlay)`) | **Enabled** (`En Overlay (In Overlay)`) | `Speed: 0.215 blocks/tick, 4.30 b/s (H: 4.30, V: 0.00)` | **Modo de Consolidación Inteligente** |
 | **OFF** (`Desactivado (OFF)`) | **Enabled** (`En Overlay (In Overlay)`) | `Speed: 4.30 b/s (H: 4.30, V: 0.00)` | **Modo Velocímetro Independiente** |
@@ -15,30 +15,30 @@ Esta página explica cómo **Velocímetro** gestiona los diseños de overlay y l
 
 ---
 
-## ⚙️ How to Toggle Options (`F3 + F6`)
+## ⚙️ Cómo alternar opciones (`F3 + F6`)
 
-1. Press **`F3 + F6`** while in game to open the vanilla **F3 Debug Options Screen**.
-2. Scroll to locate `speedometer` and `player_speed`.
-3. Click to cycle the display status for each entry:
+1. Presiona **`F3 + F6`** en el juego para abrir el menú de opciones de depuración F3 vanilla.
+2. Desplázate para ubicar `speedometer` y `player_speed`.
+3. Haz clic para alternar el estado de visualización de cada entrada:
    - `Siempre (Always)`: Always rendered regardless of general overlay toggles.
    - `En Overlay (In Overlay)`: Rendered whenever F3 debug overlay is active.
    - `Desactivado (OFF)`: Completely hidden from the F3 screen.
-4. Press `Done` or `Esc` to return to gameplay. Speedometer immediately re-evaluates the layout configuration without needing a game restart.
+4. Presiona `Hecho` o `Esc` para volver. Speedometer reevalúa de inmediato la configuración sin reiniciar el juego.
 
 ---
 
-## 🔍 Smart Consolidation Mechanism
+## 🔍 Mecanismo de consolidación inteligente
 
-When both `player_speed` and `speedometer` are enabled, displaying two separate lines creates visual clutter:
+Cuando tanto `player_speed` como `speedometer` están habilitados, mostrar dos líneas separadas genera saturación visual:
 ```text
--- Cluttered Unconsolidated Output --
+-- Salida sin consolidar desordenada --
 Speed: 0.215 blocks/tick
 Speed: 4.30 b/s (H: 4.30, V: 0.00)
 ```
 
-To solve this, `DebugEntryPlayerSpeedWrapper` intercepts the string line emitted by vanilla's `player_speed` entry and consolidates it:
+Para solucionar esto, `DebugEntryPlayerSpeedWrapper` intercepta la línea generada por `player_speed` y la consolida:
 ```text
--- Smart Consolidated Output --
+-- Salida consolidada inteligente --
 Speed: 0.215 blocks/tick, 4.30 b/s (H: 4.30, V: 0.00)
 ```
 

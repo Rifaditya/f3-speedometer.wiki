@@ -4,19 +4,19 @@ Esta página documenta a resolução segura de entidades ao alternar a perspecti
 
 ---
 
-## 📊 Entity Tracking Infobox
+## 📊 Ficha de rastreamento de entidades
 
-| Camera Context | Evaluated Target | Speed Source |
+| Contexto de câmera | Alvo avaliado | Fonte de velocidade |
 | :--- | :--- | :--- |
-| **Normal First/Third Person** | Player Entity (`client.player`) | `entity.getKnownSpeed()` |
-| **Spectator Mode (Free Fly)** | Spectator Camera Entity | `entity.getKnownSpeed()` |
-| **Spectator Mode (Mounted/Possessing Mob)** | Target Mob / Player | `entity.getKnownSpeed()` |
-| **Mounted on Boat / Horse / Minecart** | Vehicle Entity | `entity.getKnownSpeed()` |
-| **Null Entity Safety** | Fallback zero string | `Speed: 0.00 b/s (H: 0.00, V: 0.00)` |
+| **Visão comum 1ª/3ª pessoa** | Jogador (`client.player`) | `entity.getKnownSpeed()` |
+| **Espectador (voo livre)** | Câmera de espectador | `entity.getKnownSpeed()` |
+| **Espectador (possuindo criatura)** | Criatura / jogador alvo | `entity.getKnownSpeed()` |
+| **Montado em veículo** | Veículo | `entity.getKnownSpeed()` |
+| **Segurança contra nulos** | Texto reserva zero | `Speed: 0.00 b/s (H: 0.00, V: 0.00)` |
 
 ---
 
-## 🔄 Entity Resolution Logic
+## 🔄 Lógica de resolução de entidades
 
 ```java
 Entity entity = client.getCameraEntity();
@@ -30,9 +30,9 @@ if (entity == null) {
 }
 ```
 
-1. **`client.getCameraEntity()`**: Primary lookup that checks the current active rendering viewpoint.
-2. **`entity == null` Fallback**: If the camera entity returns null, the code falls back to `client.player`.
-3. **Null-Safety Guard**: If both camera entity and player are null, Speedometer safely outputs zero speed without causing crashes.
+1. **`client.getCameraEntity()`**: Consulta primária do ponto de vista de renderização ativo.
+2. **Recurso de escape `entity == null`**: Se a entidade da câmera for null, recorre a `client.player`.
+3. **Proteção contra nulos**: Se câmera e jogador forem nulos, exibe 0 com total segurança contra travamentos.
 
 ---
 

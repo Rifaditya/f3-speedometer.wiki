@@ -4,13 +4,13 @@ Ce document décrit comment les développeurs peuvent interagir avec le **Compte
 
 ---
 
-## 📊 API Summary Infobox
+## 📊 Fiche récapitulative de l'API
 
 | Property | Specification |
 | :--- | :--- |
 | **Public Constants Class** | `net.vanillaoutsider.speedometer.SpeedometerMod` |
 | **Speedometer Identifier** | `Identifier.withDefaultNamespace("speedometer")` |
-| **Vanilla Player Speed Identifier** | `Identifier.withDefaultNamespace("player_speed")` |
+| **ID vanilla de vitesse du joueur** | `Identifier.withDefaultNamespace("player_speed")` |
 | **Custom Entry Interface** | `net.minecraft.client.gui.components.debug.DebugScreenEntry` |
 
 ---

@@ -4,22 +4,22 @@
 
 ---
 
-## 📊 GameRule System Infobox
+## 📊 ゲームルールシステムインフォボックス
 
 | Property | Details |
 | :--- | :--- |
-| **Namespaced GameRules** | None (Intentionally Omitted by Design) |
-| **Server State Modification** | Zero (Pure Client-Side Mod) |
-| **Multiplayer Compatibility** | Vanilla Servers, Fabric, Forge, Paper, Spigot |
-| **Configuration Interface** | In-Game `F3 + F6` Debug Options Screen |
+| **名前空間付き GameRules** | なし (設計上意図的に省略) |
+| **サーバー状態の変更** | 変更なし (純粋なクライアントサイド Mod) |
+| **マルチプレイ互換性** | バニラサーバー、Fabric、Forge、Paper、Spigot |
+| **設定インターフェース** | ゲーム内 `F3 + F6` デバッグオプション画面 |
 
 ---
 
-## 💡 System Design & Client-Side Scope
+## 💡 システム設計とクライアント側の適用範囲
 
-* Speedometer **does not register namespaced GameRules** or modify server-side registries.
-* Operates on **any Minecraft server** without requiring server-side mod installation or OP permissions.
-* Configuration is handled client-side via `F3 + F6`.
+* Speedometer は**名前空間付き GameRules を登録せず**、サーバー側のレジストリも変更しません。
+* サーバー側の Mod 導入や OP 権限を一切必要とせず、**あらゆる Minecraft サーバー**で動作します。
+* 設定はすべてクライアント側で `F3 + F6` から行えます。
 
 ---
 

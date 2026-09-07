@@ -4,22 +4,22 @@ Esta página documenta as regras de jogo (GameRules) – opera 100% no cliente s
 
 ---
 
-## 📊 GameRule System Infobox
+## 📊 Infobox do sistema GameRule
 
 | Property | Details |
 | :--- | :--- |
-| **Namespaced GameRules** | None (Intentionally Omitted by Design) |
-| **Server State Modification** | Zero (Pure Client-Side Mod) |
-| **Multiplayer Compatibility** | Vanilla Servers, Fabric, Forge, Paper, Spigot |
-| **Configuration Interface** | In-Game `F3 + F6` Debug Options Screen |
+| **GameRules com namespace** | Nenhuma (intencionalmente omitida) |
+| **Modificação de estado do servidor** | Zero (mod puramente do lado do cliente) |
+| **Compatibilidade multijogador** | Servidores vanilla, Fabric, Forge, Paper, Spigot |
+| **Interface de configuração** | Tela de opções de depuração no jogo `F3 + F6` |
 
 ---
 
-## 💡 System Design & Client-Side Scope
+## 💡 Design do sistema e escopo do lado do cliente
 
-* Speedometer **does not register namespaced GameRules** or modify server-side registries.
-* Operates on **any Minecraft server** without requiring server-side mod installation or OP permissions.
-* Configuration is handled client-side via `F3 + F6`.
+* O Speedometer **não registra GameRules com namespace** nem modifica registros do servidor.
+* Opera em **qualquer servidor de Minecraft** sem exigir instalação no servidor ou permissões de OP.
+* A configuração é gerenciada no cliente via `F3 + F6`.
 
 ---
 

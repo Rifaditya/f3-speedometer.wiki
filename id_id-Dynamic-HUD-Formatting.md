@@ -4,30 +4,30 @@ Halaman ini mendokumentasikan format string dinamis untuk mencegah getaran kotak
 
 ---
 
-## 📊 Formatting Specification Infobox
+## 📊 Infobox Spesifikasi Pemformatan
 
 | Property | Details |
 | :--- | :--- |
-| **Locale System** | `Locale.ROOT` (Guarantees `.` decimal separator worldwide) |
-| **Format Specifier** | `%.2f` (Dynamic floating point conversion) |
-| **Legacy Rigid Pattern (Banned)** | `%6.2f` (Fixed 6-char width with space padding) |
-| **Current Pattern** | `String.format(Locale.ROOT, "Speed: %.2f b/s (H: %.2f, V: %.2f)", targetSpeed, targetHoriz, targetVert)` |
+| **Sistem Locale** | `Locale.ROOT` (Menjamin pemisah desimal `.` di seluruh dunia) |
+| **Penentu Format** | `%.2f` (Konversi floating point dinamis) |
+| **Pola Kaku Warisan (Dilarang)** | `%6.2f` (Lebar 6 karakter tetap dengan spasi) |
+| **Pola Saat Ini** | `String.format(Locale.ROOT, "Speed: %.2f b/s (H: %.2f, V: %.2f)", targetSpeed, targetHoriz, targetVert)` |
 
 ---
 
-## 🛠 Solving String Jitter & Padding Issues
+## 🛠 Mengatasi Masalah Jitter Teks & Padding Ruang
 
-### Legacy Fixed Width Bug (`%6.2f`)
+### Bug Lebar Tetap Warisan (`%6.2f`)
 ```text
-"Speed:   4.30 b/s (H:   4.30, V:   0.00)"  <-- Unnecessary space gaps
+"Speed:   4.30 b/s (H:   4.30, V:   0.00)"  <-- Jarak spasi yang tidak perlu
 ```
 
-### Modern Dynamic Specifier (`%.2f`)
+### Penentu Dinamis Modern (`%.2f`)
 ```text
 "Speed: 4.30 b/s (H: 4.30, V: 0.00)"
 "Speed: 70.00 b/s (H: 70.00, V: 0.00)"
 ```
-This ensures smooth text box resizing, zero horizontal jitter, and consistent decimal separation regardless of system language settings.
+Ini memastikan perubahan ukuran kotak teks yang mulus, nol jitter horizontal, dan pemisah desimal yang konsisten terlepas dari pengaturan bahasa sistem.
 
 ---
 

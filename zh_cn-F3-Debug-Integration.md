@@ -4,7 +4,7 @@
 
 ---
 
-## 📊 F3 Debug Integration Infobox
+## 📊 F3 调试整合信息框
 
 | Property | Value |
 | :--- | :--- |
@@ -17,7 +17,7 @@
 
 ---
 
-## 🏗 Architecture Diagram
+## 🏗 架构关系图解
 
 ```
 +----------------------------------------------------------------+
@@ -31,22 +31,22 @@
         +-----------------------+-----------------------+
         |                                               |
    register()                                      put()
-   Speedometer ID                                  Player Speed ID
+   Speedometer 标识符                              玩家速度标识符
         |                                               |
  DebugEntrySpeedometer                     DebugEntryPlayerSpeedWrapper
-   (Standalone Line)                         (Consolidated Line)
+   (独立行)                                   (合并行)
 ```
 
 ---
 
-## ⚙️ Registration Workflow
+## ⚙️ 注册生命周期流程
 
-1. **Static Class Loading Injection (`DebugScreenEntriesMixin`)**:
-   During tail initialization (`<clinit>`) of `DebugScreenEntries`, Speedometer invokes the private static `register` method to add `speedometer` to vanilla's entry registry (`ENTRIES_BY_ID`).
-2. **Default Status Initialization (`DebugScreenEntryListMixin`)**:
-   When `DebugScreenEntryList.rebuildCurrentList()` executes, Speedometer verifies if `speedometer` exists in `allStatuses`. If absent, it automatically registers `speedometer` with `DebugScreenEntryStatus.IN_OVERLAY`.
+1. **静态类加载注入 (`DebugScreenEntriesMixin`)**：
+   在 `DebugScreenEntries` 的类加载尾部 (`<clinit>`)，速度计调用私有静态 `register` 方法将 `speedometer` 注册进原版条目表 (`ENTRIES_BY_ID`)。
+2. **默认状态初始化 (`DebugScreenEntryListMixin`)**：
+   当 `DebugScreenEntryList.rebuildCurrentList()` 执行时，速度计会检查 `allStatuses` 中是否存在 `speedometer`。若不存在，则默认自动将其注册为 `DebugScreenEntryStatus.IN_OVERLAY` 状态。
 3. **Spy Wrapper Replacement**:
-   If vanilla natively registers `player_speed` (e.g. in Minecraft 26.3+), `DebugScreenEntriesMixin` replaces vanilla's `DebugScreenEntry` object in `ENTRIES_BY_ID` with our `DebugEntryPlayerSpeedWrapper`.
+   若原版原生注册了 `player_speed`（例如在 Minecraft 26.3+ 中），`DebugScreenEntriesMixin` 会将 `ENTRIES_BY_ID` 中的原版对象替换为我们的 `DebugEntryPlayerSpeedWrapper` 拦截包装器。
 
 ---
 

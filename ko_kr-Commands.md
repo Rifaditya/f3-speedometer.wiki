@@ -4,22 +4,22 @@
 
 ---
 
-## 📊 Command System Infobox
+## 📊 명령어 시스템 정보 상자
 
 | Property | Details |
 | :--- | :--- |
-| **Brigadier Commands** | None (Intentionally Omitted by Design) |
-| **Configuration Interface** | Keybinding (`F3 + F6` Debug Menu) |
-| **Permission Level Required** | None (Available to all players) |
-| **Server Command Dependencies** | Zero |
+| **Brigadier 명령어** | 없음 (설계상 의도적 제외) |
+| **설정 인터페이스** | 단축키 (`F3 + F6` 디버그 메뉴) |
+| **필요한 권한 레벨** | 없음 (모든 플레이어 사용 가능) |
+| **서버 명령어 의존성** | 없음 |
 
 ---
 
-## 💡 System Design & Keybinding Administration
+## 💡 시스템 설계 및 키 바인딩 관리
 
-* Speedometer does not implement chat commands (`/speedometer`).
-* All overlay toggles are handled via the native **`F3 + F6` Debug Options Screen**.
-* Eliminates chat command clutter and multiplayer permission conflicts.
+* Speedometer는 채팅 명령어(`/speedometer`)를 구현하지 않습니다.
+* 모든 오버레이 토글은 네이티브 **`F3 + F6` 디버그 옵션 화면**을 통해 처리됩니다.
+* 채팅 명령어 난립과 멀티플레이어 권한 충돌 문제를 완벽히 배제합니다.
 
 ---
 

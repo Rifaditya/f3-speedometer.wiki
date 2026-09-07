@@ -6,28 +6,28 @@ Cette page documente la configuration du **Compteur de vitesse** via les options
 
 ## 📊 Configuration Infobox
 
-| Configuration System | Method |
+| Système de configuration | Méthode |
 | :--- | :--- |
-| **Config Framework** | Native Vanilla F3 Options Screen (`DebugScreenEntryList`) |
+| **Cadre de configuration** | Écran d'options F3 natif vanilla (`DebugScreenEntryList`) |
 | **Access Keybinding** | **`F3 + F6`** |
 | **ConfigFile Location** | Native `options.txt` |
-| **External Dependencies** | **None** (No ModMenu, Cloth Config, or YACL required) |
+| **Dépendances externes** | **Aucune** (ni ModMenu, Cloth Config ou YACL requis) |
 
 ---
 
-## ⚙️ How to Access & Adjust Options
+## ⚙️ Comment accéder aux options et les régler
 
 ```text
-Press F3 + F6 in-game -> Navigate to F3 Options -> Locate "speedometer" -> Toggle Status
+Appuyez sur F3 + F6 en jeu -> Options F3 -> Trouvez "speedometer" -> Changez le statut
 ```
 
-1. Press **`F3 + F6`** on your keyboard to open the vanilla **F3 Debug Options Screen**.
-2. Scroll to locate `speedometer`.
-3. Click to cycle display modes:
+1. Appuyez sur **`F3 + F6`** sur votre clavier pour ouvrir l'écran d'options de débogage F3 vanilla.
+2. Faites défiler pour localiser `speedometer`.
+3. Cliquez pour alterner les modes d'affichage :
    - **`Dans l'overlay (In Overlay)`**: Rendered whenever F3 debug overlay is active.
    - **`Toujours (Always)`**: Continuously rendered on screen regardless of general F3 state.
    - **`Désactivé (OFF)`**: Completely hidden.
-4. Click **`Done`** to save.
+4. Cliquez sur **`Terminé`** pour enregistrer.
 
 ---
 

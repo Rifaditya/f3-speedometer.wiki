@@ -4,13 +4,13 @@
 
 ---
 
-## 📊 API Summary Infobox
+## 📊 API 概要情報ボックス
 
 | Property | Specification |
 | :--- | :--- |
 | **Public Constants Class** | `net.vanillaoutsider.speedometer.SpeedometerMod` |
 | **Speedometer Identifier** | `Identifier.withDefaultNamespace("speedometer")` |
-| **Vanilla Player Speed Identifier** | `Identifier.withDefaultNamespace("player_speed")` |
+| **バニラプレイヤー速度識別子** | `Identifier.withDefaultNamespace("player_speed")` |
 | **Custom Entry Interface** | `net.minecraft.client.gui.components.debug.DebugScreenEntry` |
 
 ---

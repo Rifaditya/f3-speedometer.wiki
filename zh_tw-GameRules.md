@@ -4,22 +4,22 @@
 
 ---
 
-## 📊 GameRule System Infobox
+## 📊 遊戲規則系統資訊框
 
 | Property | Details |
 | :--- | :--- |
-| **Namespaced GameRules** | None (Intentionally Omitted by Design) |
-| **Server State Modification** | Zero (Pure Client-Side Mod) |
-| **Multiplayer Compatibility** | Vanilla Servers, Fabric, Forge, Paper, Spigot |
-| **Configuration Interface** | In-Game `F3 + F6` Debug Options Screen |
+| **命名空間 GameRules** | 無 (架構設計有意省略) |
+| **伺服端狀態變動** | 零變動 (純客戶端模組) |
+| **多人連線相容性** | 原版伺服器、Fabric、Forge、Paper、Spigot 等通用 |
+| **設定操作介面** | 遊戲內 `F3 + F6` 調試選項介面 |
 
 ---
 
-## 💡 System Design & Client-Side Scope
+## 💡 系統設計與純客戶端定位
 
-* Speedometer **does not register namespaced GameRules** or modify server-side registries.
-* Operates on **any Minecraft server** without requiring server-side mod installation or OP permissions.
-* Configuration is handled client-side via `F3 + F6`.
+* 速度計**不註冊任何命名空間 GameRules**，亦不改動伺服端註冊表。
+* 可在**任何 Minecraft 伺服器**上順暢使用，無需在伺服端安裝模組或申請 OP 權限。
+* 所有設定均在客戶端透過 `F3 + F6` 便捷完成。
 
 ---
 

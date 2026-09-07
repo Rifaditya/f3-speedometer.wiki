@@ -4,13 +4,13 @@ Este documento describe cómo los desarrolladores pueden interactuar con **Veloc
 
 ---
 
-## 📊 API Summary Infobox
+## 📊 Cuadro informativo de la API
 
 | Property | Specification |
 | :--- | :--- |
 | **Public Constants Class** | `net.vanillaoutsider.speedometer.SpeedometerMod` |
 | **Speedometer Identifier** | `Identifier.withDefaultNamespace("speedometer")` |
-| **Vanilla Player Speed Identifier** | `Identifier.withDefaultNamespace("player_speed")` |
+| **Identificador de velocidad vanilla** | `Identifier.withDefaultNamespace("player_speed")` |
 | **Custom Entry Interface** | `net.minecraft.client.gui.components.debug.DebugScreenEntry` |
 
 ---

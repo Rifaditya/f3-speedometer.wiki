@@ -4,22 +4,22 @@ Esta página documenta las reglas de juego (GameRules) para **Velocímetro** (fu
 
 ---
 
-## 📊 GameRule System Infobox
+## 📊 Cuadro del sistema GameRule
 
 | Property | Details |
 | :--- | :--- |
-| **Namespaced GameRules** | None (Intentionally Omitted by Design) |
-| **Server State Modification** | Zero (Pure Client-Side Mod) |
-| **Multiplayer Compatibility** | Vanilla Servers, Fabric, Forge, Paper, Spigot |
-| **Configuration Interface** | In-Game `F3 + F6` Debug Options Screen |
+| **GameRules con espacio de nombres** | Ninguna (omitido intencionalmente) |
+| **Modificación de estado del servidor** | Cero (mod puramente del lado del cliente) |
+| **Compatibilidad multijugador** | Servidores vainilla, Fabric, Forge, Paper, Spigot |
+| **Interfaz de configuración** | Pantalla de opciones de depuración `F3 + F6` en el juego |
 
 ---
 
-## 💡 System Design & Client-Side Scope
+## 💡 Diseño del sistema y alcance del lado del cliente
 
-* Speedometer **does not register namespaced GameRules** or modify server-side registries.
-* Operates on **any Minecraft server** without requiring server-side mod installation or OP permissions.
-* Configuration is handled client-side via `F3 + F6`.
+* Speedometer **no registra GameRules con espacio de nombres** ni modifica registros del servidor.
+* Funciona en **cualquier servidor de Minecraft** sin requerir instalación del mod en el servidor ni permisos de OP.
+* La configuración se maneja en el cliente mediante `F3 + F6`.
 
 ---
 

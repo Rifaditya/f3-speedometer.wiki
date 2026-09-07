@@ -4,22 +4,22 @@ Este documento presenta datos de perfilado de rendimiento, asignación de memori
 
 ---
 
-## 📊 Performance Benchmark Infobox
+## 📊 Cuadro de rendimiento
 
-| Metric | Measured Value | Impact Assessment |
+| Métrica | Valor medido | Evaluación de impacto |
 | :--- | :--- | :--- |
-| **Execution Time per Frame** | $< 0.001\text{ ms}$ ($< 1\text{ }\mu\text{s}$) | Negligible / Zero Impact |
-| **Memory Allocation per Tick** | 1 transient String ($< 64\text{ bytes}$) | Handled by JVM Eden Space |
-| **FPS Impact** | $0.00\text{ FPS}$ drop | Immeasurable |
-| **Garbage Collector Overhead** | Zero measurable GC pause impact | Negligible |
+| **Tiempo de ejecución por cuadro** | $< 0.001\text{ ms}$ ($< 1\text{ }\mu\text{s}$) | Despreciable / Cero impacto |
+| **Asignación de memoria por tick** | 1 String temporal ($< 64\text{ bytes}$) | Gestionado por Eden Space de JVM |
+| **Impacto en FPS** | Caída de $0.00\text{ FPS}$ | Inapreciable |
+| **Sobrecarga del Garbage Collector** | Cero pausas de GC medibles | Despreciable |
 
 ---
 
-## 🔬 Rendering Pipeline Optimization
+## 🔬 Optimización del flujo de renderizado
 
-1. **Direct Vector Lookup**: Direct field accessor `entity.getKnownSpeed()`.
-2. **Early Return**: Yields immediately when disabled (`OFF`).
-3. **Optimized Math Operations**: Fast scalar multiplication ($20.0$) and single square root ($\sqrt{v_x^2 + v_z^2}$).
+1. **Búsqueda directa de vector**: Acceso directo al campo `entity.getKnownSpeed()`.
+2. **Retorno temprano**: Retorna inmediatamente si está desactivado (`OFF`).
+3. **Matemáticas optimizadas**: Multiplicación escalar rápida ($20.0$) y raíz cuadrada única ($\sqrt{v_x^2 + v_z^2}$).
 
 ---
 

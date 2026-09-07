@@ -4,30 +4,30 @@ Esta página documenta a resolução de leituras fantasmas (`1.57 m/s`) ao ficar
 
 ---
 
-## 📊 Ground Rest Fix Infobox
+## 📊 Infobox de correção de repouso no solo
 
-| Aspect | Legacy Implementation (v1.0.0) | Modern Implementation (v1.1.0+) |
+| Aspecto | Implementação legada (v1.0.0) | Implementação moderna (v1.1.0+) |
 | :--- | :--- | :--- |
-| **Physics Method** | Custom position delta ($\Delta p = p_t - p_{t-1}$) | Vanilla `Entity.getKnownSpeed()` API |
-| **Resting Speed Issue** | Showed $1.57\text{ m/s}$ due to gravity resets | Shows $0.00\text{ b/s}$ cleanly when stationary |
-| **Ground Detection** | Ad-hoc block collision checks | Native Minecraft velocity vector management |
-| **Accuracy** | Prone to tick rounding errors | 100% precision aligned with vanilla physics |
+| **Método físico** | Delta de posição personalizada ($\Delta p = p_t - p_{t-1}$) | API nativa `Entity.getKnownSpeed()` |
+| **Problema de repouso** | Mostrava $1.57\text{ m/s}$ por reinicializações de gravidade | Mostra $0.00\text{ b/s}$ com clareza |
+| **Detecção de solo** | Verificações pontuais de colisão de blocos | Gerenciamento nativo de vetores de velocidade do Minecraft |
+| **Precisão** | Propenso a erros de arredondamento | 100% de precisão alinhada com a física vanilla |
 
 ---
 
-## 🛠 Problem & Solution Analysis
+## 🛠 Análise do problema e solução
 
-### The Legacy Resting Artifact
-In early releases (v1.0.0), calculating velocity by subtracting coordinates between consecutive frames caused a bug: when standing on solid ground, Minecraft continuously resets downward velocity ($v_y \approx -0.0784$). This was recorded as movement ($1.57\text{ m/s}$).
+### O artefato de repouso legado
+Nas primeiras versões (v1.0.0), subtrair coordenadas entre quadros causava um bug: no chão, o Minecraft redefine continuamente a velocidade descendente ($v_y \approx -0.0784$), sendo registrado como movimento ($1.57\text{ m/s}$).
 
-### The Fix: Native `getKnownSpeed()` Integration
-Starting in v1.1.0, Speedometer eliminated custom position delta calculations in favor of Minecraft's native `Entity.getKnownSpeed()` API:
+### A solução: integração nativa com `getKnownSpeed()`
+A partir da v1.1.0, o Speedometer eliminou o cálculo de delta de posição personalizado em favor da API nativa `Entity.getKnownSpeed()` do Minecraft:
 
 ```java
 Vec3 knownSpeed = entity.getKnownSpeed();
 ```
 
-Stationary players cleanly report $(0.00, 0.00, 0.00)$, yielding $0.00\text{ b/s}$.
+Jogadores parados reportam perfeitamente $(0.00, 0.00, 0.00)$, resultando em $0.00\text{ b/s}$.
 
 ---
 

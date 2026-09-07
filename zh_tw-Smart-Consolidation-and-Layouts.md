@@ -4,9 +4,9 @@
 
 ---
 
-## 📊 Layout Matrix Infobox
+## 📊 佈局模式矩陣資訊框
 
-| `player_speed` Status | `speedometer` Status | Rendered F3 Line Output | Mode Name |
+| `player_speed` 狀態 | `speedometer` 狀態 | F3 渲染輸出內容 | 模式名稱 |
 | :--- | :--- | :--- | :--- |
 | **Enabled** (`在覆蓋層中 (In Overlay)`) | **Enabled** (`在覆蓋層中 (In Overlay)`) | `Speed: 0.215 blocks/tick, 4.30 b/s (H: 4.30, V: 0.00)` | **智慧合併模式** |
 | **OFF** (`關閉 (OFF)`) | **Enabled** (`在覆蓋層中 (In Overlay)`) | `Speed: 4.30 b/s (H: 4.30, V: 0.00)` | **獨立速度計模式** |
@@ -15,30 +15,30 @@
 
 ---
 
-## ⚙️ How to Toggle Options (`F3 + F6`)
+## ⚙️ 如何切換選項 (`F3 + F6`)
 
-1. Press **`F3 + F6`** while in game to open the vanilla **F3 Debug Options Screen**.
-2. Scroll to locate `speedometer` and `player_speed`.
-3. Click to cycle the display status for each entry:
+1. 在遊戲內按下 **`F3 + F6`** 開啟原版 **F3 除錯選項螢幕**。
+2. 捲動找到 `speedometer` 與 `player_speed`。
+3. 點選循環切換每個項目的顯示狀態：
    - `始終顯示 (Always)`: Always rendered regardless of general overlay toggles.
    - `在覆蓋層中 (In Overlay)`: Rendered whenever F3 debug overlay is active.
    - `關閉 (OFF)`: Completely hidden from the F3 screen.
-4. Press `Done` or `Esc` to return to gameplay. Speedometer immediately re-evaluates the layout configuration without needing a game restart.
+4. 按下「完成」或 `Esc` 返回遊戲。速度計立即重新評估佈局配置，無需重啟遊戲客戶端。
 
 ---
 
-## 🔍 Smart Consolidation Mechanism
+## 🔍 智慧單行合併機制
 
-When both `player_speed` and `speedometer` are enabled, displaying two separate lines creates visual clutter:
+當同時開啟 `player_speed` 和 `speedometer` 時，各自佔用單獨一行會顯得視覺雜亂：
 ```text
--- Cluttered Unconsolidated Output --
+-- 雜亂未合併輸出 --
 Speed: 0.215 blocks/tick
 Speed: 4.30 b/s (H: 4.30, V: 0.00)
 ```
 
-To solve this, `DebugEntryPlayerSpeedWrapper` intercepts the string line emitted by vanilla's `player_speed` entry and consolidates it:
+為解決此問題，`DebugEntryPlayerSpeedWrapper` 攔截原版 `player_speed` 條目發出的字串行並進行無縫合併：
 ```text
--- Smart Consolidated Output --
+-- 智慧合併輸出 --
 Speed: 0.215 blocks/tick, 4.30 b/s (H: 4.30, V: 0.00)
 ```
 

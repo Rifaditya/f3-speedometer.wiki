@@ -4,13 +4,13 @@ Este documento descreve como desenvolvedores podem interagir com o **Velocímetr
 
 ---
 
-## 📊 API Summary Infobox
+## 📊 Ficha informativa da API
 
 | Property | Specification |
 | :--- | :--- |
 | **Public Constants Class** | `net.vanillaoutsider.speedometer.SpeedometerMod` |
 | **Speedometer Identifier** | `Identifier.withDefaultNamespace("speedometer")` |
-| **Vanilla Player Speed Identifier** | `Identifier.withDefaultNamespace("player_speed")` |
+| **Identificador de velocidade vanilla** | `Identifier.withDefaultNamespace("player_speed")` |
 | **Custom Entry Interface** | `net.minecraft.client.gui.components.debug.DebugScreenEntry` |
 
 ---

@@ -4,9 +4,9 @@
 
 ---
 
-## 📊 Layout Matrix Infobox
+## 📊 Инфобокс матрицы компоновки
 
-| `player_speed` Status | `speedometer` Status | Rendered F3 Line Output | Mode Name |
+| Статус `player_speed` | Статус `speedometer` | Вывод строки F3 | Название режима |
 | :--- | :--- | :--- | :--- |
 | **Enabled** (`В оверлее (In Overlay)`) | **Enabled** (`В оверлее (In Overlay)`) | `Speed: 0.215 blocks/tick, 4.30 b/s (H: 4.30, V: 0.00)` | **Режим умного объединения** |
 | **OFF** (`Выкл (OFF)`) | **Enabled** (`В оверлее (In Overlay)`) | `Speed: 4.30 b/s (H: 4.30, V: 0.00)` | **Автономный режим спидометра** |
@@ -15,30 +15,30 @@
 
 ---
 
-## ⚙️ How to Toggle Options (`F3 + F6`)
+## ⚙️ Переключение параметров (`F3 + F6`)
 
-1. Press **`F3 + F6`** while in game to open the vanilla **F3 Debug Options Screen**.
-2. Scroll to locate `speedometer` and `player_speed`.
-3. Click to cycle the display status for each entry:
+1. Нажмите **`F3 + F6`** во время игры, чтобы открыть меню настроек экрана отладки F3.
+2. Прокрутите список и найдите пункты `speedometer` и `player_speed`.
+3. Нажмите для переключения статуса отображения элементов:
    - `Всегда (Always)`: Always rendered regardless of general overlay toggles.
    - `В оверлее (In Overlay)`: Rendered whenever F3 debug overlay is active.
    - `Выкл (OFF)`: Completely hidden from the F3 screen.
-4. Press `Done` or `Esc` to return to gameplay. Speedometer immediately re-evaluates the layout configuration without needing a game restart.
+4. Нажмите `Готово` или `Esc` для возврата в игру. Speedometer сразу обновит конфигурацию без перезапуска.
 
 ---
 
-## 🔍 Smart Consolidation Mechanism
+## 🔍 Механизм умного объединения
 
-When both `player_speed` and `speedometer` are enabled, displaying two separate lines creates visual clutter:
+Если включены и `player_speed`, и `speedometer`, отображение двух отдельных строк создает визуальный беспорядок:
 ```text
--- Cluttered Unconsolidated Output --
+-- Необъединенный вывод --
 Speed: 0.215 blocks/tick
 Speed: 4.30 b/s (H: 4.30, V: 0.00)
 ```
 
-To solve this, `DebugEntryPlayerSpeedWrapper` intercepts the string line emitted by vanilla's `player_speed` entry and consolidates it:
+Для решения этой проблемы `DebugEntryPlayerSpeedWrapper` перехватывает строку ванильного `player_speed` и объединяет её:
 ```text
--- Smart Consolidated Output --
+-- Умный объединенный вывод --
 Speed: 0.215 blocks/tick, 4.30 b/s (H: 4.30, V: 0.00)
 ```
 

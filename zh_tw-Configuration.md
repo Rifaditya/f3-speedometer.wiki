@@ -6,28 +6,28 @@
 
 ## 📊 Configuration Infobox
 
-| Configuration System | Method |
+| 設定系統 | 互動途徑 |
 | :--- | :--- |
-| **Config Framework** | Native Vanilla F3 Options Screen (`DebugScreenEntryList`) |
+| **設定架構** | 原版原生 F3 調試選項介面 (`DebugScreenEntryList`) |
 | **Access Keybinding** | **`F3 + F6`** |
 | **ConfigFile Location** | Native `options.txt` |
-| **External Dependencies** | **None** (No ModMenu, Cloth Config, or YACL required) |
+| **外部依賴** | **無** (無需 ModMenu、Cloth Config 或 YACL) |
 
 ---
 
-## ⚙️ How to Access & Adjust Options
+## ⚙️ 如何存取與調整選項
 
 ```text
-Press F3 + F6 in-game -> Navigate to F3 Options -> Locate "speedometer" -> Toggle Status
+遊戲內按 F3 + F6 -> 進入 F3 選項 -> 找到 "speedometer" -> 切換顯示狀態
 ```
 
-1. Press **`F3 + F6`** on your keyboard to open the vanilla **F3 Debug Options Screen**.
-2. Scroll to locate `speedometer`.
-3. Click to cycle display modes:
+1. 按下鍵盤上的 **`F3 + F6`** 開啟原版 **F3 除錯選項螢幕**。
+2. 捲動找到 `speedometer`。
+3. 點選循環切換顯示模式：
    - **`在覆蓋層中 (In Overlay)`**: Rendered whenever F3 debug overlay is active.
    - **`始終顯示 (Always)`**: Continuously rendered on screen regardless of general F3 state.
    - **`關閉 (OFF)`**: Completely hidden.
-4. Click **`Done`** to save.
+4. 點選 **`Done`**（完成）儲存設定。
 
 ---
 

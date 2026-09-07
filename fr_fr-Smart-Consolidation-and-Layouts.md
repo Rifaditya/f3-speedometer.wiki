@@ -4,9 +4,9 @@ Cette page explique comment le **Compteur de vitesse** gère la consolidation in
 
 ---
 
-## 📊 Layout Matrix Infobox
+## 📊 Infobox de la matrice de disposition
 
-| `player_speed` Status | `speedometer` Status | Rendered F3 Line Output | Mode Name |
+| Statut `player_speed` | Statut `speedometer` | Ligne affichée dans F3 | Nom du mode |
 | :--- | :--- | :--- | :--- |
 | **Enabled** (`Dans l'overlay (In Overlay)`) | **Enabled** (`Dans l'overlay (In Overlay)`) | `Speed: 0.215 blocks/tick, 4.30 b/s (H: 4.30, V: 0.00)` | **Mode de consolidation intelligente** |
 | **OFF** (`Désactivé (OFF)`) | **Enabled** (`Dans l'overlay (In Overlay)`) | `Speed: 4.30 b/s (H: 4.30, V: 0.00)` | **Mode Compteur de vitesse autonome** |
@@ -15,30 +15,30 @@ Cette page explique comment le **Compteur de vitesse** gère la consolidation in
 
 ---
 
-## ⚙️ How to Toggle Options (`F3 + F6`)
+## ⚙️ Comment basculer les options (`F3 + F6`)
 
-1. Press **`F3 + F6`** while in game to open the vanilla **F3 Debug Options Screen**.
-2. Scroll to locate `speedometer` and `player_speed`.
-3. Click to cycle the display status for each entry:
+1. Appuyez sur **`F3 + F6`** en jeu pour ouvrir l'écran d'options de débogage F3 vanilla.
+2. Faites défiler pour localiser `speedometer` et `player_speed`.
+3. Cliquez pour alterner le statut d'affichage de chaque entrée :
    - `Toujours (Always)`: Always rendered regardless of general overlay toggles.
    - `Dans l'overlay (In Overlay)`: Rendered whenever F3 debug overlay is active.
    - `Désactivé (OFF)`: Completely hidden from the F3 screen.
-4. Press `Done` or `Esc` to return to gameplay. Speedometer immediately re-evaluates the layout configuration without needing a game restart.
+4. Appuyez sur `Terminé` ou `Échap`. Speedometer réévalue immédiatement la disposition sans redémarrer le jeu.
 
 ---
 
-## 🔍 Smart Consolidation Mechanism
+## 🔍 Mécanisme de consolidation intelligente
 
-When both `player_speed` and `speedometer` are enabled, displaying two separate lines creates visual clutter:
+Lorsque `player_speed` et `speedometer` sont tous deux activés, l'affichage de deux lignes distinctes encombre l'écran :
 ```text
--- Cluttered Unconsolidated Output --
+-- Sortie séparée encombrée --
 Speed: 0.215 blocks/tick
 Speed: 4.30 b/s (H: 4.30, V: 0.00)
 ```
 
-To solve this, `DebugEntryPlayerSpeedWrapper` intercepts the string line emitted by vanilla's `player_speed` entry and consolidates it:
+Pour y remédier, `DebugEntryPlayerSpeedWrapper` intercepte la ligne de `player_speed` et la consolide :
 ```text
--- Smart Consolidated Output --
+-- Sortie fusionnée intelligente --
 Speed: 0.215 blocks/tick, 4.30 b/s (H: 4.30, V: 0.00)
 ```
 

@@ -4,7 +4,7 @@ La version principale du **Compteur de vitesse** cible **Minecraft 26.2**, compi
 
 ---
 
-## 📋 Version Metadata Infobox
+## 📋 Infobox des métadonnées de version
 
 | Parameter | Specification |
 | :--- | :--- |
@@ -18,20 +18,20 @@ La version principale du **Compteur de vitesse** cible **Minecraft 26.2**, compi
 
 ---
 
-## ⚡ Core Features in Minecraft 26.2
+## ⚡ Fonctionnalités clés dans Minecraft 26.2
 
-1. **Native F3 Debug Screen Registration**: Registered as `speedometer` in `DebugScreenEntries`.
-2. **Dynamic Keybinding Administration (`F3 + F6`)**: Toggle between `Always`, `In Overlay`, and `OFF`.
-3. **Smart Line Consolidation**: Automatically unifies with vanilla `player_speed`.
+1. **Enregistrement natif à l'écran F3** : Enregistré sous l'ID `speedometer` dans `DebugScreenEntries`.
+2. **Gestion des raccourcis clavier (`F3 + F6`)** : Basculez entre `Always`, `In Overlay` et `OFF`.
+3. **Fusion intelligente** : Fusion automatique sur la ligne de `player_speed` vanilla.
 
 ---
 
-## ⚙️ Installation Instructions
+## ⚙️ Instructions d'installation
 
-1. Ensure **Fabric Loader** (`0.15.0+`) is installed for Minecraft 26.2.
+1. Assurez-vous que **Fabric Loader** (`0.15.0+`) est installé pour Minecraft 26.2.
 2. Download `speedometer-1.2.12+26.2.jar`.
-3. Place the `.jar` file into your `.minecraft/mods/` directory.
-4. Launch the game and press **`F3`** (or **`F3 + F6`**).
+3. Placez le fichier `.jar` dans votre répertoire `.minecraft/mods/`.
+4. Lancez le jeu et appuyez sur **`F3`** (ou **`F3 + F6`**).
 
 ---
 

@@ -4,7 +4,7 @@
 
 ---
 
-## 📊 F3 Debug Integration Infobox
+## 📊 Инфобокс интеграции с экраном F3
 
 | Property | Value |
 | :--- | :--- |
@@ -17,7 +17,7 @@
 
 ---
 
-## 🏗 Architecture Diagram
+## 🏗 Архитектурная схема
 
 ```
 +----------------------------------------------------------------+
@@ -31,22 +31,22 @@
         +-----------------------+-----------------------+
         |                                               |
    register()                                      put()
-   Speedometer ID                                  Player Speed ID
+   ID Speedometer                                  ID скорости игрока
         |                                               |
  DebugEntrySpeedometer                     DebugEntryPlayerSpeedWrapper
-   (Standalone Line)                         (Consolidated Line)
+   (Отдельная строка)                        (Объединенная строка)
 ```
 
 ---
 
-## ⚙️ Registration Workflow
+## ⚙️ Процесс регистрации
 
-1. **Static Class Loading Injection (`DebugScreenEntriesMixin`)**:
-   During tail initialization (`<clinit>`) of `DebugScreenEntries`, Speedometer invokes the private static `register` method to add `speedometer` to vanilla's entry registry (`ENTRIES_BY_ID`).
-2. **Default Status Initialization (`DebugScreenEntryListMixin`)**:
-   When `DebugScreenEntryList.rebuildCurrentList()` executes, Speedometer verifies if `speedometer` exists in `allStatuses`. If absent, it automatically registers `speedometer` with `DebugScreenEntryStatus.IN_OVERLAY`.
+1. **Инъекция при статической загрузке класса (`DebugScreenEntriesMixin`)**:
+   Во время инициализации (`<clinit>`) `DebugScreenEntries`, Speedometer вызывает приватный метод `register`, добавляя `speedometer` в ванильный реестр (`ENTRIES_BY_ID`).
+2. **Инициализация состояния по умолчанию (`DebugScreenEntryListMixin`)**:
+   Когда вызывается `DebugScreenEntryList.rebuildCurrentList()`, Speedometer проверяет наличие `speedometer` в `allStatuses`. При отсутствии он автоматически регистрирует его как `IN_OVERLAY`.
 3. **Spy Wrapper Replacement**:
-   If vanilla natively registers `player_speed` (e.g. in Minecraft 26.3+), `DebugScreenEntriesMixin` replaces vanilla's `DebugScreenEntry` object in `ENTRIES_BY_ID` with our `DebugEntryPlayerSpeedWrapper`.
+   Если ваниль нативно регистрирует `player_speed` (например, в Minecraft 26.3+), `DebugScreenEntriesMixin` заменяет ванильный объект на наш `DebugEntryPlayerSpeedWrapper`.
 
 ---
 

@@ -4,11 +4,11 @@
 
 ---
 
-## 📊 数学 / Math Infobox
+## 📊 数学向量公式信息框
 
-| Property | Formula / Value |
+| 物理属性 | 计算公式 / 取值 |
 | :--- | :--- |
-| **Vanilla Tick Rate** | $20.0\text{ ticks} = 1.0\text{ second}$ |
+| **原版刻率** | $20.0\text{ ticks} = 1.0\text{ 秒}$ |
 | **Native Speed Source** | `entity.getKnownSpeed()` ($\text{Vec3}$) |
 | **Total 3D Speed ($S$)** | $S = \sqrt{v_x^2 + v_y^2 + v_z^2} \times 20.0$ |
 | **Horizontal Speed ($H$)** | $H = \sqrt{v_x^2 + v_z^2} \times 20.0$ |
@@ -18,24 +18,24 @@
 
 ---
 
-## 🧮 Mathematical Formulas
+## 🧮 向量数学换算公式
 
-Minecraft calculates entity movement internally per tick. Let $\vec{v} = (v_x, v_y, v_z)$ represent the velocity vector returned by `entity.getKnownSpeed()` in units of $\text{blocks/tick}$.
+Minecraft 内部按每个 Tick 计算实体移动。设 $\vec{v} = (v_x, v_y, v_z)$ 为 `entity.getKnownSpeed()` 返回的速度向量，单位为 $\text{blocks/tick}$。
 
-### 1. Total 3D Velocity Conversion
+### 1. 三维全速标量换算
 $$S_{\text{bps}} = \|\vec{v}\| \times 20.0 = \sqrt{v_x^2 + v_y^2 + v_z^2} \times 20.0$$
 
-### 2. Horizontal Velocity ($H$)
+### 2. 水平速度分量 ($H$)
 $$H_{\text{bps}} = \sqrt{v_x^2 + v_z^2} \times 20.0$$
 
-### 3. Vertical Velocity ($V$)
+### 3. 垂直速度分量 ($V$)
 $$V_{\text{bps}} = |v_y| \times 20.0$$
 
 ---
 
-## 🔄 Tick-to-Second Conversion Matrix
+## 🔄 Tick 与秒换算矩阵对照
 
-| Movement Action | Raw Velocity ($\text{blocks/tick}$) | Horizontal ($H$) | Vertical ($V$) | Speedometer Output (b/s) |
+| 运动动作 | 原始速度 ($\text{blocks/tick}$) | 水平分量 ($H$) | 垂直分量 ($V$) | 速度计输出 (b/s) |
 | :--- | :--- | :--- | :--- | :--- |
 | **行走** | $0.215\text{ b/t}$ | $4.30\text{ b/s}$ | $0.00\text{ b/s}$ | `Speed: 4.30 b/s (H: 4.30, V: 0.00)` |
 | **疾跑** | $0.280\text{ b/t}$ | $5.60\text{ b/s}$ | $0.00\text{ b/s}$ | `Speed: 5.60 b/s (H: 5.60, V: 0.00)` |

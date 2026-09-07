@@ -4,7 +4,7 @@
 
 ---
 
-## 📊 F3 Debug Integration Infobox
+## 📊 F3 디버그 통합 정보 상자
 
 | Property | Value |
 | :--- | :--- |
@@ -17,7 +17,7 @@
 
 ---
 
-## 🏗 Architecture Diagram
+## 🏗 아키텍처 다이어그램
 
 ```
 +----------------------------------------------------------------+
@@ -31,22 +31,22 @@
         +-----------------------+-----------------------+
         |                                               |
    register()                                      put()
-   Speedometer ID                                  Player Speed ID
+   Speedometer 식별자                              플레이어 속도 식별자
         |                                               |
  DebugEntrySpeedometer                     DebugEntryPlayerSpeedWrapper
-   (Standalone Line)                         (Consolidated Line)
+   (단독 줄)                                    (통합 줄)
 ```
 
 ---
 
-## ⚙️ Registration Workflow
+## ⚙️ 등록 워크플로
 
-1. **Static Class Loading Injection (`DebugScreenEntriesMixin`)**:
-   During tail initialization (`<clinit>`) of `DebugScreenEntries`, Speedometer invokes the private static `register` method to add `speedometer` to vanilla's entry registry (`ENTRIES_BY_ID`).
-2. **Default Status Initialization (`DebugScreenEntryListMixin`)**:
-   When `DebugScreenEntryList.rebuildCurrentList()` executes, Speedometer verifies if `speedometer` exists in `allStatuses`. If absent, it automatically registers `speedometer` with `DebugScreenEntryStatus.IN_OVERLAY`.
+1. **정적 클래스 로딩 주입 (`DebugScreenEntriesMixin`)**:
+   `DebugScreenEntries`의 정적 초기화 끝부분(`<clinit>`)에서 Speedometer는 비공개 `register` 메서드를 호출하여 `speedometer`를 바닐라 등록부(`ENTRIES_BY_ID`)에 추가합니다.
+2. **기본 상태 초기화 (`DebugScreenEntryListMixin`)**:
+   `DebugScreenEntryList.rebuildCurrentList()`가 실행될 때 Speedometer는 `allStatuses`에 `speedometer`가 있는지 확인하고, 없으면 자동으로 `IN_OVERLAY`로 등록합니다.
 3. **Spy Wrapper Replacement**:
-   If vanilla natively registers `player_speed` (e.g. in Minecraft 26.3+), `DebugScreenEntriesMixin` replaces vanilla's `DebugScreenEntry` object in `ENTRIES_BY_ID` with our `DebugEntryPlayerSpeedWrapper`.
+   바닐라가 네이티브로 `player_speed`를 등록하는 경우(예: Minecraft 26.3+), `DebugScreenEntriesMixin`은 바닐라 객체를 `DebugEntryPlayerSpeedWrapper`로 교체합니다.
 
 ---
 

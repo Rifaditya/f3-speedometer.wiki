@@ -4,7 +4,7 @@ Halaman ini mendokumentasikan bagaimana **Spidometer** berintegrasi ke dalam pip
 
 ---
 
-## 📊 F3 Debug Integration Infobox
+## 📊 Kotak Info Integrasi Debug F3
 
 | Property | Value |
 | :--- | :--- |
@@ -17,7 +17,7 @@ Halaman ini mendokumentasikan bagaimana **Spidometer** berintegrasi ke dalam pip
 
 ---
 
-## 🏗 Architecture Diagram
+## 🏗 Diagram Arsitektur
 
 ```
 +----------------------------------------------------------------+
@@ -31,22 +31,22 @@ Halaman ini mendokumentasikan bagaimana **Spidometer** berintegrasi ke dalam pip
         +-----------------------+-----------------------+
         |                                               |
    register()                                      put()
-   Speedometer ID                                  Player Speed ID
+   ID Speedometer                                  ID Kecepatan Pemain
         |                                               |
  DebugEntrySpeedometer                     DebugEntryPlayerSpeedWrapper
-   (Standalone Line)                         (Consolidated Line)
+   (Baris Terpisah)                          (Baris Tergabung)
 ```
 
 ---
 
-## ⚙️ Registration Workflow
+## ⚙️ Alur Kerja Pendaftaran
 
-1. **Static Class Loading Injection (`DebugScreenEntriesMixin`)**:
-   During tail initialization (`<clinit>`) of `DebugScreenEntries`, Speedometer invokes the private static `register` method to add `speedometer` to vanilla's entry registry (`ENTRIES_BY_ID`).
-2. **Default Status Initialization (`DebugScreenEntryListMixin`)**:
-   When `DebugScreenEntryList.rebuildCurrentList()` executes, Speedometer verifies if `speedometer` exists in `allStatuses`. If absent, it automatically registers `speedometer` with `DebugScreenEntryStatus.IN_OVERLAY`.
+1. **Injeksi Pemuatan Kelas Statis (`DebugScreenEntriesMixin`)**:
+   Selama inisialisasi tail (`<clinit>`) dari `DebugScreenEntries`, Speedometer memanggil metode privat `register` untuk menambahkan `speedometer` ke registri entri vanilla (`ENTRIES_BY_ID`).
+2. **Inisialisasi Status Default (`DebugScreenEntryListMixin`)**:
+   Saat `DebugScreenEntryList.rebuildCurrentList()` dieksekusi, Speedometer memeriksa apakah `speedometer` ada di `allStatuses`. Jika belum ada, otomatis mendaftarkannya sebagai `IN_OVERLAY`.
 3. **Spy Wrapper Replacement**:
-   If vanilla natively registers `player_speed` (e.g. in Minecraft 26.3+), `DebugScreenEntriesMixin` replaces vanilla's `DebugScreenEntry` object in `ENTRIES_BY_ID` with our `DebugEntryPlayerSpeedWrapper`.
+   Jika vanilla mendaftarkan `player_speed` secara native (misal di Minecraft 26.3+), `DebugScreenEntriesMixin` mengganti objek vanilla dengan `DebugEntryPlayerSpeedWrapper` kami.
 
 ---
 

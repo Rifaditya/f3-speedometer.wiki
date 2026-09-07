@@ -4,30 +4,30 @@
 
 ---
 
-## 📊 Ground Rest Fix Infobox
+## 📊 Инфобокс исправления скорости покоя на земле
 
-| Aspect | Legacy Implementation (v1.0.0) | Modern Implementation (v1.1.0+) |
+| Аспект | Устаревшая реализация (v1.0.0) | Современная реализация (v1.1.0+) |
 | :--- | :--- | :--- |
-| **Physics Method** | Custom position delta ($\Delta p = p_t - p_{t-1}$) | Vanilla `Entity.getKnownSpeed()` API |
-| **Resting Speed Issue** | Showed $1.57\text{ m/s}$ due to gravity resets | Shows $0.00\text{ b/s}$ cleanly when stationary |
-| **Ground Detection** | Ad-hoc block collision checks | Native Minecraft velocity vector management |
-| **Accuracy** | Prone to tick rounding errors | 100% precision aligned with vanilla physics |
+| **Физический метод** | Пользовательская разница ($\Delta p = p_t - p_{t-1}$) | Нативный API `Entity.getKnownSpeed()` |
+| **Проблема скорости покоя** | Показывал $1.57\text{ м/с}$ из-за сбросов гравитации | Четко показывает $0.00\text{ b/s}$ при остановке |
+| **Определение земли** | Специальные проверки коллизий блоков | Управление нативным вектором скорости Minecraft |
+| **Точность** | Склонность к ошибкам округления | 100% совпадение с ванильной физикой |
 
 ---
 
-## 🛠 Problem & Solution Analysis
+## 🛠 Анализ проблемы и решение
 
-### The Legacy Resting Artifact
-In early releases (v1.0.0), calculating velocity by subtracting coordinates between consecutive frames caused a bug: when standing on solid ground, Minecraft continuously resets downward velocity ($v_y \approx -0.0784$). This was recorded as movement ($1.57\text{ m/s}$).
+### Устаревший артефакт покоя
+В ранних версиях (v1.0.0) вычисление скорости путем вычитания координат между кадрами вызывало ошибку: стоя на земле, Minecraft постоянно сбрасывает скорость падения ($v_y \approx -0.0784$). Это фиксировалось как движение ($1.57\text{ м/с}$).
 
-### The Fix: Native `getKnownSpeed()` Integration
-Starting in v1.1.0, Speedometer eliminated custom position delta calculations in favor of Minecraft's native `Entity.getKnownSpeed()` API:
+### Решение: интеграция с нативным `getKnownSpeed()`
+Начиная с v1.1.0, Speedometer отказался от вычисления разницы координат в пользу нативного API Minecraft `Entity.getKnownSpeed()`:
 
 ```java
 Vec3 knownSpeed = entity.getKnownSpeed();
 ```
 
-Stationary players cleanly report $(0.00, 0.00, 0.00)$, yielding $0.00\text{ b/s}$.
+Неподвижные игроки четко выдают $(0.00, 0.00, 0.00)$, обеспечивая чистое значение $0.00\text{ b/s}$.
 
 ---
 

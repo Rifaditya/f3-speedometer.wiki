@@ -4,28 +4,28 @@
 
 ---
 
-## 📊 HUD Output Infobox
+## 📊 HUD 出力情報ボックス
 
-| Display Mode | Rendered Line Format |
+| 表示モード | 描画行フォーマット |
 | :--- | :--- |
-| **Smart Consolidated** | `Speed: 0.215 blocks/tick, 4.30 b/s (H: 4.30, V: 0.00)` |
-| **Standalone Speedometer** | `Speed: 4.30 b/s (H: 4.30, V: 0.00)` |
+| **スマート統合表示** | `Speed: 0.215 blocks/tick, 4.30 b/s (H: 4.30, V: 0.00)` |
+| **独立表示 Speedometer** | `Speed: 4.30 b/s (H: 4.30, V: 0.00)` |
 | **Pure Vanilla** | `Speed: 0.215 blocks/tick` |
-| **Stationary / Rest** | `Speed: 0.00 b/s (H: 0.00, V: 0.00)` |
+| **静止 / 待機** | `Speed: 0.00 b/s (H: 0.00, V: 0.00)` |
 
 ---
 
-## 🔍 Line Element Breakdown
+## 🔍 表示行の要素構造分解
 
 ```text
 Speed: 4.30 b/s (H: 4.30, V: 0.00)
 |---1---| |-2--|      |-3--|   |-4--|
 ```
 
-1. **Total Speed (`Speed: 4.30 b/s`)**: Total 3D movement velocity ($X, Y, Z$) in blocks per second.
-2. **Unit Label (`b/s`)**: Blocks per second ($20.0\text{ ticks} = 1.0\text{ second}$).
-3. **Horizontal Component (`H: 4.30`)**: Ground velocity across the $X/Z$ plane.
-4. **Vertical Component (`V: 0.00`)**: Elevation velocity along the $Y$ axis.
+1. **合計速度 (`Speed: 4.30 b/s`)**：秒あたりブロック数 (b/s) で表す完全な 3D 移動速度 ($X, Y, Z$)。
+2. **単位ラベル (`b/s`)**：秒あたりブロック数 ($20.0\text{ ticks} = 1.0\text{ 秒}$)。
+3. **水平成分 (`H: 4.30`)**：$X/Z$ 平面上の地上移動速度。
+4. **垂直成分 (`V: 0.00`)**：$Y$ 軸方向の昇降速度。
 
 ---
 

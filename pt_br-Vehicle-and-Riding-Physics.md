@@ -4,20 +4,20 @@ Esta página detalha como o **Velocímetro** mede a velocidade em barcos, carrin
 
 ---
 
-## 📊 Vehicle Physics Infobox
+## 📊 Infobox de física de veículos
 
-| Vehicle / State | Velocity Source | Typical Speed Range (b/s) | Peak Speed (b/s) |
+| Veículo / Estado | Fonte de velocidade | Faixa típica de velocidade (b/s) | Velocidade de pico (b/s) |
 | :--- | :--- | :--- | :--- |
-| **Vanilla Boat (Water)** | Boat Entity | $8.00 - 9.00\text{ b/s}$ | $9.00\text{ b/s}$ |
-| **Boat on Blue Ice** | Boat Entity | $40.00 - 70.00\text{ b/s}$ | $72.70\text{ b/s}$ |
-| **Minecart (Powered Rail)** | Minecart Entity | $8.00\text{ b/s}$ | $8.00\text{ b/s}$ |
-| **Horse (Max Stats)** | Horse Entity | $14.50 - 14.75\text{ b/s}$ | $14.75\text{ b/s}$ |
-| **Pig (Carrot on a Stick)** | Pig Entity | $4.20 - 5.00\text{ b/s}$ | $6.80\text{ b/s}$ |
-| **Elytra Glide / Dive** | Player Entity | $15.00 - 45.00\text{ b/s}$ | $67.50\text{ b/s}$ |
+| **Barco vanilla (água)** | Barco | $8.00 - 9.00\text{ b/s}$ | $9.00\text{ b/s}$ |
+| **Barco em gelo azul** | Entidade de barco | $40.00 - 70.00\text{ b/s}$ | $72.70\text{ b/s}$ |
+| **Carrinho (trilho elétrico)** | Carrinho | $8.00\text{ b/s}$ | $8.00\text{ b/s}$ |
+| **Cavalo (atributos máx.)** | Cavalo | $14.50 - 14.75\text{ b/s}$ | $14.75\text{ b/s}$ |
+| **Porco (cenoura no palito)** | Porco | $4.20 - 5.00\text{ b/s}$ | $6.80\text{ b/s}$ |
+| **Voo de élitros** | Jogador | $15.00 - 45.00\text{ b/s}$ | $67.50\text{ b/s}$ |
 
 ---
 
-## 🏎 Camera Entity Velocity Resolution
+## 🏎 Resolução de velocidade da entidade da câmera
 
 ```java
 Entity entity = client.getCameraEntity();
@@ -27,8 +27,8 @@ if (entity == null) {
 Vec3 knownSpeed = entity.getKnownSpeed();
 ```
 
-* **Riding Mounts**: `client.getCameraEntity()` automatically resolves to the ridden vehicle entity, extracting the exact server/client synced velocity vector of the mount.
-* **Spectator Mode**: When spectating another player or entity, Speedometer displays the target entity's real-time movement velocity.
+* **Montarias montadas**: `client.getCameraEntity()` resolve automaticamente a entidade montada, extraindo o vetor de velocidade sincronizado.
+* **Modo espectador**: Ao observar outro jogador ou entidade, o Speedometer exibe a velocidade em tempo real do alvo.
 
 ---
 

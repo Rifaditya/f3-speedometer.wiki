@@ -6,28 +6,28 @@ Esta página documenta como configurar o **Velocímetro** usando as opções nat
 
 ## 📊 Configuration Infobox
 
-| Configuration System | Method |
+| Sistema de configuração | Método |
 | :--- | :--- |
-| **Config Framework** | Native Vanilla F3 Options Screen (`DebugScreenEntryList`) |
+| **Estrutura de configuração** | Tela de opções F3 nativa vanilla (`DebugScreenEntryList`) |
 | **Access Keybinding** | **`F3 + F6`** |
 | **ConfigFile Location** | Native `options.txt` |
-| **External Dependencies** | **None** (No ModMenu, Cloth Config, or YACL required) |
+| **Dependências externas** | **Nenhuma** (não requer ModMenu, Cloth Config ou YACL) |
 
 ---
 
-## ⚙️ How to Access & Adjust Options
+## ⚙️ Como acessar e ajustar as opções
 
 ```text
-Press F3 + F6 in-game -> Navigate to F3 Options -> Locate "speedometer" -> Toggle Status
+Pressione F3 + F6 no jogo -> Opções F3 -> Encontre "speedometer" -> Alterne o status
 ```
 
-1. Press **`F3 + F6`** on your keyboard to open the vanilla **F3 Debug Options Screen**.
-2. Scroll to locate `speedometer`.
-3. Click to cycle display modes:
+1. Pressione **`F3 + F6`** no teclado para abrir a tela de opções de depuração F3 vanilla.
+2. Role para encontrar `speedometer`.
+3. Clique para alternar os modos de exibição:
    - **`Na Sobreposição (In Overlay)`**: Rendered whenever F3 debug overlay is active.
    - **`Sempre (Always)`**: Continuously rendered on screen regardless of general F3 state.
    - **`Desativado (OFF)`**: Completely hidden.
-4. Click **`Done`** to save.
+4. Clique em **`Concluído`** para salvar.
 
 ---
 

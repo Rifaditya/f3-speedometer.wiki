@@ -4,9 +4,9 @@
 
 ---
 
-## 📊 Layout Matrix Infobox
+## 📊 レイアウトマトリックスインフォボックス
 
-| `player_speed` Status | `speedometer` Status | Rendered F3 Line Output | Mode Name |
+| `player_speed` の状態 | `speedometer` の状態 | F3 画面描画行出力 | モード名 |
 | :--- | :--- | :--- | :--- |
 | **Enabled** (`オーバーレイ内 (In Overlay)`) | **Enabled** (`オーバーレイ内 (In Overlay)`) | `Speed: 0.215 blocks/tick, 4.30 b/s (H: 4.30, V: 0.00)` | **スマート統合モード** |
 | **OFF** (`オフ (OFF)`) | **Enabled** (`オーバーレイ内 (In Overlay)`) | `Speed: 4.30 b/s (H: 4.30, V: 0.00)` | **単独スピードメーターモード** |
@@ -15,30 +15,30 @@
 
 ---
 
-## ⚙️ How to Toggle Options (`F3 + F6`)
+## ⚙️ オプションの切り替え方法 (`F3 + F6`)
 
-1. Press **`F3 + F6`** while in game to open the vanilla **F3 Debug Options Screen**.
-2. Scroll to locate `speedometer` and `player_speed`.
-3. Click to cycle the display status for each entry:
+1. ゲーム内で **`F3 + F6`** を押し、バニラの **F3 デバッグオプション画面** を開きます。
+2. スクロールして `speedometer` と `player_speed` を探します。
+3. クリックして各エントリの表示状態を順次切り替えます：
    - `常に表示 (Always)`: Always rendered regardless of general overlay toggles.
    - `オーバーレイ内 (In Overlay)`: Rendered whenever F3 debug overlay is active.
    - `オフ (OFF)`: Completely hidden from the F3 screen.
-4. Press `Done` or `Esc` to return to gameplay. Speedometer immediately re-evaluates the layout configuration without needing a game restart.
+4. 「完了」または `Esc` を押してゲームに戻ります。再起動不要で即座に設定が反映されます。
 
 ---
 
-## 🔍 Smart Consolidation Mechanism
+## 🔍 スマート統合メカニズム
 
-When both `player_speed` and `speedometer` are enabled, displaying two separate lines creates visual clutter:
+`player_speed` と `speedometer` の両方が有効な場合、2行に分かれて表示されると画面が煩雑になります：
 ```text
--- Cluttered Unconsolidated Output --
+-- 未統合の煩雑な出力 --
 Speed: 0.215 blocks/tick
 Speed: 4.30 b/s (H: 4.30, V: 0.00)
 ```
 
-To solve this, `DebugEntryPlayerSpeedWrapper` intercepts the string line emitted by vanilla's `player_speed` entry and consolidates it:
+これを解消するため、`DebugEntryPlayerSpeedWrapper` はバニラの `player_speed` の出力をインターセプトして統合します：
 ```text
--- Smart Consolidated Output --
+-- スマート統合出力 --
 Speed: 0.215 blocks/tick, 4.30 b/s (H: 4.30, V: 0.00)
 ```
 

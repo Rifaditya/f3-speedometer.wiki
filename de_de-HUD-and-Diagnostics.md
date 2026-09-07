@@ -4,28 +4,28 @@ Diese Seite schlüsselt die gerenderten HUD-Textausgabeformate detailliert auf.
 
 ---
 
-## 📊 HUD Output Infobox
+## 📊 HUD-Ausgabe Infobox
 
-| Display Mode | Rendered Line Format |
+| Anzeigemodus | Gerendertes Zeilenformat |
 | :--- | :--- |
-| **Smart Consolidated** | `Speed: 0.215 blocks/tick, 4.30 b/s (H: 4.30, V: 0.00)` |
-| **Standalone Speedometer** | `Speed: 4.30 b/s (H: 4.30, V: 0.00)` |
+| **Intelligente Zusammenführung** | `Speed: 0.215 blocks/tick, 4.30 b/s (H: 4.30, V: 0.00)` |
+| **Einzelnes Speedometer** | `Speed: 4.30 b/s (H: 4.30, V: 0.00)` |
 | **Pure Vanilla** | `Speed: 0.215 blocks/tick` |
-| **Stationary / Rest** | `Speed: 0.00 b/s (H: 0.00, V: 0.00)` |
+| **Stillstand / Ruhe** | `Speed: 0.00 b/s (H: 0.00, V: 0.00)` |
 
 ---
 
-## 🔍 Line Element Breakdown
+## 🔍 Zeilenelement-Aufschlüsselung
 
 ```text
 Speed: 4.30 b/s (H: 4.30, V: 0.00)
 |---1---| |-2--|      |-3--|   |-4--|
 ```
 
-1. **Total Speed (`Speed: 4.30 b/s`)**: Total 3D movement velocity ($X, Y, Z$) in blocks per second.
-2. **Unit Label (`b/s`)**: Blocks per second ($20.0\text{ ticks} = 1.0\text{ second}$).
-3. **Horizontal Component (`H: 4.30`)**: Ground velocity across the $X/Z$ plane.
-4. **Vertical Component (`V: 0.00`)**: Elevation velocity along the $Y$ axis.
+1. **Gesamtgeschwindigkeit (`Speed: 4.30 b/s`)**: Vollständige 3D-Geschwindigkeit ($X, Y, Z$) in Blöcken pro Sekunde.
+2. **Einheitenbeschriftung (`b/s`)**: Blöcke pro Sekunde ($20.0\text{ Ticks} = 1.0\text{ Sekunde}$).
+3. **Horizontale Komponente (`H: 4.30`)**: Bodengeschwindigkeit auf der $X/Z$-Ebene.
+4. **Vertikale Komponente (`V: 0.00`)**: Vertikale Geschwindigkeit entlang der $Y$-Achse.
 
 ---
 

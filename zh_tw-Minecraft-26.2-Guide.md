@@ -4,7 +4,7 @@
 
 ---
 
-## 📋 Version Metadata Infobox
+## 📋 版本元資料資訊框
 
 | Parameter | Specification |
 | :--- | :--- |
@@ -18,20 +18,20 @@
 
 ---
 
-## ⚡ Core Features in Minecraft 26.2
+## ⚡ Minecraft 26.2 核心特性
 
-1. **Native F3 Debug Screen Registration**: Registered as `speedometer` in `DebugScreenEntries`.
-2. **Dynamic Keybinding Administration (`F3 + F6`)**: Toggle between `Always`, `In Overlay`, and `OFF`.
-3. **Smart Line Consolidation**: Automatically unifies with vanilla `player_speed`.
+1. **原生 F3 除錯螢幕註冊**：在 `DebugScreenEntries` 中註冊為 `speedometer`。
+2. **動態鍵位管理 (`F3 + F6`)**：在 `Always`（一律顯示）、`In Overlay`（在覆蓋層顯示）與 `OFF`（關閉）間切換。
+3. **智慧行合併**：自動與原版 `player_speed` 合併為一行。
 
 ---
 
-## ⚙️ Installation Instructions
+## ⚙️ 安裝設定說明
 
-1. Ensure **Fabric Loader** (`0.15.0+`) is installed for Minecraft 26.2.
+1. 確保已為 Minecraft 26.2 安裝 **Fabric Loader** (`0.15.0+`)。
 2. Download `speedometer-1.2.12+26.2.jar`.
-3. Place the `.jar` file into your `.minecraft/mods/` directory.
-4. Launch the game and press **`F3`** (or **`F3 + F6`**).
+3. 將編譯好的 `.jar` 檔案放入 `.minecraft/mods/` 目錄。
+4. 啟動遊戲並按下 **`F3`** (或 **`F3 + F6`** 調整)。
 
 ---
 
