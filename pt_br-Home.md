@@ -18,7 +18,7 @@ Bem-vindo à Wiki oficial do **Velocímetro (Speedometer)**! Speedometer é um m
 | **Target Minecraft Version** | **26.2** (`>=26.2-`) |
 | **Environment** | **Client-Side Only** (`client`) |
 | **Dependencies** | **Fabric Loader** (`>=0.15.0`) |
-| **Licença** | **Licença Pública Geral GNU v3.0 (GPLv3)** |
+| **Licença** | **Dasik Source-on-Request License (DSRL v1.0)** |
 | **Author / Developer** | **Dasik (Rifaditya)** |
 
 ---

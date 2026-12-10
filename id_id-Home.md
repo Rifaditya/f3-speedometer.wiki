@@ -18,7 +18,7 @@ Selamat datang di Wiki resmi **Spidometer (Speedometer)**! Speedometer adalah mo
 | **Target Minecraft Version** | **26.2** (`>=26.2-`) |
 | **Environment** | **Client-Side Only** (`client`) |
 | **Dependencies** | **Fabric Loader** (`>=0.15.0`) |
-| **Lisensi** | **GNU General Public License v3.0 (GPLv3)** |
+| **Lisensi** | **Dasik Source-on-Request License (DSRL v1.0)** |
 | **Author / Developer** | **Dasik (Rifaditya)** |
 
 ---

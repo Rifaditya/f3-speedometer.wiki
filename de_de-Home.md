@@ -18,7 +18,7 @@ Willkommen im offiziellen Wiki für den **Geschwindigkeitsmesser (Speedometer)**
 | **Target Minecraft Version** | **26.2** (`>=26.2-`) |
 | **Environment** | **Client-Side Only** (`client`) |
 | **Dependencies** | **Fabric Loader** (`>=0.15.0`) |
-| **Lizenz** | **GNU General Public License v3.0 (GPLv3)** |
+| **Lizenz** | **Dasik Source-on-Request License (DSRL v1.0)** |
 | **Author / Developer** | **Dasik (Rifaditya)** |
 
 ---
