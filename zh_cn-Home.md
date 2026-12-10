@@ -18,7 +18,7 @@
 | **Target Minecraft Version** | **26.2** (`>=26.2-`) |
 | **Environment** | **Client-Side Only** (`client`) |
 | **Dependencies** | **Fabric Loader** (`>=0.15.0`) |
-| **开源许可证** | **Dasik Source-on-Request License (DSRL v1.0)** |
+| **授权许可证** | **Dasik Source-on-Request License (DSRL v1.0)** |
 | **Author / Developer** | **Dasik (Rifaditya)** |
 
 ---
